@@ -1,0 +1,427 @@
+# Image credits
+
+All photos are free-license images from [Unsplash](https://unsplash.com), used under the
+[Unsplash License](https://unsplash.com/license) (free for commercial use, no permission needed).
+They are **illustrative stock photos and do not show the business's own work**. Replace them with photos
+of real projects when they're available (same filenames; see tools/image-prompts.md).
+
+Source images:
+
+- https://images.unsplash.com/photo-1718894071402-fb944e2a1849
+- https://images.unsplash.com/photo-1718894071528-1108a094cc78
+- https://images.unsplash.com/photo-1688383454669-9f5cc5991778
+- https://images.unsplash.com/photo-1555041469-a586c61ea9bc
+- https://images.unsplash.com/photo-1724582586470-85422853ad61
+- https://images.unsplash.com/photo-1758977404038-8aa1845d6635
+- https://images.unsplash.com/photo-1758977404039-6e834be8eca8
+- https://images.unsplash.com/photo-1758977403826-01e2c8a3f68f
+- https://images.unsplash.com/photo-1767963758785-b9def36c13e3
+- https://images.unsplash.com/photo-1512916194211-3f2b7f5f7de3
+- https://images.unsplash.com/photo-1771888703722-ee7ad9143a67
+- https://images.unsplash.com/photo-1672137233327-37b0c1049e77
+- https://images.unsplash.com/photo-1722349674028-a148f4364e43
+- https://images.unsplash.com/photo-1629999400001-5e666f0754d9
+- https://images.unsplash.com/photo-1677457836930-3af51eb6e9a5
+- https://images.unsplash.com/photo-1772475385529-92037713a057
+- https://images.unsplash.com/photo-1585779034823-7e9ac8faec70
+- https://images.unsplash.com/photo-1647481045013-8efc5594369d
+- https://images.unsplash.com/photo-1776482128072-5fd43852163b
+- https://images.unsplash.com/photo-1781572725438-ac8c41476752
+- https://images.unsplash.com/photo-1765862835193-3c37388a409e
+- https://images.unsplash.com/photo-1724582586580-8b52c02e99dd
+- https://images.unsplash.com/photo-1758565811033-84d1365000c6
+- https://images.unsplash.com/photo-1723750290151-164cb19ebab7
+- https://images.unsplash.com/photo-1656403002413-2ac6137237d6
+- https://images.unsplash.com/photo-1758565811145-619f5e20f196
+- https://images.unsplash.com/photo-1714860534425-7ce04e013dec
+- https://images.unsplash.com/photo-1640357154220-9775b0f31dec
+- https://images.unsplash.com/photo-1708397016786-8916880649b8
+- https://images.unsplash.com/photo-1634822930432-0594057fdff2
+- https://images.unsplash.com/photo-1559006863-03e0799b836a
+- https://images.unsplash.com/photo-1715593949273-09009558300a
+- https://images.unsplash.com/photo-1718524767521-1aec8589115b
+- https://images.unsplash.com/photo-1763485956310-55f3c0e822d5
+- https://images.unsplash.com/photo-1675528030415-dc82908eeb73
+- https://images.unsplash.com/photo-1713365963723-655fa464b681
+- https://images.unsplash.com/photo-1738168246881-40f35f8aba0a
+- https://images.unsplash.com/photo-1585128903994-9788298932a6
+- https://images.unsplash.com/photo-1771371282665-545256b20dca
+- https://images.unsplash.com/photo-1722650364570-90bf509d7dff
+- https://images.unsplash.com/photo-1603673298820-40d77252226d
+- https://images.unsplash.com/photo-1598016677484-ad34c3fd766e
+- https://images.unsplash.com/photo-1720706405494-e552f264dd8d
+- https://images.unsplash.com/photo-1659930087003-2d64e33181f7
+- https://images.unsplash.com/photo-1761544775659-aaa6fa2e5b3d
+- https://images.unsplash.com/photo-1497219055242-93359eeed651
+- https://images.unsplash.com/photo-1701422052273-fd673aed2d1c
+
+## Extended catalogue (368 photos)
+
+- tufted-headboard-classic-bedroom: https://unsplash.com/photos/1505693416388-ac5ce068fe85
+- white-panel-wall-bedroom: https://unsplash.com/photos/1512918728675-ed5a9ecdebfd
+- navy-headboard-bedroom: https://unsplash.com/photos/1521783988139-89397d761dce
+- attic-iron-bed-bedroom: https://unsplash.com/photos/1530629013299-6cb10d168419
+- soft-grey-upholstered-bed: https://unsplash.com/photos/1560184897-502a475f7a0d
+- grey-master-bedroom-armchair: https://unsplash.com/photos/1560185893-a55cbc8c57e8
+- hotel-style-suite-bedroom: https://unsplash.com/photos/1562438668-bcf0ca6578f0
+- dark-slatted-wall-bedroom: https://unsplash.com/photos/1566665797739-1674de7a421a
+- teal-bedside-cabinet: https://unsplash.com/photos/1593194632872-3d19dab6e278
+- grey-headboard-linear-light: https://unsplash.com/photos/1595526051245-4506e0005bd0
+- bright-classic-bedroom: https://unsplash.com/photos/1598928636135-d146006ff4be
+- teak-platform-bed-garden-view: https://unsplash.com/photos/1611892440504-42a792e24d32
+- sage-panelled-bedroom-bench: https://unsplash.com/photos/1615529162924-f8605388461d
+- gallery-wall-bedroom: https://unsplash.com/photos/1616486029423-aaa4789e8c9a
+- channel-tufted-bed-grey: https://unsplash.com/photos/1616594039964-ae9021a400a0
+- reclaimed-wood-bed-frame: https://unsplash.com/photos/1617325247661-675ab4b64ae2
+- blue-wall-wooden-bed: https://unsplash.com/photos/1618221118493-9cfa1a1c00da
+- warm-hotel-bedroom-dark-wood: https://unsplash.com/photos/1618773928121-c32242e63f39
+- black-metal-frame-bed: https://unsplash.com/photos/1631650120985-20791383127e
+- low-wooden-platform-bed: https://unsplash.com/photos/1633944095397-878622ebc01c
+- tall-tufted-headboard-bed: https://unsplash.com/photos/1636340629239-008219592d08
+- olive-modern-bedroom-art: https://unsplash.com/photos/1638840992956-142399e7e2df
+- green-accent-wall-bedroom: https://unsplash.com/photos/1640109478916-f445f8f19b11
+- ring-light-modern-bedroom: https://unsplash.com/photos/1642541070065-3912f347e7c6
+- light-oak-panel-headboard: https://unsplash.com/photos/1653974123568-b5eff6d851e1
+- four-poster-canopy-bed: https://unsplash.com/photos/1678786591418-2b107bdda369
+- blue-box-bed-sliding-wardrobe: https://unsplash.com/photos/1680503146476-abb8c752e1f4
+- white-luxury-bedding-oak-bed: https://unsplash.com/photos/1688065177980-926d65bd548c
+- scandinavian-wooden-bed: https://unsplash.com/photos/1688384452844-8364c3e2fc28
+- dark-feature-wall-bedroom: https://unsplash.com/photos/1696762932825-2737db830bbe
+- beige-upholstered-hotel-bed: https://unsplash.com/photos/1698517486200-e89403ea2738
+- dark-wood-sleigh-style-bed: https://unsplash.com/photos/1724166655256-0ae10f1ab89a
+- vintage-iron-bed-loft: https://unsplash.com/photos/1726108397211-6507220a6a21
+- navy-trim-classic-bedroom: https://unsplash.com/photos/1731336250970-dc942b5e0746
+- oval-headboard-grey-bed: https://unsplash.com/photos/1742319096912-7bb94fdfeb03
+- arched-wood-niche-bedroom: https://unsplash.com/photos/1750420556288-d0e32a6f517b
+- woven-panel-headboard-wall: https://unsplash.com/photos/1757417983938-2c2a931d41aa
+- stone-wall-platform-bedroom: https://unsplash.com/photos/1757524808357-01d16abdb1b1
+- minimal-oak-wall-bedroom: https://unsplash.com/photos/1760072513376-67a46aab0fd1
+- circle-mirror-panel-bedroom: https://unsplash.com/photos/1765434670017-c0d28ecde29a
+- arched-backlit-alcove-bed: https://unsplash.com/photos/1766733041960-0de62f403e7b
+- curved-floating-bed: https://unsplash.com/photos/1768946131530-358c52c4c42d
+- cream-panel-headboard-bed: https://unsplash.com/photos/1774578342072-c69d386df1e0
+- dark-headboard-roman-blind: https://unsplash.com/photos/1779078652928-6d941878d32e
+- floating-nightstand-minimal: https://unsplash.com/photos/1779903726446-6f796d533d47
+- pine-cabin-bedroom: https://unsplash.com/photos/1794413636655-cf8012a39b55
+- light-grey-tufted-sofa: https://unsplash.com/photos/1484101403633-562f891dc89a
+- grey-tufted-sofa-coffee-table: https://unsplash.com/photos/1493663284031-b7e3aefcae8e
+- cognac-leather-sofa: https://unsplash.com/photos/1549187774-b4e9b0445b41
+- charcoal-corner-sofa: https://unsplash.com/photos/1550581190-9c1c48d21d6c
+- open-plan-tan-sofa: https://unsplash.com/photos/1554995207-c18c203602cb
+- rust-orange-sofa: https://unsplash.com/photos/1567016432779-094069958ea5
+- chesterfield-leather-sofa: https://unsplash.com/photos/1573866926487-a1865558a9cf
+- live-edge-coffee-table: https://unsplash.com/photos/1581428982868-e410dd047a90
+- mid-century-sideboard-armchair: https://unsplash.com/photos/1585128792020-803d29415281
+- classic-sitting-room-gilded-art: https://unsplash.com/photos/1592229506151-845940174bb0
+- white-builtin-shelves-lounge: https://unsplash.com/photos/1598928506311-c55ded91a20c
+- grey-sofas-media-wall: https://unsplash.com/photos/1600121848594-d8644e57abab
+- emerald-velvet-sofa: https://unsplash.com/photos/1604061986761-d9d0cc41b0d1
+- curved-white-sectional: https://unsplash.com/photos/1605365070248-299a182a2ca6
+- olive-sofa-oval-table: https://unsplash.com/photos/1605774337664-7a846e9cdf17
+- caramel-chaise-sectional: https://unsplash.com/photos/1616047006789-b7af5afb8c20
+- warm-lounge-wooden-coffee-table: https://unsplash.com/photos/1618221195710-dd6b41faaea6
+- twin-sofas-linear-fireplace: https://unsplash.com/photos/1628744876497-eb30460be9f6
+- teal-sofa-wood-panelling: https://unsplash.com/photos/1630585308572-f53438fc684f
+- green-tufted-sofa-art: https://unsplash.com/photos/1631510083755-11ecb5172d81
+- bright-boho-living-room: https://unsplash.com/photos/1631510390389-c1e4fb20ff31
+- cream-sofa-rattan-mirrors: https://unsplash.com/photos/1631679706909-1844bbd07221
+- white-sofas-block-table: https://unsplash.com/photos/1633505899118-4ca6bd143043
+- slatted-tv-wall-white: https://unsplash.com/photos/1633604712918-6ab1173d0ecd
+- grey-panelled-lounge: https://unsplash.com/photos/1648881806148-e5c51179c826
+- tan-leather-tufted-sofa: https://unsplash.com/photos/1691480152351-4b3f2c89ccff
+- marble-media-wall-unit: https://unsplash.com/photos/1697979778391-4253efde199d
+- green-sofa-marble-table: https://unsplash.com/photos/1699901524286-41a46a4cd5c8
+- carved-classic-sofa: https://unsplash.com/photos/1699901526274-c095e5859eac
+- fireplace-media-wall-navy-chairs: https://unsplash.com/photos/1701422522251-332666e37ed3
+- white-sectional-oval-tables: https://unsplash.com/photos/1705321963943-de94bb3f0dd3
+- white-tv-wall-cove-ceiling: https://unsplash.com/photos/1720247520881-672bc136da8a
+- navy-velvet-sofa: https://unsplash.com/photos/1734455945410-d5c232138dba
+- concrete-wood-tv-wall: https://unsplash.com/photos/1738168259543-d0c58e2b91ed
+- walnut-slat-tv-wall-lighting: https://unsplash.com/photos/1745429523637-60f5986cc1db
+- classic-dark-wood-media-wall: https://unsplash.com/photos/1746439324747-bdda31a83533
+- leather-lounge-fireplace: https://unsplash.com/photos/1757524503555-b62633f47670
+- beige-sectional-wood-panels: https://unsplash.com/photos/1758448511322-8bfc73daf606
+- open-living-dining-wood-slats: https://unsplash.com/photos/1760072513367-55182245e76c
+- classic-cream-sofa-set: https://unsplash.com/photos/1761725406659-088c97a81fc0
+- white-shiplap-sideboard: https://unsplash.com/photos/1762280237536-90b449615e8e
+- curved-cream-sofa-wood-wall: https://unsplash.com/photos/1768144092684-c1a5dd6c7aad
+- leather-sectional-classic-room: https://unsplash.com/photos/1768511731493-d3c2aa483bb5
+- black-slat-tv-fireplace-wall: https://unsplash.com/photos/1773867567704-6e39f26a5655
+- art-deco-lounge-fireplace: https://unsplash.com/photos/1774199496664-a9690967be5a
+- white-gloss-tv-cabinetry: https://unsplash.com/photos/1774716925888-190de2471de2
+- classic-chandelier-dining-room: https://unsplash.com/photos/1505409628601-edc9af17fda6
+- long-marble-banquet-table: https://unsplash.com/photos/1572297259518-0974576b6738
+- rustic-plank-wicker-dining-set: https://unsplash.com/photos/1581970696275-253e75ecf269
+- live-edge-walnut-banquet-table: https://unsplash.com/photos/1589863089941-51eddece5107
+- dark-wood-table-brick-feature: https://unsplash.com/photos/1593136596203-7212b076f4d2
+- walnut-table-vaulted-ceiling: https://unsplash.com/photos/1600488999806-8efb986d87b1
+- sculpted-pedestal-cream-table: https://unsplash.com/photos/1602872030490-4a484a7b3ba6
+- mid-century-wooden-dining-set: https://unsplash.com/photos/1604578762246-41134e37f9cc
+- blue-velvet-white-dining-set: https://unsplash.com/photos/1613082294483-fec382d8367e
+- solid-wood-teal-wall-dining: https://unsplash.com/photos/1615066390971-03e4e1c36ddf
+- cane-back-oval-dining-set: https://unsplash.com/photos/1615968679312-9b7ed9f04e79
+- emerald-grey-brass-dining-set: https://unsplash.com/photos/1616048056617-93b94a339009
+- farmhouse-table-geometric-pendants: https://unsplash.com/photos/1616486886892-ff366aa67ba4
+- round-table-wishbone-chairs: https://unsplash.com/photos/1617098591651-dd95032bc8bb
+- dark-table-linen-chairs: https://unsplash.com/photos/1617098709804-705581f844eb
+- green-velvet-dining-set: https://unsplash.com/photos/1617806118233-18e1de247200
+- cream-painted-sideboard: https://unsplash.com/photos/1628152371231-936cf45eb8f3
+- round-marble-breakfast-table: https://unsplash.com/photos/1629236714868-9e43db5bd7c3
+- oak-trestle-staircase-dining: https://unsplash.com/photos/1631048499453-b1342a519efc
+- black-dining-rattan-sideboard: https://unsplash.com/photos/1633505412556-82c0921e8f4a
+- classic-oval-medallion-dining: https://unsplash.com/photos/1635108197695-05184e426907
+- gallery-wall-dining-room: https://unsplash.com/photos/1639405091806-01e8ab3cd13a
+- live-edge-olive-dining-set: https://unsplash.com/photos/1643036078703-61c3a61fecb5
+- marble-hall-luxury-dining: https://unsplash.com/photos/1645217709128-3ca7191704a0
+- simple-oak-black-chair-set: https://unsplash.com/photos/1657524398377-567034729507
+- long-table-grey-chairs: https://unsplash.com/photos/1658280024253-34cafdfbb002
+- black-marble-dining-table: https://unsplash.com/photos/1673300881006-3bd384aa1949
+- round-table-city-view-dining: https://unsplash.com/photos/1684928365257-13121f2742ef
+- walnut-table-blue-panelling: https://unsplash.com/photos/1685644201646-9e836c398c92
+- round-pedestal-dining-table: https://unsplash.com/photos/1687949289431-7dbbef0f872f
+- farmhouse-table-with-benches: https://unsplash.com/photos/1696814292947-8b6f06af3df2
+- forest-view-plank-table: https://unsplash.com/photos/1696986296905-e631802befb0
+- navy-velvet-long-dining-table: https://unsplash.com/photos/1704040686487-a39bb894fc93
+- pine-staircase-dining-table: https://unsplash.com/photos/1713184355726-d3a31d822fcc
+- slatted-walnut-sideboard: https://unsplash.com/photos/1713810958247-01dbd76b4a61
+- black-lacquer-sideboard: https://unsplash.com/photos/1718049719548-723e863fbccf
+- mid-century-teak-sideboard: https://unsplash.com/photos/1721385675060-9982ec72385e
+- black-table-pine-panelled-room: https://unsplash.com/photos/1727706981185-6fb205173958
+- marble-table-linear-chandelier: https://unsplash.com/photos/1730104231026-46e3cf7c3141
+- cane-front-oak-sideboard: https://unsplash.com/photos/1749704648469-b1e8e465a4ef
+- long-dining-room-wall-mirror: https://unsplash.com/photos/1752004028694-72610be3604e
+- round-wooden-breakfast-table: https://unsplash.com/photos/1756470843828-617611d35cf6
+- contemporary-luxury-dining-room: https://unsplash.com/photos/1758448500631-644bb3c1c942
+- light-wood-cubby-sideboard: https://unsplash.com/photos/1758974782657-e5ada4b01c3c
+- cherry-wood-dining-set: https://unsplash.com/photos/1758977245854-b0ea036e0ce2
+- oak-table-autumn-view: https://unsplash.com/photos/1761658652336-95d31ce1d806
+- white-kitchen-black-pendants: https://unsplash.com/photos/1484154218962-a197022b5858
+- long-galley-oak-kitchen: https://unsplash.com/photos/1502005097973-6a7082348e28
+- farmhouse-white-island-kitchen: https://unsplash.com/photos/1507089947368-19c1da9775ae
+- vintage-plate-rack-kitchen: https://unsplash.com/photos/1529423374493-8b2f78fd2437
+- wood-trim-range-hood-kitchen: https://unsplash.com/photos/1535230387253-9cd5be991a86
+- white-marble-waterfall-kitchen: https://unsplash.com/photos/1556912173-3bb406ef7e77
+- yellow-gloss-kitchen: https://unsplash.com/photos/1559554704-0f74b35a8718
+- white-island-crystal-chandelier: https://unsplash.com/photos/1565183928294-7063f23ce0f8
+- navy-island-white-kitchen: https://unsplash.com/photos/1571843439991-dd2b8e051966
+- classic-white-l-kitchen: https://unsplash.com/photos/1588854337221-4cf9fa96059c
+- graphite-handleless-kitchen: https://unsplash.com/photos/1588854337236-6889d631faa8
+- white-kitchen-dome-pendant: https://unsplash.com/photos/1591924450983-b8f7587ea332
+- geometric-pendant-white-kitchen: https://unsplash.com/photos/1596205250168-c3583813eea0
+- charcoal-lower-cabinets-kitchen: https://unsplash.com/photos/1600489000022-c2086d79f9d4
+- matte-black-l-kitchen: https://unsplash.com/photos/1600684388091-627109f3cd60
+- warm-white-u-kitchen: https://unsplash.com/photos/1601760561441-16420502c7e0
+- grey-island-open-kitchen: https://unsplash.com/photos/1602028915047-37269d1a73f7
+- white-kitchen-woven-chairs: https://unsplash.com/photos/1609347744403-2306e8a9ae27
+- walnut-panel-kitchen: https://unsplash.com/photos/1610733374054-59454fe657cd
+- garden-view-cream-kitchen: https://unsplash.com/photos/1617228069096-4638a7ffc906
+- grey-blue-island-kitchen: https://unsplash.com/photos/1618069455797-267de9e22126
+- open-plan-white-island-kitchen: https://unsplash.com/photos/1628745277862-bc0b2d68c50c
+- rustic-farmhouse-kitchen: https://unsplash.com/photos/1628797285815-453c1d0d21e3
+- dark-kitchen-wave-light: https://unsplash.com/photos/1632583824020-937ae9564495
+- navy-wood-island-kitchen: https://unsplash.com/photos/1633109611134-c41b5c0bbc1a
+- white-island-four-stools: https://unsplash.com/photos/1638886043487-72d203fa66b6
+- grey-builtin-oven-kitchen: https://unsplash.com/photos/1639405069836-f82aa6dcb900
+- copper-pendant-island-kitchen: https://unsplash.com/photos/1649083048391-1c9e82472f65
+- sage-green-kitchen: https://unsplash.com/photos/1652918320929-2e905ad068de
+- granite-island-black-stools: https://unsplash.com/photos/1665067687320-a21e174ed245
+- light-grey-marble-kitchen: https://unsplash.com/photos/1665507279638-5b48073c637b
+- minimal-white-handleless-kitchen: https://unsplash.com/photos/1665771080265-62e101266dd9
+- wood-and-grey-galley-kitchen: https://unsplash.com/photos/1668026694348-b73c5eb5e299
+- walk-in-pantry-shelving: https://unsplash.com/photos/1668911491507-be365acf69ee
+- terracotta-sage-kitchen: https://unsplash.com/photos/1669103148197-539672dbdeff
+- woven-pendant-island-kitchen: https://unsplash.com/photos/1672631279070-baa1b56a68ac
+- grey-gloss-led-kitchen: https://unsplash.com/photos/1682662045846-77f6e1ce55b4
+- marble-waterfall-island-gold-stools: https://unsplash.com/photos/1682888813913-e13f18692019
+- white-gold-luxury-kitchen: https://unsplash.com/photos/1683629357963-adf2b1fa9ad9
+- ring-light-white-island: https://unsplash.com/photos/1686023858216-4f54c853acf2
+- white-navy-open-kitchen: https://unsplash.com/photos/1686056040167-1e3dead46d9a
+- walnut-island-white-kitchen: https://unsplash.com/photos/1687942918532-69295473701d
+- black-modern-kitchen-garden: https://unsplash.com/photos/1696986681606-b156ccd761c5
+- dark-wood-bar-kitchen: https://unsplash.com/photos/1699852676054-a55370ac4c7a
+- cream-shaker-slatted-kitchen: https://unsplash.com/photos/1701421047855-d7bafd8d6f69
+- grey-island-globe-pendants: https://unsplash.com/photos/1704383014594-01bc24b6b840
+- carved-antique-chest-drawers: https://unsplash.com/photos/1544691560-fc2053d97726
+- cream-panelled-wardrobe: https://unsplash.com/photos/1553098455-d1392a0428d0
+- walnut-two-door-wardrobe: https://unsplash.com/photos/1558997519-83ea9252edf8
+- white-builtin-closet-drawers: https://unsplash.com/photos/1573311392049-4186e3a47e9c
+- walnut-eight-drawer-dresser: https://unsplash.com/photos/1579283111509-855c7eea1c49
+- natural-wood-drawer-chest: https://unsplash.com/photos/1579656381254-1a60dc1ee3f4
+- bow-front-mahogany-dresser: https://unsplash.com/photos/1603112089080-3ef8f7bb9dcf
+- black-wide-dresser: https://unsplash.com/photos/1609799545166-347a5ba518cc
+- teak-mid-century-dresser: https://unsplash.com/photos/1612908317776-a3afde8232fa
+- white-gloss-drawer-unit: https://unsplash.com/photos/1615492271163-520ad402e96d
+- open-white-clothing-rail: https://unsplash.com/photos/1630904989936-da6328c2f92d
+- lit-dressing-room-vanity: https://unsplash.com/photos/1631067128698-2f4f8ce87e28
+- glass-door-wardrobe-bedroom: https://unsplash.com/photos/1631889993877-71e193bf79b8
+- white-handleless-wardrobe-bench: https://unsplash.com/photos/1643949914877-b20f30792c1e
+- grey-walk-in-closet-island: https://unsplash.com/photos/1649361811423-a55616f7ab11
+- white-wardrobe-shoe-niche: https://unsplash.com/photos/1683181181300-44c0c991a2cf
+- blue-painted-dresser: https://unsplash.com/photos/1683731332610-23d833f5871f
+- white-closet-shoe-shelves: https://unsplash.com/photos/1687953413905-731f620177ae
+- grey-low-drawer-chest: https://unsplash.com/photos/1690310588492-fc8f92bff323
+- painted-folk-armoire: https://unsplash.com/photos/1706363175973-4c1b2c2382d0
+- white-walnut-sideboard-dresser: https://unsplash.com/photos/1719035271030-c4f941639aaf
+- white-closet-pull-out-drawers: https://unsplash.com/photos/1721044168675-b577e899413d
+- white-closet-oval-mirror: https://unsplash.com/photos/1721044168710-d1686a588a51
+- beige-wardrobe-safe-shelves: https://unsplash.com/photos/1631048834949-85e003d913c9
+- black-frame-open-wardrobe: https://unsplash.com/photos/1721742604452-87a1daf6f5c4
+- white-sliding-door-wardrobe: https://unsplash.com/photos/1721901944646-8b7da57bea7e
+- white-closet-glass-drawers: https://unsplash.com/photos/1722606486160-982bc90fafac
+- wood-walk-in-wardrobe-drawers: https://unsplash.com/photos/1722859183750-fdf609e56b99
+- shaker-closet-bag-shelves: https://unsplash.com/photos/1723810740457-5cc956c46f01
+- orange-tall-drawer-cabinet: https://unsplash.com/photos/1736842320241-fdb787c5d261
+- dark-walnut-wardrobe-wall: https://unsplash.com/photos/1737898422812-54c83e3811ff
+- walk-in-closet-island-view: https://unsplash.com/photos/1757524625335-0b7f62089dd2
+- white-wardrobe-round-knobs: https://unsplash.com/photos/1758975715211-3f56eb1056ab
+- grey-white-tall-wardrobes: https://unsplash.com/photos/1766245456954-4822cabf63ff
+- black-dresser-round-mirror: https://unsplash.com/photos/1772567732956-08e173d62f49
+- open-wood-clothes-rack: https://unsplash.com/photos/1774271694598-4619fb174764
+- black-frame-dressing-vanity: https://unsplash.com/photos/1774301211236-dab64d553241
+- white-wardrobe-hanging-rail: https://unsplash.com/photos/1646592491352-b1c02c48e72a
+- classic-wood-vanity-dresser: https://unsplash.com/photos/1780662835101-efe145c028cc
+- dark-dressing-room-mirror: https://unsplash.com/photos/1781473377372-8690a514c152
+- white-gold-handle-wardrobe: https://unsplash.com/photos/1782730951536-d81badeca960
+- light-oak-wardrobe-wall: https://unsplash.com/photos/1784651858840-0f077fad4e1e
+- bedroom-oak-wardrobe-tv: https://unsplash.com/photos/1784653549472-d04445c406c3
+- vintage-pine-chest: https://unsplash.com/photos/1785245647514-f106e2d058f9
+- minimal-hanging-wardrobe: https://unsplash.com/photos/1785395407788-71b829c98bb4
+- tall-walnut-chest: https://unsplash.com/photos/1786953835509-950e265ed7c8
+- rustic-panel-double-door: https://unsplash.com/photos/1490717164730-d639c415a82a
+- arched-wood-entrance-door: https://unsplash.com/photos/1503898362-59e068e7f9d8
+- twin-arched-townhouse-doors: https://unsplash.com/photos/1506636366880-b083d2cb2f34
+- lavender-georgian-door: https://unsplash.com/photos/1510266988780-b681a96dca2a
+- flush-white-interior-door: https://unsplash.com/photos/1513492503952-08111373606b
+- carved-double-door-glass-panels: https://unsplash.com/photos/1530982937671-bc00141b5d79
+- ornate-glazed-double-door: https://unsplash.com/photos/1532365199385-0b4f6222fcfa
+- white-panel-double-door: https://unsplash.com/photos/1533675586938-594c2986e0f6
+- plum-painted-panel-door: https://unsplash.com/photos/1536160885591-301854e2ed04
+- black-frame-glass-door: https://unsplash.com/photos/1537199322506-85bfd51c0601
+- curved-panel-white-door: https://unsplash.com/photos/1542354642-233af003db87
+- grand-arched-iron-wood-door: https://unsplash.com/photos/1542586895-fdc666ad559c
+- yellow-front-door: https://unsplash.com/photos/1546728682-0b16cf85b8de
+- tall-white-double-door: https://unsplash.com/photos/1561111283-8eff0e921cf6
+- teal-weathered-double-door: https://unsplash.com/photos/1566018676010-5383a672649e
+- arched-oak-double-door-stone: https://unsplash.com/photos/1566653223195-e09604588c9f
+- green-panel-entrance-door: https://unsplash.com/photos/1568030435780-83ffc4e18ed9
+- flush-oak-door-lever-handle: https://unsplash.com/photos/1574588822710-475a38fe3371
+- wood-veneer-bathroom-door: https://unsplash.com/photos/1585412727096-409979b24724
+- barn-style-double-door: https://unsplash.com/photos/1604030257097-28a4e530d773
+- white-door-brass-knocker: https://unsplash.com/photos/1615130791247-22aaf73d9c68
+- fan-arch-carriage-door: https://unsplash.com/photos/1620564453957-6c6add1e9c19
+- honey-oak-double-door: https://unsplash.com/photos/1620887147081-68a8eb3cc66c
+- carved-arched-double-door: https://unsplash.com/photos/1630579083524-e3ac854edb46
+- golden-panel-double-door: https://unsplash.com/photos/1659283878936-7221f7b29303
+- moorish-studded-door: https://unsplash.com/photos/1672753566566-ee74b7d5bf8b
+- modern-oak-double-door: https://unsplash.com/photos/1677468678917-310526a5ab15
+- natural-wood-panel-door: https://unsplash.com/photos/1682450195449-32ab08ddf7e7
+- baroque-carved-door: https://unsplash.com/photos/1759642796125-613c1d85333a
+- ornate-carved-pivot-door: https://unsplash.com/photos/1759742268827-2bf1588d0282
+- grey-double-door-brass: https://unsplash.com/photos/1760891734583-f865cfb00af2
+- hand-carved-antique-doors: https://unsplash.com/photos/1760954684307-77e2960b3465
+- dark-wood-pivot-door: https://unsplash.com/photos/1764592119348-0aaeab50e2d0
+- mahogany-glazed-entrance-door: https://unsplash.com/photos/1766229492236-e5dc5f0eb4ed
+- painted-rococo-double-door: https://unsplash.com/photos/1767554261704-dbd33d222616
+- orange-door-corridor-view: https://unsplash.com/photos/1768307198334-d176402a3f3d
+- weathered-plank-double-door: https://unsplash.com/photos/1770919720487-08121ba8c05d
+- geometric-inlay-double-door: https://unsplash.com/photos/1771846866337-c758b1a9d428
+- glazed-panel-wooden-door: https://unsplash.com/photos/1775328688323-30cdf0c2e316
+- moroccan-arched-wood-door: https://unsplash.com/photos/1775663472566-a97cc2f1d4f0
+- modern-walnut-entrance-door: https://unsplash.com/photos/1776632001065-ad9efe3ee60e
+- cherry-panel-door: https://unsplash.com/photos/1777210577551-f313ed651abf
+- white-half-glass-door: https://unsplash.com/photos/1779107940287-3344f421a1a6
+- antique-dark-double-door: https://unsplash.com/photos/1792942977154-80c12ef311fa
+- burgundy-carved-door: https://unsplash.com/photos/1794379695181-403c2a5f31c0
+- studded-grey-wood-doors: https://unsplash.com/photos/1794856204324-cf3745d7ad32
+- panoramic-boardroom-table: https://unsplash.com/photos/1431540015161-0bf868a2d407
+- green-wall-meeting-room: https://unsplash.com/photos/1462826303086-329426d1aef5
+- compact-console-desk: https://unsplash.com/photos/1486946255434-2466348c2166
+- loft-office-meeting-table: https://unsplash.com/photos/1497366811353-6870744d04b2
+- creative-wooden-desk: https://unsplash.com/photos/1502810190503-8303352d0dd1
+- live-edge-meeting-table: https://unsplash.com/photos/1517502884422-41eaead166d4
+- white-trestle-desk: https://unsplash.com/photos/1518455027359-f3f8164ba6bd
+- white-desk-shelving-nook: https://unsplash.com/photos/1531668720450-39cf1563fab9
+- slatted-wall-round-table: https://unsplash.com/photos/1540760029765-138c8f6d2eac
+- dark-wall-l-desk: https://unsplash.com/photos/1564540574859-0dfb63985953
+- oval-meeting-table-leather-chairs: https://unsplash.com/photos/1571624436279-b272aff752b5
+- oak-meeting-table-black-legs: https://unsplash.com/photos/1572025442348-511bdcae389b
+- grey-desk-studio-setup: https://unsplash.com/photos/1587522384446-64daf3e2689a
+- oak-desk-dual-monitor: https://unsplash.com/photos/1594636797501-ef436e157819
+- executive-office-teal-chairs: https://unsplash.com/photos/1595846723416-99a641e1231a
+- green-wall-home-office: https://unsplash.com/photos/1600494603989-9650cf6ddd3d
+- vintage-desk-ring-light: https://unsplash.com/photos/1608083176703-45dd07d07a7d
+- standing-desk-wood-top: https://unsplash.com/photos/1623177623442-979c1e42c255
+- warm-wood-desk-window: https://unsplash.com/photos/1625107399301-a78ae8d2a1fe
+- attic-workstation-desk: https://unsplash.com/photos/1633789638578-eef0da1dc063
+- minimal-home-office-lounge: https://unsplash.com/photos/1641998148499-cb6b55a3c0d3
+- forest-view-standing-desk: https://unsplash.com/photos/1681418659069-eef28d44aeab
+- mid-century-study-bookcase: https://unsplash.com/photos/1697807665472-908cfe732b8e
+- walnut-executive-desk: https://unsplash.com/photos/1704655295066-681e61ecca6b
+- white-executive-desk-lounge: https://unsplash.com/photos/1705909770198-7e83c24e1616
+- open-plan-white-workstations: https://unsplash.com/photos/1706689656095-168768dc20a5
+- wooden-cube-bookshelf-office: https://unsplash.com/photos/1708161885729-63faff807840
+- dark-wood-desk-monitor: https://unsplash.com/photos/1708200216322-9463ac285552
+- curved-executive-conference-desk: https://unsplash.com/photos/1713930517067-77e4d9c0f01f
+- mahogany-boardroom-leather-chairs: https://unsplash.com/photos/1729551610680-c6ea05b08937
+- white-adjustable-desk: https://unsplash.com/photos/1741880893442-66f56ad8f3a4
+- oak-desk-music-setup: https://unsplash.com/photos/1762983870490-63e5ba07105b
+- classic-dark-wood-office: https://unsplash.com/photos/1764410481612-7544525b2991
+- wood-panelled-meeting-room: https://unsplash.com/photos/1764810815228-b7f9432eec5c
+- builtin-desk-library-wall: https://unsplash.com/photos/1766330977451-de1b64b5e641
+- vintage-desk-model-ship: https://unsplash.com/photos/1766431015004-315aa01141f9
+- executive-desk-blue-bookcase: https://unsplash.com/photos/1767786330387-5cef0327b6c1
+- wall-to-wall-wooden-desk: https://unsplash.com/photos/1772475385509-93fd87a2d4ba
+- antique-secretary-desk: https://unsplash.com/photos/1773606517379-098687ee08b2
+- skyline-office-lounge: https://unsplash.com/photos/1774186184398-1cc2da3d029e
+- slatted-ceiling-conference-room: https://unsplash.com/photos/1777264935754-aa53096c2d68
+- white-drawer-desk-wall: https://unsplash.com/photos/1777896193454-8b4863264f0b
+- city-view-boardroom: https://unsplash.com/photos/1779700210487-a01758a3c55a
+- classic-study-writing-bureau: https://unsplash.com/photos/1780245992135-6d3b6ca77a49
+- fluted-reception-desk: https://unsplash.com/photos/1784012980517-005c26585344
+- dual-monitor-city-desk: https://unsplash.com/photos/1787931419487-858097072332
+- library-wall-rolling-ladder: https://unsplash.com/photos/1536965764833-5971e0abed7c
+- honey-oak-bookcase-ladder: https://unsplash.com/photos/1573219093925-cea25da23f54
+- mahogany-grid-shelving: https://unsplash.com/photos/1580628881159-4eae247a6bf5
+- white-builtin-library-wall: https://unsplash.com/photos/1593670755950-603e1d6184b9
+- oak-cube-bookcase-wall: https://unsplash.com/photos/1594620302200-9a762244a156
+- library-wall-piano-room: https://unsplash.com/photos/1641910531704-c64ea00273c2
+- white-bookcase-tv-niche: https://unsplash.com/photos/1684146571479-818a8ce8996f
+- white-display-cabinetry: https://unsplash.com/photos/1776482128068-ba954badc879
+- cabin-library-reading-room: https://unsplash.com/photos/1777896067223-9990008a07d7
+- floating-shelves-tv-unit: https://unsplash.com/photos/1781031928578-c7110ee40617
+- light-wood-wall-unit-shelves: https://unsplash.com/photos/1781032392300-ed3bdf78ef4c
+- white-double-vanity-marble: https://unsplash.com/photos/1564540579594-0930edb6de43
+- reclaimed-wood-bath-vanity: https://unsplash.com/photos/1604769319166-010643ace337
+- teak-vanity-black-handles: https://unsplash.com/photos/1613849925580-8ef3bc1cf219
+- green-vanity-arched-mirrors: https://unsplash.com/photos/1682888818696-906287d759f5
+- oak-shaker-double-vanity: https://unsplash.com/photos/1712878696612-cca889b13e1d
+- wood-vanity-bright-bathroom: https://unsplash.com/photos/1759691337823-5b348f5fd98d
+- stone-top-floating-vanity: https://unsplash.com/photos/1763485956235-0f9a1217f58c
+- walnut-vanity-round-mirror: https://unsplash.com/photos/1765745518739-bd8225374713
+- sage-double-vanity-brass: https://unsplash.com/photos/1770987685744-630d3c2494bd
+- twin-wood-vanities-oval-mirrors: https://unsplash.com/photos/1771681278446-6f8eb0c7323f
+- floating-wood-vanity-led-mirrors: https://unsplash.com/photos/1792270219825-f6a8761472e5
+- sculptural-wooden-staircase: https://unsplash.com/photos/1584950967742-2d5ddfa3c840
+- spiral-wooden-staircase: https://unsplash.com/photos/1589772424745-2c50f74e113b
+- minimal-wooden-stair-treads: https://unsplash.com/photos/1591638212063-c2f69701a931
+- ornate-spiral-staircase: https://unsplash.com/photos/1617126481205-cdf29da03b41
+- carved-spiral-handrail: https://unsplash.com/photos/1712506243496-39dded877074
+- classic-oak-staircase: https://unsplash.com/photos/1713184359231-832519897def
+- curved-wood-clad-staircase: https://unsplash.com/photos/1758801305205-3974771d2a0c
+- entry-hall-stair-console: https://unsplash.com/photos/1771354959667-96360bf59eab
+- wood-console-open-shelf: https://unsplash.com/photos/1609879938030-31acdeded104
+- scandi-console-table: https://unsplash.com/photos/1624304314520-8acb626f91f9
+- sculptural-entry-console: https://unsplash.com/photos/1778731525521-d0e6477b1bda
+- red-wood-hall-console: https://unsplash.com/photos/1787784492282-807886e950f6
+- white-drawer-console: https://unsplash.com/photos/1788223900715-641af24db423
+- black-arched-console: https://unsplash.com/photos/1784653549130-67586c49f016
+- slatted-tv-wall-shelves: https://unsplash.com/photos/1667510436110-79d3dabc2008
+- tv-wall-desk-lit-shelves: https://unsplash.com/photos/1757344454271-bad02eff9fda
+- geometric-panel-tv-unit: https://unsplash.com/photos/1760155089939-1c9d2a45c0e8
+- slatted-wall-living-room: https://unsplash.com/photos/1701422052139-e72ee5e67249
+- wood-panelled-study-corner: https://unsplash.com/photos/1736281512973-d17ef05f9709
+- rattan-door-sideboard: https://unsplash.com/photos/1696774276977-131fc18de2a0
+- louvered-shoe-cabinet: https://unsplash.com/photos/1697998907021-196c2ebc0370
+- builtin-shoe-niche: https://unsplash.com/photos/1779239358464-c56d867a4763
+- glazed-builtin-hall-cabinet: https://unsplash.com/photos/1776482128060-dc64101dbb65
+- window-seat-reading-nook: https://unsplash.com/photos/1776482128072-898fb8a242bd

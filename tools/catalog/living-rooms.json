@@ -1,0 +1,784 @@
+[
+ {
+  "id": "1484101403633-562f891dc89a",
+  "slug": "light-grey-tufted-sofa",
+  "name": {
+   "en": "Light Grey Tufted Sofa",
+   "ar": "كنبة رمادية فاتحة منجّدة"
+  },
+  "short": {
+   "en": "A compact light grey sofa with button tufting and colourful cushions.",
+   "ar": "كنبة رمادية فاتحة مدمجة بتنجيد بالأزرار ووسائد ملونة."
+  },
+  "description": {
+   "en": "A compact light grey sofa with button tufting and colourful cushions. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبة رمادية فاتحة مدمجة بتنجيد بالأزرار ووسائد ملونة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1493663284031-b7e3aefcae8e",
+  "slug": "grey-tufted-sofa-coffee-table",
+  "name": {
+   "en": "Grey Tufted Sofa with Coffee Table",
+   "ar": "كنبة رمادية مع طاولة قهوة"
+  },
+  "short": {
+   "en": "A grey tufted sofa with teal cushions and a white wooden coffee table.",
+   "ar": "كنبة رمادية منجّدة بوسائد تركوازية وطاولة قهوة خشبية بيضاء."
+  },
+  "description": {
+   "en": "A grey tufted sofa with teal cushions and a white wooden coffee table. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبة رمادية منجّدة بوسائد تركوازية وطاولة قهوة خشبية بيضاء. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1549187774-b4e9b0445b41",
+  "slug": "cognac-leather-sofa",
+  "name": {
+   "en": "Cognac Leather Sofa",
+   "ar": "كنبة جلد بلون الكونياك"
+  },
+  "short": {
+   "en": "A sleek cognac leather sofa on slim black legs.",
+   "ar": "كنبة جلد أنيقة بلون الكونياك على أرجل سوداء رفيعة."
+  },
+  "description": {
+   "en": "A sleek cognac leather sofa on slim black legs. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبة جلد أنيقة بلون الكونياك على أرجل سوداء رفيعة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1550581190-9c1c48d21d6c",
+  "slug": "charcoal-corner-sofa",
+  "name": {
+   "en": "Charcoal Corner Sofa",
+   "ar": "كنبة ركنة فحمية"
+  },
+  "short": {
+   "en": "A dark L-shaped sofa with round nesting coffee tables on a patterned rug.",
+   "ar": "كنبة ركنة داكنة على شكل حرف L مع طاولات قهوة دائرية متداخلة."
+  },
+  "description": {
+   "en": "A dark L-shaped sofa with round nesting coffee tables on a patterned rug. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبة ركنة داكنة على شكل حرف L مع طاولات قهوة دائرية متداخلة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1554995207-c18c203602cb",
+  "slug": "open-plan-tan-sofa",
+  "name": {
+   "en": "Open-Plan Living with Tan Sofa",
+   "ar": "معيشة مفتوحة بكنبة بنية فاتحة"
+  },
+  "short": {
+   "en": "A tan sofa in a bright open-plan living area with a green accent wall.",
+   "ar": "كنبة بنية فاتحة في معيشة مفتوحة مضيئة مع حائط أخضر."
+  },
+  "description": {
+   "en": "A tan sofa in a bright open-plan living area with a green accent wall. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبة بنية فاتحة في معيشة مفتوحة مضيئة مع حائط أخضر. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1567016432779-094069958ea5",
+  "slug": "rust-orange-sofa",
+  "name": {
+   "en": "Rust Orange Sofa",
+   "ar": "كنبة برتقالية"
+  },
+  "short": {
+   "en": "A rust-orange fabric sofa on wooden legs with a pink cushion.",
+   "ar": "كنبة قماش برتقالية على أرجل خشبية مع وسادة وردية."
+  },
+  "description": {
+   "en": "A rust-orange fabric sofa on wooden legs with a pink cushion. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبة قماش برتقالية على أرجل خشبية مع وسادة وردية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1573866926487-a1865558a9cf",
+  "slug": "chesterfield-leather-sofa",
+  "name": {
+   "en": "Chesterfield Leather Sofa",
+   "ar": "كنبة تشيسترفيلد جلد"
+  },
+  "short": {
+   "en": "A classic dark brown chesterfield sofa with deep button tufting.",
+   "ar": "كنبة تشيسترفيلد كلاسيكية بنية داكنة بتنجيد عميق بالأزرار."
+  },
+  "description": {
+   "en": "A classic dark brown chesterfield sofa with deep button tufting. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبة تشيسترفيلد كلاسيكية بنية داكنة بتنجيد عميق بالأزرار. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1581428982868-e410dd047a90",
+  "slug": "live-edge-coffee-table",
+  "name": {
+   "en": "Live-Edge Coffee Table",
+   "ar": "طاولة قهوة بحافة طبيعية"
+  },
+  "short": {
+   "en": "A natural live-edge wooden coffee table on hairpin legs in front of a sofa.",
+   "ar": "طاولة قهوة خشبية بحافة طبيعية على أرجل معدنية رفيعة."
+  },
+  "description": {
+   "en": "A natural live-edge wooden coffee table on hairpin legs in front of a sofa. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "طاولة قهوة خشبية بحافة طبيعية على أرجل معدنية رفيعة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1585128792020-803d29415281",
+  "slug": "mid-century-sideboard-armchair",
+  "name": {
+   "en": "Mid-Century Sideboard and Armchair",
+   "ar": "بوفيه ميد سينشري وكرسي"
+  },
+  "short": {
+   "en": "A warm wooden mid-century sideboard beside a soft upholstered armchair.",
+   "ar": "بوفيه خشبي دافئ بطراز منتصف القرن بجوار كرسي منجّد."
+  },
+  "description": {
+   "en": "A warm wooden mid-century sideboard beside a soft upholstered armchair. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "بوفيه خشبي دافئ بطراز منتصف القرن بجوار كرسي منجّد. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "left"
+ },
+ {
+  "id": "1592229506151-845940174bb0",
+  "slug": "classic-sitting-room-gilded-art",
+  "name": {
+   "en": "Classic Sitting Room",
+   "ar": "صالون كلاسيكي"
+  },
+  "short": {
+   "en": "A traditional sitting room with patterned sofas and a large gilded painting.",
+   "ar": "صالون تقليدي بكنب منقوش ولوحة كبيرة بإطار مذهّب."
+  },
+  "description": {
+   "en": "A traditional sitting room with patterned sofas and a large gilded painting. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "صالون تقليدي بكنب منقوش ولوحة كبيرة بإطار مذهّب. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1598928506311-c55ded91a20c",
+  "slug": "white-builtin-shelves-lounge",
+  "name": {
+   "en": "Lounge with White Built-in Shelves",
+   "ar": "معيشة بمكتبات مدمجة بيضاء"
+  },
+  "short": {
+   "en": "A grey and white lounge framed by built-in shelving and a coffered ceiling.",
+   "ar": "معيشة رمادية وبيضاء تحيطها مكتبات مدمجة وسقف مقسم."
+  },
+  "description": {
+   "en": "A grey and white lounge framed by built-in shelving and a coffered ceiling. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "معيشة رمادية وبيضاء تحيطها مكتبات مدمجة وسقف مقسم. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1600121848594-d8644e57abab",
+  "slug": "grey-sofas-media-wall",
+  "name": {
+   "en": "Grey Sofas with Media Wall",
+   "ar": "كنب رمادي مع حائط تلفزيون"
+  },
+  "short": {
+   "en": "Grey sofas facing a dark media unit in a symmetrical living room.",
+   "ar": "كنب رمادي أمام وحدة تلفزيون داكنة في معيشة متناسقة."
+  },
+  "description": {
+   "en": "Grey sofas facing a dark media unit in a symmetrical living room. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنب رمادي أمام وحدة تلفزيون داكنة في معيشة متناسقة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1604061986761-d9d0cc41b0d1",
+  "slug": "emerald-velvet-sofa",
+  "name": {
+   "en": "Emerald Velvet Sofa",
+   "ar": "كنبة مخمل زمردية"
+  },
+  "short": {
+   "en": "An emerald velvet sofa with a wood and metal coffee table.",
+   "ar": "كنبة مخمل زمردية مع طاولة قهوة من الخشب والمعدن."
+  },
+  "description": {
+   "en": "An emerald velvet sofa with a wood and metal coffee table. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبة مخمل زمردية مع طاولة قهوة من الخشب والمعدن. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1605365070248-299a182a2ca6",
+  "slug": "curved-white-sectional",
+  "name": {
+   "en": "Curved White Sectional",
+   "ar": "كنبة ركنة بيضاء منحنية"
+  },
+  "short": {
+   "en": "A long white sectional sofa with a round wooden coffee table on a shaggy rug.",
+   "ar": "كنبة ركنة بيضاء طويلة مع طاولة قهوة خشبية دائرية."
+  },
+  "description": {
+   "en": "A long white sectional sofa with a round wooden coffee table on a shaggy rug. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبة ركنة بيضاء طويلة مع طاولة قهوة خشبية دائرية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1605774337664-7a846e9cdf17",
+  "slug": "olive-sofa-oval-table",
+  "name": {
+   "en": "Olive Sofa with Oval Table",
+   "ar": "كنبة زيتونية وطاولة بيضاوية"
+  },
+  "short": {
+   "en": "An olive-green sofa with a sculptural oval wooden coffee table.",
+   "ar": "كنبة خضراء زيتونية مع طاولة قهوة خشبية بيضاوية."
+  },
+  "description": {
+   "en": "An olive-green sofa with a sculptural oval wooden coffee table. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبة خضراء زيتونية مع طاولة قهوة خشبية بيضاوية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1616047006789-b7af5afb8c20",
+  "slug": "caramel-chaise-sectional",
+  "name": {
+   "en": "Caramel Chaise Sectional",
+   "ar": "كنبة ركنة كراميل"
+  },
+  "short": {
+   "en": "A caramel sofa with chaise, ladder shelf and arched mirror.",
+   "ar": "كنبة كراميل بمسند ممتد ورف سلّمي ومرآة مقوسة."
+  },
+  "description": {
+   "en": "A caramel sofa with chaise, ladder shelf and arched mirror. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبة كراميل بمسند ممتد ورف سلّمي ومرآة مقوسة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "right"
+ },
+ {
+  "id": "1618221195710-dd6b41faaea6",
+  "slug": "warm-lounge-wooden-coffee-table",
+  "name": {
+   "en": "Warm Lounge with Wooden Table",
+   "ar": "معيشة دافئة بطاولة خشبية"
+  },
+  "short": {
+   "en": "A grey sofa set around a wooden coffee table with leather poufs.",
+   "ar": "طقم كنب رمادي حول طاولة قهوة خشبية مع بفات جلدية."
+  },
+  "description": {
+   "en": "A grey sofa set around a wooden coffee table with leather poufs. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "طقم كنب رمادي حول طاولة قهوة خشبية مع بفات جلدية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1628744876497-eb30460be9f6",
+  "slug": "twin-sofas-linear-fireplace",
+  "name": {
+   "en": "Twin Sofas with Linear Fireplace",
+   "ar": "كنبتان متقابلتان مع مدفأة طولية"
+  },
+  "short": {
+   "en": "Two grey sofas facing each other in front of a linear fireplace.",
+   "ar": "كنبتان رماديتان متقابلتان أمام مدفأة طولية."
+  },
+  "description": {
+   "en": "Two grey sofas facing each other in front of a linear fireplace. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبتان رماديتان متقابلتان أمام مدفأة طولية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1630585308572-f53438fc684f",
+  "slug": "teal-sofa-wood-panelling",
+  "name": {
+   "en": "Teal Sofa with Wood Panelling",
+   "ar": "كنبة تركوازية مع تكسية خشب"
+  },
+  "short": {
+   "en": "A teal sofa against light wood wall panels with a stone coffee table.",
+   "ar": "كنبة تركوازية أمام ألواح خشبية فاتحة مع طاولة حجرية."
+  },
+  "description": {
+   "en": "A teal sofa against light wood wall panels with a stone coffee table. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبة تركوازية أمام ألواح خشبية فاتحة مع طاولة حجرية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1631510083755-11ecb5172d81",
+  "slug": "green-tufted-sofa-art",
+  "name": {
+   "en": "Green Tufted Sofa with Art",
+   "ar": "كنبة خضراء منجّدة مع لوحات"
+  },
+  "short": {
+   "en": "A green tufted sofa with bright cushions under modern abstract art.",
+   "ar": "كنبة خضراء منجّدة بوسائد ملونة أسفل لوحات تجريدية."
+  },
+  "description": {
+   "en": "A green tufted sofa with bright cushions under modern abstract art. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبة خضراء منجّدة بوسائد ملونة أسفل لوحات تجريدية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1631510390389-c1e4fb20ff31",
+  "slug": "bright-boho-living-room",
+  "name": {
+   "en": "Bright Boho Living Room",
+   "ar": "معيشة بوهيمية مضيئة"
+  },
+  "short": {
+   "en": "Cream armchairs, a wooden console and rattan mirrors in a sunlit room.",
+   "ar": "كراسي كريمية وكونسول خشبي ومرايا خيزران في غرفة مشمسة."
+  },
+  "description": {
+   "en": "Cream armchairs, a wooden console and rattan mirrors in a sunlit room. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كراسي كريمية وكونسول خشبي ومرايا خيزران في غرفة مشمسة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1631679706909-1844bbd07221",
+  "slug": "cream-sofa-rattan-mirrors",
+  "name": {
+   "en": "Cream Sofa with Rattan Mirrors",
+   "ar": "كنبة كريمية مع مرايا خيزران"
+  },
+  "short": {
+   "en": "A cream sofa and boucle chairs beneath round rattan mirrors.",
+   "ar": "كنبة كريمية وكراسي بوكليه أسفل مرايا خيزران دائرية."
+  },
+  "description": {
+   "en": "A cream sofa and boucle chairs beneath round rattan mirrors. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبة كريمية وكراسي بوكليه أسفل مرايا خيزران دائرية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1633505899118-4ca6bd143043",
+  "slug": "white-sofas-block-table",
+  "name": {
+   "en": "White Sofas with Wooden Block Table",
+   "ar": "كنب أبيض مع طاولة خشبية مكعبة"
+  },
+  "short": {
+   "en": "White sofas around a chunky reclaimed-look wooden coffee table.",
+   "ar": "كنب أبيض حول طاولة قهوة خشبية سميكة."
+  },
+  "description": {
+   "en": "White sofas around a chunky reclaimed-look wooden coffee table. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنب أبيض حول طاولة قهوة خشبية سميكة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1633604712918-6ab1173d0ecd",
+  "slug": "slatted-tv-wall-white",
+  "name": {
+   "en": "Slatted TV Wall",
+   "ar": "حائط تلفزيون بشرائح خشبية"
+  },
+  "short": {
+   "en": "A wall-mounted TV on vertical wooden slats above a white floating cabinet.",
+   "ar": "تلفزيون على حائط شرائح خشبية رأسية فوق وحدة بيضاء معلقة."
+  },
+  "description": {
+   "en": "A wall-mounted TV on vertical wooden slats above a white floating cabinet. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "تلفزيون على حائط شرائح خشبية رأسية فوق وحدة بيضاء معلقة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1648881806148-e5c51179c826",
+  "slug": "grey-panelled-lounge",
+  "name": {
+   "en": "Grey Panelled Lounge",
+   "ar": "معيشة بألواح رمادية"
+  },
+  "short": {
+   "en": "A grey panelled living room with a white sofa and sculptural decor.",
+   "ar": "معيشة بألواح جدارية رمادية مع كنبة بيضاء وديكورات نحتية."
+  },
+  "description": {
+   "en": "A grey panelled living room with a white sofa and sculptural decor. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "معيشة بألواح جدارية رمادية مع كنبة بيضاء وديكورات نحتية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1691480152351-4b3f2c89ccff",
+  "slug": "tan-leather-tufted-sofa",
+  "name": {
+   "en": "Tan Leather Tufted Sofa",
+   "ar": "كنبة جلد بنية منجّدة"
+  },
+  "short": {
+   "en": "A tan leather sofa with tufted seat cushions and bolster pillows.",
+   "ar": "كنبة جلد بنية بمقاعد منجّدة ووسائد أسطوانية."
+  },
+  "description": {
+   "en": "A tan leather sofa with tufted seat cushions and bolster pillows. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبة جلد بنية بمقاعد منجّدة ووسائد أسطوانية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1697979778391-4253efde199d",
+  "slug": "marble-media-wall-unit",
+  "name": {
+   "en": "Marble-Look Media Wall Unit",
+   "ar": "وحدة تلفزيون بحائط رخامي"
+  },
+  "short": {
+   "en": "A TV wall with marble-look panels, open shelves and a long floating console.",
+   "ar": "حائط تلفزيون بألواح بمظهر رخامي ورفوف مفتوحة وكونسول طويل."
+  },
+  "description": {
+   "en": "A TV wall with marble-look panels, open shelves and a long floating console. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "حائط تلفزيون بألواح بمظهر رخامي ورفوف مفتوحة وكونسول طويل. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1699901524286-41a46a4cd5c8",
+  "slug": "green-sofa-marble-table",
+  "name": {
+   "en": "Green Sofa with Marble Table",
+   "ar": "كنبة خضراء مع طاولة رخامية"
+  },
+  "short": {
+   "en": "A green sofa with a square marble coffee table on a vintage rug.",
+   "ar": "كنبة خضراء مع طاولة قهوة رخامية مربعة على سجادة عتيقة."
+  },
+  "description": {
+   "en": "A green sofa with a square marble coffee table on a vintage rug. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبة خضراء مع طاولة قهوة رخامية مربعة على سجادة عتيقة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1699901526274-c095e5859eac",
+  "slug": "carved-classic-sofa",
+  "name": {
+   "en": "Carved Classic Sofa",
+   "ar": "كنبة كلاسيكية منحوتة"
+  },
+  "short": {
+   "en": "A carved white-framed sofa with lavender upholstery against a brick wall.",
+   "ar": "كنبة بإطار أبيض منحوت وتنجيد بنفسجي أمام حائط طوب."
+  },
+  "description": {
+   "en": "A carved white-framed sofa with lavender upholstery against a brick wall. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبة بإطار أبيض منحوت وتنجيد بنفسجي أمام حائط طوب. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1701422522251-332666e37ed3",
+  "slug": "fireplace-media-wall-navy-chairs",
+  "name": {
+   "en": "Fireplace Media Wall",
+   "ar": "حائط تلفزيون مع مدفأة"
+  },
+  "short": {
+   "en": "A dark media wall with fireplace and navy velvet armchairs.",
+   "ar": "حائط تلفزيون داكن مع مدفأة وكراسي مخمل كحلية."
+  },
+  "description": {
+   "en": "A dark media wall with fireplace and navy velvet armchairs. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "حائط تلفزيون داكن مع مدفأة وكراسي مخمل كحلية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1705321963943-de94bb3f0dd3",
+  "slug": "white-sectional-oval-tables",
+  "name": {
+   "en": "White Sectional with Oval Tables",
+   "ar": "كنبة ركنة بيضاء مع طاولات بيضاوية"
+  },
+  "short": {
+   "en": "A white sectional with oval wooden coffee tables and a globe pendant.",
+   "ar": "كنبة ركنة بيضاء مع طاولات قهوة بيضاوية وإضاءة كروية."
+  },
+  "description": {
+   "en": "A white sectional with oval wooden coffee tables and a globe pendant. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبة ركنة بيضاء مع طاولات قهوة بيضاوية وإضاءة كروية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1720247520881-672bc136da8a",
+  "slug": "white-tv-wall-cove-ceiling",
+  "name": {
+   "en": "White TV Wall with Cove Ceiling",
+   "ar": "حائط تلفزيون أبيض مع سقف مضاء"
+  },
+  "short": {
+   "en": "A white panelled TV wall under a lit cove ceiling with a round table.",
+   "ar": "حائط تلفزيون أبيض بألواح تحت سقف بإضاءة مخفية وطاولة دائرية."
+  },
+  "description": {
+   "en": "A white panelled TV wall under a lit cove ceiling with a round table. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "حائط تلفزيون أبيض بألواح تحت سقف بإضاءة مخفية وطاولة دائرية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1734455945410-d5c232138dba",
+  "slug": "navy-velvet-sofa",
+  "name": {
+   "en": "Navy Velvet Sofa",
+   "ar": "كنبة مخمل كحلية"
+  },
+  "short": {
+   "en": "A deep navy tufted velvet sofa on wooden legs against a white wall.",
+   "ar": "كنبة مخمل كحلية منجّدة على أرجل خشبية أمام حائط أبيض."
+  },
+  "description": {
+   "en": "A deep navy tufted velvet sofa on wooden legs against a white wall. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبة مخمل كحلية منجّدة على أرجل خشبية أمام حائط أبيض. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1738168259543-d0c58e2b91ed",
+  "slug": "concrete-wood-tv-wall",
+  "name": {
+   "en": "Concrete and Wood TV Wall",
+   "ar": "حائط تلفزيون خرسانة وخشب"
+  },
+  "short": {
+   "en": "A TV mounted between concrete-look and dark wood wall panels.",
+   "ar": "تلفزيون بين ألواح بمظهر خرساني وألواح خشبية داكنة."
+  },
+  "description": {
+   "en": "A TV mounted between concrete-look and dark wood wall panels. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "تلفزيون بين ألواح بمظهر خرساني وألواح خشبية داكنة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1745429523637-60f5986cc1db",
+  "slug": "walnut-slat-tv-wall-lighting",
+  "name": {
+   "en": "Walnut Slat TV Wall with Lighting",
+   "ar": "حائط تلفزيون بشرائح جوز ومضاء"
+  },
+  "short": {
+   "en": "A walnut-tone slatted TV wall with lit shelves and a marble console.",
+   "ar": "حائط تلفزيون بشرائح بلون الجوز ورفوف مضاءة وكونسول رخامي."
+  },
+  "description": {
+   "en": "A walnut-tone slatted TV wall with lit shelves and a marble console. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "حائط تلفزيون بشرائح بلون الجوز ورفوف مضاءة وكونسول رخامي. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1746439324747-bdda31a83533",
+  "slug": "classic-dark-wood-media-wall",
+  "name": {
+   "en": "Classic Dark Wood Media Wall",
+   "ar": "حائط تلفزيون خشبي كلاسيكي"
+  },
+  "short": {
+   "en": "A rich dark wood entertainment wall with display niches.",
+   "ar": "حائط تلفزيون من الخشب الداكن بتجاويف عرض."
+  },
+  "description": {
+   "en": "A rich dark wood entertainment wall with display niches. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "حائط تلفزيون من الخشب الداكن بتجاويف عرض. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1757524503555-b62633f47670",
+  "slug": "leather-lounge-fireplace",
+  "name": {
+   "en": "Leather Lounge with Fireplace",
+   "ar": "معيشة جلد مع مدفأة"
+  },
+  "short": {
+   "en": "Leather seating facing a marble fireplace with large garden windows.",
+   "ar": "مقاعد جلدية أمام مدفأة رخامية ونوافذ كبيرة على الحديقة."
+  },
+  "description": {
+   "en": "Leather seating facing a marble fireplace with large garden windows. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مقاعد جلدية أمام مدفأة رخامية ونوافذ كبيرة على الحديقة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1758448511322-8bfc73daf606",
+  "slug": "beige-sectional-wood-panels",
+  "name": {
+   "en": "Beige Sectional with Wood Panels",
+   "ar": "كنبة ركنة بيج مع ألواح خشبية"
+  },
+  "short": {
+   "en": "A beige sectional in a long living room with wood panelling and lit niches.",
+   "ar": "كنبة ركنة بيج في معيشة طويلة بألواح خشبية وتجاويف مضاءة."
+  },
+  "description": {
+   "en": "A beige sectional in a long living room with wood panelling and lit niches. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبة ركنة بيج في معيشة طويلة بألواح خشبية وتجاويف مضاءة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1760072513367-55182245e76c",
+  "slug": "open-living-dining-wood-slats",
+  "name": {
+   "en": "Open Living Room with Wood Slats",
+   "ar": "معيشة مفتوحة بشرائح خشبية"
+  },
+  "short": {
+   "en": "A beige sofa and marble table in an open plan space with slatted ceiling.",
+   "ar": "كنبة بيج وطاولة رخامية في مساحة مفتوحة بسقف شرائح."
+  },
+  "description": {
+   "en": "A beige sofa and marble table in an open plan space with slatted ceiling. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبة بيج وطاولة رخامية في مساحة مفتوحة بسقف شرائح. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1761725406659-088c97a81fc0",
+  "slug": "classic-cream-sofa-set",
+  "name": {
+   "en": "Classic Cream Sofa Set",
+   "ar": "طقم كنب كلاسيكي كريمي"
+  },
+  "short": {
+   "en": "A cream sofa set around a wooden coffee table in a bright classic room.",
+   "ar": "طقم كنب كريمي حول طاولة قهوة خشبية في غرفة كلاسيكية مضيئة."
+  },
+  "description": {
+   "en": "A cream sofa set around a wooden coffee table in a bright classic room. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "طقم كنب كريمي حول طاولة قهوة خشبية في غرفة كلاسيكية مضيئة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1762280237536-90b449615e8e",
+  "slug": "white-shiplap-sideboard",
+  "name": {
+   "en": "White Sideboard with Shiplap Wall",
+   "ar": "بوفيه أبيض مع حائط ألواح"
+  },
+  "short": {
+   "en": "A white panelled sideboard below a mounted TV on a shiplap wall.",
+   "ar": "بوفيه أبيض بألواح أسفل تلفزيون على حائط ألواح خشبية."
+  },
+  "description": {
+   "en": "A white panelled sideboard below a mounted TV on a shiplap wall. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "بوفيه أبيض بألواح أسفل تلفزيون على حائط ألواح خشبية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1768144092684-c1a5dd6c7aad",
+  "slug": "curved-cream-sofa-wood-wall",
+  "name": {
+   "en": "Curved Cream Sofa with Wood Wall",
+   "ar": "كنبة كريمية منحنية مع حائط خشبي"
+  },
+  "short": {
+   "en": "A curved cream sofa with round tables against warm wood wall panels.",
+   "ar": "كنبة كريمية منحنية مع طاولات دائرية أمام ألواح خشبية دافئة."
+  },
+  "description": {
+   "en": "A curved cream sofa with round tables against warm wood wall panels. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبة كريمية منحنية مع طاولات دائرية أمام ألواح خشبية دافئة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1768511731493-d3c2aa483bb5",
+  "slug": "leather-sectional-classic-room",
+  "name": {
+   "en": "Leather Sectional Living Room",
+   "ar": "معيشة بكنبة ركنة جلد"
+  },
+  "short": {
+   "en": "A dark leather sectional and chesterfield chair around a wooden table.",
+   "ar": "كنبة ركنة جلد داكنة وكرسي تشيسترفيلد حول طاولة خشبية."
+  },
+  "description": {
+   "en": "A dark leather sectional and chesterfield chair around a wooden table. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبة ركنة جلد داكنة وكرسي تشيسترفيلد حول طاولة خشبية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1773867567704-6e39f26a5655",
+  "slug": "black-slat-tv-fireplace-wall",
+  "name": {
+   "en": "Black Slat TV and Fireplace Wall",
+   "ar": "حائط تلفزيون ومدفأة بشرائح سوداء"
+  },
+  "short": {
+   "en": "A TV and fireplace set into a white wall beside black vertical slats.",
+   "ar": "تلفزيون ومدفأة في حائط أبيض بجوار شرائح سوداء رأسية."
+  },
+  "description": {
+   "en": "A TV and fireplace set into a white wall beside black vertical slats. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "تلفزيون ومدفأة في حائط أبيض بجوار شرائح سوداء رأسية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1774199496664-a9690967be5a",
+  "slug": "art-deco-lounge-fireplace",
+  "name": {
+   "en": "Contemporary Lounge with Fireplace",
+   "ar": "معيشة عصرية مع مدفأة"
+  },
+  "short": {
+   "en": "A low cream sofa and orange accents facing a fireplace and abstract art.",
+   "ar": "كنبة كريمية منخفضة ولمسات برتقالية أمام مدفأة ولوحة تجريدية."
+  },
+  "description": {
+   "en": "A low cream sofa and orange accents facing a fireplace and abstract art. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كنبة كريمية منخفضة ولمسات برتقالية أمام مدفأة ولوحة تجريدية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1774716925888-190de2471de2",
+  "slug": "white-gloss-tv-cabinetry",
+  "name": {
+   "en": "White Gloss TV Cabinetry",
+   "ar": "وحدة تلفزيون بيضاء لامعة"
+  },
+  "short": {
+   "en": "A full wall of white gloss cabinets with a lit TV recess.",
+   "ar": "حائط كامل من الوحدات البيضاء اللامعة بتجويف تلفزيون مضاء."
+  },
+  "description": {
+   "en": "A full wall of white gloss cabinets with a lit TV recess. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "حائط كامل من الوحدات البيضاء اللامعة بتجويف تلفزيون مضاء. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ }
+]

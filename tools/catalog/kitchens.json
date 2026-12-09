@@ -1,0 +1,818 @@
+[
+ {
+  "id": "1484154218962-a197022b5858",
+  "slug": "white-kitchen-black-pendants",
+  "name": {
+   "en": "White Kitchen with Black Pendants",
+   "ar": "مطبخ أبيض بإضاءة سوداء معلقة"
+  },
+  "short": {
+   "en": "White shaker cabinets, a breakfast bar and black pendant lights.",
+   "ar": "وحدات بيضاء كلاسيكية مع بار إفطار وإضاءة معلقة سوداء."
+  },
+  "description": {
+   "en": "White shaker cabinets, a breakfast bar and black pendant lights. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات بيضاء كلاسيكية مع بار إفطار وإضاءة معلقة سوداء. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1502005097973-6a7082348e28",
+  "slug": "long-galley-oak-kitchen",
+  "name": {
+   "en": "Long Galley Oak Kitchen",
+   "ar": "مطبخ ممر طويل بخشب فاتح"
+  },
+  "short": {
+   "en": "A long galley kitchen with oak-look tall units and a white island run.",
+   "ar": "مطبخ ممر طويل بوحدات طويلة بلون الخشب وجزيرة بيضاء."
+  },
+  "description": {
+   "en": "A long galley kitchen with oak-look tall units and a white island run. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مطبخ ممر طويل بوحدات طويلة بلون الخشب وجزيرة بيضاء. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1507089947368-19c1da9775ae",
+  "slug": "farmhouse-white-island-kitchen",
+  "name": {
+   "en": "Farmhouse White Island Kitchen",
+   "ar": "مطبخ ريفي أبيض بجزيرة"
+  },
+  "short": {
+   "en": "A white farmhouse kitchen with a wide island, globe pendants and wood beam.",
+   "ar": "مطبخ ريفي أبيض بجزيرة عريضة وإضاءة كروية وكمرة خشبية."
+  },
+  "description": {
+   "en": "A white farmhouse kitchen with a wide island, globe pendants and wood beam. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مطبخ ريفي أبيض بجزيرة عريضة وإضاءة كروية وكمرة خشبية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1529423374493-8b2f78fd2437",
+  "slug": "vintage-plate-rack-kitchen",
+  "name": {
+   "en": "Vintage Kitchen with Plate Rack",
+   "ar": "مطبخ عتيق برف أطباق"
+  },
+  "short": {
+   "en": "Wooden plate racks and open shelves above a classic sage sink cabinet.",
+   "ar": "رفوف أطباق خشبية فوق وحدة حوض كلاسيكية بلون أخضر هادئ."
+  },
+  "description": {
+   "en": "Wooden plate racks and open shelves above a classic sage sink cabinet. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "رفوف أطباق خشبية فوق وحدة حوض كلاسيكية بلون أخضر هادئ. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1535230387253-9cd5be991a86",
+  "slug": "wood-trim-range-hood-kitchen",
+  "name": {
+   "en": "Kitchen with Wood-Trim Hood",
+   "ar": "مطبخ بشفاط بإطار خشبي"
+  },
+  "short": {
+   "en": "A white plaster range hood with a wooden band and floating wood shelves.",
+   "ar": "شفاط أبيض بشريط خشبي ورفوف خشبية معلقة."
+  },
+  "description": {
+   "en": "A white plaster range hood with a wooden band and floating wood shelves. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "شفاط أبيض بشريط خشبي ورفوف خشبية معلقة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1556912173-3bb406ef7e77",
+  "slug": "white-marble-waterfall-kitchen",
+  "name": {
+   "en": "White Kitchen with Marble Waterfall",
+   "ar": "مطبخ أبيض برخام منسدل"
+  },
+  "short": {
+   "en": "White cabinets, glass-front uppers and a marble waterfall counter.",
+   "ar": "وحدات بيضاء بأبواب زجاجية علوية ورخامة منسدلة."
+  },
+  "description": {
+   "en": "White cabinets, glass-front uppers and a marble waterfall counter. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات بيضاء بأبواب زجاجية علوية ورخامة منسدلة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "left"
+ },
+ {
+  "id": "1559554704-0f74b35a8718",
+  "slug": "yellow-gloss-kitchen",
+  "name": {
+   "en": "Yellow Gloss Kitchen",
+   "ar": "مطبخ أصفر لامع"
+  },
+  "short": {
+   "en": "A bold U-shaped kitchen in glossy yellow and grey cabinets.",
+   "ar": "مطبخ على شكل U بوحدات صفراء ورمادية لامعة."
+  },
+  "description": {
+   "en": "A bold U-shaped kitchen in glossy yellow and grey cabinets. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مطبخ على شكل U بوحدات صفراء ورمادية لامعة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1565183928294-7063f23ce0f8",
+  "slug": "white-island-crystal-chandelier",
+  "name": {
+   "en": "White Island Kitchen with Chandelier",
+   "ar": "مطبخ أبيض بجزيرة وثريا"
+  },
+  "short": {
+   "en": "A white kitchen with grey island, bar stools and crystal chandelier.",
+   "ar": "مطبخ أبيض بجزيرة رمادية وكراسي بار وثريا كريستال."
+  },
+  "description": {
+   "en": "A white kitchen with grey island, bar stools and crystal chandelier. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مطبخ أبيض بجزيرة رمادية وكراسي بار وثريا كريستال. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1571843439991-dd2b8e051966",
+  "slug": "navy-island-white-kitchen",
+  "name": {
+   "en": "White Kitchen with Navy Island",
+   "ar": "مطبخ أبيض بجزيرة كحلية"
+  },
+  "short": {
+   "en": "Glossy white cabinets with a navy island, dark worktop and pendants.",
+   "ar": "وحدات بيضاء لامعة مع جزيرة كحلية ورخامة داكنة."
+  },
+  "description": {
+   "en": "Glossy white cabinets with a navy island, dark worktop and pendants. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات بيضاء لامعة مع جزيرة كحلية ورخامة داكنة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1588854337221-4cf9fa96059c",
+  "slug": "classic-white-l-kitchen",
+  "name": {
+   "en": "Classic White L-Shaped Kitchen",
+   "ar": "مطبخ أبيض كلاسيكي على شكل L"
+  },
+  "short": {
+   "en": "A classic white L-shaped kitchen with stainless appliances and pendant.",
+   "ar": "مطبخ أبيض كلاسيكي على شكل L بأجهزة ستانلس وإضاءة معلقة."
+  },
+  "description": {
+   "en": "A classic white L-shaped kitchen with stainless appliances and pendant. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مطبخ أبيض كلاسيكي على شكل L بأجهزة ستانلس وإضاءة معلقة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1588854337236-6889d631faa8",
+  "slug": "graphite-handleless-kitchen",
+  "name": {
+   "en": "Graphite Handleless Kitchen",
+   "ar": "مطبخ جرافيتي بدون مقابض"
+  },
+  "short": {
+   "en": "Dark graphite cabinets with under-lighting and a marble island end.",
+   "ar": "وحدات بلون الجرافيت مع إضاءة سفلية وطرف جزيرة رخامي."
+  },
+  "description": {
+   "en": "Dark graphite cabinets with under-lighting and a marble island end. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات بلون الجرافيت مع إضاءة سفلية وطرف جزيرة رخامي. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1591924450983-b8f7587ea332",
+  "slug": "white-kitchen-dome-pendant",
+  "name": {
+   "en": "White Kitchen with Dome Pendant",
+   "ar": "مطبخ أبيض بإضاءة قبة"
+  },
+  "short": {
+   "en": "A white kitchen with glass-front uppers, island and black dome light.",
+   "ar": "مطبخ أبيض بوحدات علوية زجاجية وجزيرة وإضاءة قبة سوداء."
+  },
+  "description": {
+   "en": "A white kitchen with glass-front uppers, island and black dome light. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مطبخ أبيض بوحدات علوية زجاجية وجزيرة وإضاءة قبة سوداء. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1596205250168-c3583813eea0",
+  "slug": "geometric-pendant-white-kitchen",
+  "name": {
+   "en": "White Kitchen with Geometric Lights",
+   "ar": "مطبخ أبيض بإضاءة هندسية"
+  },
+  "short": {
+   "en": "White shaker units with geometric wire pendants over the island.",
+   "ar": "وحدات بيضاء مع إضاءة سلكية هندسية فوق الجزيرة."
+  },
+  "description": {
+   "en": "White shaker units with geometric wire pendants over the island. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات بيضاء مع إضاءة سلكية هندسية فوق الجزيرة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1600489000022-c2086d79f9d4",
+  "slug": "charcoal-lower-cabinets-kitchen",
+  "name": {
+   "en": "Charcoal and White Kitchen",
+   "ar": "مطبخ فحمي وأبيض"
+  },
+  "short": {
+   "en": "Charcoal lower cabinets, open wooden shelves and white tile walls.",
+   "ar": "وحدات سفلية فحمية ورفوف خشبية مفتوحة وحائط سيراميك أبيض."
+  },
+  "description": {
+   "en": "Charcoal lower cabinets, open wooden shelves and white tile walls. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات سفلية فحمية ورفوف خشبية مفتوحة وحائط سيراميك أبيض. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1600684388091-627109f3cd60",
+  "slug": "matte-black-l-kitchen",
+  "name": {
+   "en": "Matte Black L-Shaped Kitchen",
+   "ar": "مطبخ أسود مطفي على شكل L"
+  },
+  "short": {
+   "en": "Matte black cabinets with a white worktop and black chimney hood.",
+   "ar": "وحدات سوداء مطفية مع رخامة بيضاء وشفاط أسود."
+  },
+  "description": {
+   "en": "Matte black cabinets with a white worktop and black chimney hood. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات سوداء مطفية مع رخامة بيضاء وشفاط أسود. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1601760561441-16420502c7e0",
+  "slug": "warm-white-u-kitchen",
+  "name": {
+   "en": "Warm White U-Shaped Kitchen",
+   "ar": "مطبخ أبيض دافئ على شكل U"
+  },
+  "short": {
+   "en": "A U-shaped white kitchen with under-cabinet lighting and farmhouse sink.",
+   "ar": "مطبخ أبيض على شكل U بإضاءة أسفل الوحدات وحوض ريفي."
+  },
+  "description": {
+   "en": "A U-shaped white kitchen with under-cabinet lighting and farmhouse sink. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مطبخ أبيض على شكل U بإضاءة أسفل الوحدات وحوض ريفي. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1602028915047-37269d1a73f7",
+  "slug": "grey-island-open-kitchen",
+  "name": {
+   "en": "Open Kitchen with Grey Island",
+   "ar": "مطبخ مفتوح بجزيرة رمادية"
+  },
+  "short": {
+   "en": "A grey island beneath three pendants in a bright open kitchen.",
+   "ar": "جزيرة رمادية أسفل ثلاث إضاءات معلقة في مطبخ مفتوح."
+  },
+  "description": {
+   "en": "A grey island beneath three pendants in a bright open kitchen. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "جزيرة رمادية أسفل ثلاث إضاءات معلقة في مطبخ مفتوح. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1609347744403-2306e8a9ae27",
+  "slug": "white-kitchen-woven-chairs",
+  "name": {
+   "en": "White Kitchen with Woven Chairs",
+   "ar": "مطبخ أبيض بكراسي منسوجة"
+  },
+  "short": {
+   "en": "A white kitchen with a marble table, woven chairs and floating shelves.",
+   "ar": "مطبخ أبيض بطاولة رخامية وكراسي منسوجة ورفوف معلقة."
+  },
+  "description": {
+   "en": "A white kitchen with a marble table, woven chairs and floating shelves. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مطبخ أبيض بطاولة رخامية وكراسي منسوجة ورفوف معلقة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1610733374054-59454fe657cd",
+  "slug": "walnut-panel-kitchen",
+  "name": {
+   "en": "Walnut Panel Kitchen",
+   "ar": "مطبخ بألواح خشب الجوز"
+  },
+  "short": {
+   "en": "Rich walnut-tone panels with a built-in fridge and wooden island.",
+   "ar": "ألواح بلون الجوز مع ثلاجة مدمجة وجزيرة خشبية."
+  },
+  "description": {
+   "en": "Rich walnut-tone panels with a built-in fridge and wooden island. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "ألواح بلون الجوز مع ثلاجة مدمجة وجزيرة خشبية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1617228069096-4638a7ffc906",
+  "slug": "garden-view-cream-kitchen",
+  "name": {
+   "en": "Cream Kitchen with Garden View",
+   "ar": "مطبخ كريمي بإطلالة على الحديقة"
+  },
+  "short": {
+   "en": "Cream cabinets around a large window overlooking the garden.",
+   "ar": "وحدات كريمية حول نافذة كبيرة تطل على الحديقة."
+  },
+  "description": {
+   "en": "Cream cabinets around a large window overlooking the garden. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات كريمية حول نافذة كبيرة تطل على الحديقة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1618069455797-267de9e22126",
+  "slug": "grey-blue-island-kitchen",
+  "name": {
+   "en": "Grey-Blue Island Kitchen",
+   "ar": "مطبخ بجزيرة رمادية مزرقة"
+  },
+  "short": {
+   "en": "Grey-blue cabinets with a marble island, copper pendants and stools.",
+   "ar": "وحدات رمادية مزرقة مع جزيرة رخامية وإضاءة نحاسية."
+  },
+  "description": {
+   "en": "Grey-blue cabinets with a marble island, copper pendants and stools. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات رمادية مزرقة مع جزيرة رخامية وإضاءة نحاسية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1628745277862-bc0b2d68c50c",
+  "slug": "open-plan-white-island-kitchen",
+  "name": {
+   "en": "Open-Plan White Island Kitchen",
+   "ar": "مطبخ مفتوح بجزيرة بيضاء"
+  },
+  "short": {
+   "en": "A long white island with wood-front cabinets in an open living space.",
+   "ar": "جزيرة بيضاء طويلة بوحدات خشبية في مساحة معيشة مفتوحة."
+  },
+  "description": {
+   "en": "A long white island with wood-front cabinets in an open living space. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "جزيرة بيضاء طويلة بوحدات خشبية في مساحة معيشة مفتوحة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1628797285815-453c1d0d21e3",
+  "slug": "rustic-farmhouse-kitchen",
+  "name": {
+   "en": "Rustic Farmhouse Kitchen",
+   "ar": "مطبخ ريفي"
+  },
+  "short": {
+   "en": "A rustic wooden table, hanging copper pans and a woven pendant.",
+   "ar": "طاولة خشبية ريفية وأوانٍ نحاسية معلقة وإضاءة منسوجة."
+  },
+  "description": {
+   "en": "A rustic wooden table, hanging copper pans and a woven pendant. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "طاولة خشبية ريفية وأوانٍ نحاسية معلقة وإضاءة منسوجة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1632583824020-937ae9564495",
+  "slug": "dark-kitchen-wave-light",
+  "name": {
+   "en": "Dark Kitchen with Wave Light",
+   "ar": "مطبخ داكن بإضاءة موجية"
+  },
+  "short": {
+   "en": "Dark cabinetry with a wooden bar top, teal stools and a wave light.",
+   "ar": "وحدات داكنة مع بار خشبي وكراسي تركوازية وإضاءة موجية."
+  },
+  "description": {
+   "en": "Dark cabinetry with a wooden bar top, teal stools and a wave light. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات داكنة مع بار خشبي وكراسي تركوازية وإضاءة موجية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1633109611134-c41b5c0bbc1a",
+  "slug": "navy-wood-island-kitchen",
+  "name": {
+   "en": "Navy Kitchen with Wood Island",
+   "ar": "مطبخ كحلي بجزيرة خشبية"
+  },
+  "short": {
+   "en": "Navy cabinets with patterned tiles and a wooden-front island.",
+   "ar": "وحدات كحلية مع بلاط منقوش وجزيرة بواجهة خشبية."
+  },
+  "description": {
+   "en": "Navy cabinets with patterned tiles and a wooden-front island. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات كحلية مع بلاط منقوش وجزيرة بواجهة خشبية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1638886043487-72d203fa66b6",
+  "slug": "white-island-four-stools",
+  "name": {
+   "en": "White Island with Four Stools",
+   "ar": "جزيرة بيضاء بأربعة كراسي"
+  },
+  "short": {
+   "en": "A bright white kitchen with a long island and four white bar stools.",
+   "ar": "مطبخ أبيض مضيء بجزيرة طويلة وأربعة كراسي بار بيضاء."
+  },
+  "description": {
+   "en": "A bright white kitchen with a long island and four white bar stools. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مطبخ أبيض مضيء بجزيرة طويلة وأربعة كراسي بار بيضاء. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1639405069836-f82aa6dcb900",
+  "slug": "grey-builtin-oven-kitchen",
+  "name": {
+   "en": "Grey Kitchen with Built-in Ovens",
+   "ar": "مطبخ رمادي بأفران مدمجة"
+  },
+  "short": {
+   "en": "Grey cabinets with stacked built-in ovens and a glass hob.",
+   "ar": "وحدات رمادية مع أفران مدمجة فوق بعضها وسطح طهي زجاجي."
+  },
+  "description": {
+   "en": "Grey cabinets with stacked built-in ovens and a glass hob. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات رمادية مع أفران مدمجة فوق بعضها وسطح طهي زجاجي. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1649083048391-1c9e82472f65",
+  "slug": "copper-pendant-island-kitchen",
+  "name": {
+   "en": "Island Kitchen with Copper Pendants",
+   "ar": "مطبخ بجزيرة وإضاءة نحاسية"
+  },
+  "short": {
+   "en": "A white island with leather stools under copper cone pendants.",
+   "ar": "جزيرة بيضاء مع كراسي جلدية أسفل إضاءة نحاسية مخروطية."
+  },
+  "description": {
+   "en": "A white island with leather stools under copper cone pendants. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "جزيرة بيضاء مع كراسي جلدية أسفل إضاءة نحاسية مخروطية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1652918320929-2e905ad068de",
+  "slug": "sage-green-kitchen",
+  "name": {
+   "en": "Sage Green Kitchen",
+   "ar": "مطبخ أخضر هادئ"
+  },
+  "short": {
+   "en": "Sage green cabinets with a grey-wash wooden island.",
+   "ar": "وحدات خضراء هادئة مع جزيرة خشبية رمادية."
+  },
+  "description": {
+   "en": "Sage green cabinets with a grey-wash wooden island. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات خضراء هادئة مع جزيرة خشبية رمادية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1665067687320-a21e174ed245",
+  "slug": "granite-island-black-stools",
+  "name": {
+   "en": "Granite Island Kitchen",
+   "ar": "مطبخ بجزيرة جرانيت"
+  },
+  "short": {
+   "en": "A large granite island with black leather stools and glass pendants.",
+   "ar": "جزيرة جرانيت كبيرة مع كراسي جلد سوداء وإضاءة زجاجية."
+  },
+  "description": {
+   "en": "A large granite island with black leather stools and glass pendants. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "جزيرة جرانيت كبيرة مع كراسي جلد سوداء وإضاءة زجاجية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1665507279638-5b48073c637b",
+  "slug": "light-grey-marble-kitchen",
+  "name": {
+   "en": "Light Grey Kitchen with Marble",
+   "ar": "مطبخ رمادي فاتح برخام"
+  },
+  "short": {
+   "en": "Light grey cabinets and a white island on marble flooring.",
+   "ar": "وحدات رمادية فاتحة وجزيرة بيضاء على أرضية رخامية."
+  },
+  "description": {
+   "en": "Light grey cabinets and a white island on marble flooring. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات رمادية فاتحة وجزيرة بيضاء على أرضية رخامية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1665771080265-62e101266dd9",
+  "slug": "minimal-white-handleless-kitchen",
+  "name": {
+   "en": "Minimal White Kitchen",
+   "ar": "مطبخ أبيض بسيط"
+  },
+  "short": {
+   "en": "Clean white cabinets with a black tap and minimal detailing.",
+   "ar": "وحدات بيضاء نظيفة مع خلاط أسود وتفاصيل بسيطة."
+  },
+  "description": {
+   "en": "Clean white cabinets with a black tap and minimal detailing. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات بيضاء نظيفة مع خلاط أسود وتفاصيل بسيطة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1668026694348-b73c5eb5e299",
+  "slug": "wood-and-grey-galley-kitchen",
+  "name": {
+   "en": "Wood and Grey Galley Kitchen",
+   "ar": "مطبخ ممر بالخشب والرمادي"
+  },
+  "short": {
+   "en": "A galley kitchen mixing grey units, wood tall units and a white island.",
+   "ar": "مطبخ ممر يجمع وحدات رمادية ووحدات خشبية وجزيرة بيضاء."
+  },
+  "description": {
+   "en": "A galley kitchen mixing grey units, wood tall units and a white island. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مطبخ ممر يجمع وحدات رمادية ووحدات خشبية وجزيرة بيضاء. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1668911491507-be365acf69ee",
+  "slug": "walk-in-pantry-shelving",
+  "name": {
+   "en": "Walk-in Pantry Shelving",
+   "ar": "رفوف مخزن مطبخ"
+  },
+  "short": {
+   "en": "White wrap-around pantry shelves for appliances and supplies.",
+   "ar": "رفوف بيضاء محيطة لمخزن المطبخ للأجهزة والمستلزمات."
+  },
+  "description": {
+   "en": "White wrap-around pantry shelves for appliances and supplies. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "رفوف بيضاء محيطة لمخزن المطبخ للأجهزة والمستلزمات. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1669103148197-539672dbdeff",
+  "slug": "terracotta-sage-kitchen",
+  "name": {
+   "en": "Terracotta and Sage Kitchen",
+   "ar": "مطبخ تيراكوتا وأخضر"
+  },
+  "short": {
+   "en": "Sage uppers and terracotta lower cabinets with a black worktop.",
+   "ar": "وحدات علوية خضراء وسفلية بلون التيراكوتا مع رخامة سوداء."
+  },
+  "description": {
+   "en": "Sage uppers and terracotta lower cabinets with a black worktop. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات علوية خضراء وسفلية بلون التيراكوتا مع رخامة سوداء. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1672631279070-baa1b56a68ac",
+  "slug": "woven-pendant-island-kitchen",
+  "name": {
+   "en": "Island Kitchen with Woven Pendants",
+   "ar": "مطبخ بجزيرة وإضاءة منسوجة"
+  },
+  "short": {
+   "en": "A white island under two woven pendants with wooden stools.",
+   "ar": "جزيرة بيضاء أسفل إضاءتين منسوجتين مع كراسي خشبية."
+  },
+  "description": {
+   "en": "A white island under two woven pendants with wooden stools. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "جزيرة بيضاء أسفل إضاءتين منسوجتين مع كراسي خشبية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1682662045846-77f6e1ce55b4",
+  "slug": "grey-gloss-led-kitchen",
+  "name": {
+   "en": "Grey Gloss Kitchen with LED",
+   "ar": "مطبخ رمادي لامع مع إضاءة"
+  },
+  "short": {
+   "en": "Grey gloss cabinets with LED strips and a marble backsplash.",
+   "ar": "وحدات رمادية لامعة مع شرائط إضاءة وخلفية رخامية."
+  },
+  "description": {
+   "en": "Grey gloss cabinets with LED strips and a marble backsplash. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات رمادية لامعة مع شرائط إضاءة وخلفية رخامية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1682888813913-e13f18692019",
+  "slug": "marble-waterfall-island-gold-stools",
+  "name": {
+   "en": "Marble Island with Gold Stools",
+   "ar": "جزيرة رخامية بكراسي ذهبية"
+  },
+  "short": {
+   "en": "A marble waterfall island with gold-frame stools in a bright kitchen.",
+   "ar": "جزيرة رخامية منسدلة مع كراسي بإطار ذهبي في مطبخ مضيء."
+  },
+  "description": {
+   "en": "A marble waterfall island with gold-frame stools in a bright kitchen. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "جزيرة رخامية منسدلة مع كراسي بإطار ذهبي في مطبخ مضيء. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1683629357963-adf2b1fa9ad9",
+  "slug": "white-gold-luxury-kitchen",
+  "name": {
+   "en": "White and Gold Luxury Kitchen",
+   "ar": "مطبخ أبيض وذهبي فاخر"
+  },
+  "short": {
+   "en": "A white kitchen with gold accents, marble floor and lit shelving.",
+   "ar": "مطبخ أبيض بلمسات ذهبية وأرضية رخامية ورفوف مضاءة."
+  },
+  "description": {
+   "en": "A white kitchen with gold accents, marble floor and lit shelving. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مطبخ أبيض بلمسات ذهبية وأرضية رخامية ورفوف مضاءة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1686023858216-4f54c853acf2",
+  "slug": "ring-light-white-island",
+  "name": {
+   "en": "White Island with Ring Light",
+   "ar": "جزيرة بيضاء بإضاءة دائرية"
+  },
+  "short": {
+   "en": "A white island with wooden stools under a ring pendant.",
+   "ar": "جزيرة بيضاء مع كراسي خشبية أسفل إضاءة دائرية."
+  },
+  "description": {
+   "en": "A white island with wooden stools under a ring pendant. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "جزيرة بيضاء مع كراسي خشبية أسفل إضاءة دائرية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1686056040167-1e3dead46d9a",
+  "slug": "white-navy-open-kitchen",
+  "name": {
+   "en": "White and Navy Open Kitchen",
+   "ar": "مطبخ مفتوح أبيض وكحلي"
+  },
+  "short": {
+   "en": "White uppers with a navy island and open wooden shelves.",
+   "ar": "وحدات علوية بيضاء مع جزيرة كحلية ورفوف خشبية مفتوحة."
+  },
+  "description": {
+   "en": "White uppers with a navy island and open wooden shelves. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات علوية بيضاء مع جزيرة كحلية ورفوف خشبية مفتوحة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1687942918532-69295473701d",
+  "slug": "walnut-island-white-kitchen",
+  "name": {
+   "en": "White Kitchen with Walnut Island",
+   "ar": "مطبخ أبيض بجزيرة جوز"
+  },
+  "short": {
+   "en": "A white kitchen with a walnut-front island and globe pendants.",
+   "ar": "مطبخ أبيض بجزيرة بواجهة جوز وإضاءة كروية."
+  },
+  "description": {
+   "en": "A white kitchen with a walnut-front island and globe pendants. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مطبخ أبيض بجزيرة بواجهة جوز وإضاءة كروية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1696986681606-b156ccd761c5",
+  "slug": "black-modern-kitchen-garden",
+  "name": {
+   "en": "Black Modern Kitchen",
+   "ar": "مطبخ أسود عصري"
+  },
+  "short": {
+   "en": "Black cabinets and shelving with a grey island and garden light.",
+   "ar": "وحدات ورفوف سوداء مع جزيرة رمادية وإضاءة طبيعية."
+  },
+  "description": {
+   "en": "Black cabinets and shelving with a grey island and garden light. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات ورفوف سوداء مع جزيرة رمادية وإضاءة طبيعية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1699852676054-a55370ac4c7a",
+  "slug": "dark-wood-bar-kitchen",
+  "name": {
+   "en": "Dark Kitchen with Wooden Bar",
+   "ar": "مطبخ داكن ببار خشبي"
+  },
+  "short": {
+   "en": "Dark cabinets with a wooden bar counter and white stools.",
+   "ar": "وحدات داكنة مع بار خشبي وكراسي بيضاء."
+  },
+  "description": {
+   "en": "Dark cabinets with a wooden bar counter and white stools. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات داكنة مع بار خشبي وكراسي بيضاء. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1701421047855-d7bafd8d6f69",
+  "slug": "cream-shaker-slatted-kitchen",
+  "name": {
+   "en": "Cream Shaker Kitchen with Slats",
+   "ar": "مطبخ كريمي مع شرائح"
+  },
+  "short": {
+   "en": "Cream shaker cabinets with a dark island and wooden slat accents.",
+   "ar": "وحدات كريمية كلاسيكية مع جزيرة داكنة ولمسات شرائح خشبية."
+  },
+  "description": {
+   "en": "Cream shaker cabinets with a dark island and wooden slat accents. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات كريمية كلاسيكية مع جزيرة داكنة ولمسات شرائح خشبية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1704383014594-01bc24b6b840",
+  "slug": "grey-island-globe-pendants",
+  "name": {
+   "en": "Grey Island with Globe Pendants",
+   "ar": "جزيرة رمادية بإضاءة كروية"
+  },
+  "short": {
+   "en": "A grey island with white stools under globe pendants and a black hood.",
+   "ar": "جزيرة رمادية مع كراسي بيضاء أسفل إضاءة كروية وشفاط أسود."
+  },
+  "description": {
+   "en": "A grey island with white stools under globe pendants and a black hood. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "جزيرة رمادية مع كراسي بيضاء أسفل إضاءة كروية وشفاط أسود. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1713514023762-b3995318dc94",
+  "slug": "wood-upper-white-lower-kitchen",
+  "name": {
+   "en": "Wood and White Kitchen",
+   "ar": "مطبخ خشبي وأبيض"
+  },
+  "short": {
+   "en": "Warm wood upper cabinets above white lower drawers.",
+   "ar": "وحدات علوية خشبية دافئة فوق أدراج سفلية بيضاء."
+  },
+  "description": {
+   "en": "Warm wood upper cabinets above white lower drawers. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات علوية خشبية دافئة فوق أدراج سفلية بيضاء. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1722605090433-41d1183a792d",
+  "slug": "white-marble-backsplash-kitchen",
+  "name": {
+   "en": "White Kitchen with Marble Backsplash",
+   "ar": "مطبخ أبيض بخلفية رخامية"
+  },
+  "short": {
+   "en": "White cabinets with a full marble-look backsplash and rail.",
+   "ar": "وحدات بيضاء مع خلفية كاملة بمظهر رخامي وعلاقة أدوات."
+  },
+  "description": {
+   "en": "White cabinets with a full marble-look backsplash and rail. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات بيضاء مع خلفية كاملة بمظهر رخامي وعلاقة أدوات. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ }
+]

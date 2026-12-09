@@ -1,0 +1,114 @@
+/* Source stylesheet — compiled to dist/styles.css by `npm run build:css`.
+   Palette: "Forest & Oak" — forest green primary, natural oak accent. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ------------------------------------------------------------------------
+   Design tokens (RGB channels so Tailwind opacity modifiers work).
+   Change brand colors HERE only.
+   ------------------------------------------------------------------------ */
+@layer base {
+  /* The header is rendered into this wrapper; display:contents lets the inner
+     <header class="sticky"> stick to the viewport instead of its own wrapper. */
+  #site-header { display: contents; }
+  :root {
+    --c-bg: 246 247 244;          /* soft white-grey */
+    --c-surface: 255 255 255;     /* cards */
+    --c-surface-2: 236 241 235;   /* pale sage sections */
+    --c-ink: 27 33 30;            /* near-black green */
+    --c-muted: 86 98 91;
+    --c-line: 219 226 219;
+    --c-primary: 31 77 58;        /* forest green #1F4D3A */
+    --c-primary-hover: 22 59 44;
+    --c-primary-ink: 255 255 255;
+    --c-primary-soft: 224 236 228;
+    --c-accent: 140 96 50;        /* oak (darkened from #B9874F for AA contrast) */
+    --c-oak: 185 135 79;          /* decorative oak #B9874F */
+    --c-wa: 21 128 61;            /* WhatsApp green with AA contrast against white */
+    --c-wa-hover: 22 101 52;
+    --c-shadow: 18 38 29;
+    --font-sans: 'Inter', 'IBM Plex Sans Arabic', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --font-display: 'Playfair Display', 'El Messiri', Georgia, serif;
+    color-scheme: light;
+  }
+  .dark {
+    --c-bg: 15 21 18;             /* deep forest night */
+    --c-surface: 23 32 27;        /* slightly lighter cards */
+    --c-surface-2: 19 27 23;
+    --c-ink: 233 239 235;         /* soft white */
+    --c-muted: 160 176 167;
+    --c-line: 44 58 50;
+    --c-primary: 127 191 158;     /* sage green #7FBF9E */
+    --c-primary-hover: 153 210 180;
+    --c-primary-ink: 11 30 21;
+    --c-primary-soft: 30 48 39;
+    --c-accent: 214 168 110;      /* light oak #D6A86E */
+    --c-oak: 214 168 110;
+    --c-shadow: 0 0 0;
+    color-scheme: dark;
+  }
+  html[lang='ar'] {
+    --font-sans: 'IBM Plex Sans Arabic', 'Inter', system-ui, sans-serif;
+    --font-display: 'El Messiri', 'IBM Plex Sans Arabic', serif;
+  }
+
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body { @apply bg-bg font-sans text-ink antialiased; transition: opacity .25s ease; }
+  html[lang='ar'] body { line-height: 1.85; }
+  h1, h2, h3, h4 { @apply font-display text-ink; text-wrap: balance; }
+  html[lang='ar'] h1, html[lang='ar'] h2, html[lang='ar'] h3, html[lang='ar'] h4 { line-height: 1.4; }
+  ::selection { background: rgb(var(--c-primary) / 0.25); }
+  :focus-visible { outline: 2px solid rgb(var(--c-primary)); outline-offset: 3px; border-radius: 6px; }
+
+  /* Avoid a flash of untranslated text: boot.js adds .i18n-pending, the app
+     removes it once rendered (boot.js also has a timeout fallback). */
+  html.i18n-pending body { opacity: 0; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  }
+}
+
+/* ------------------------------------------------------------------------
+   Reusable component classes
+   ------------------------------------------------------------------------ */
+@layer components {
+  .btn { @apply inline-flex select-none items-center justify-center gap-2 whitespace-nowrap rounded-full px-6 py-3 text-[0.95rem] font-semibold transition duration-200; }
+  .btn-sm { @apply px-4 py-2 text-sm; }
+  .btn-primary { @apply bg-primary text-primary-ink shadow-soft hover:-translate-y-0.5 hover:bg-primary-hover; }
+  .btn-outline { @apply border border-line bg-surface/70 text-ink hover:border-primary hover:text-primary; }
+  .btn-glass { @apply border border-white/40 bg-white/10 text-white backdrop-blur hover:bg-white/20; }
+  .btn-wa { @apply bg-wa text-white shadow-soft hover:-translate-y-0.5 hover:bg-wa-hover; }
+  .icon-btn { @apply inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-line bg-surface text-ink transition hover:border-primary hover:text-primary; }
+
+  .eyebrow { @apply inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.2em] text-accent; }
+  html[lang='ar'] .eyebrow { @apply text-sm normal-case tracking-normal; }
+  .eyebrow::before { content: ''; @apply h-px w-8 bg-current; }
+
+  .section { @apply py-16 sm:py-20 lg:py-24; }
+  .section-title { @apply text-3xl font-semibold leading-tight sm:text-4xl; }
+  .section-lead { @apply mt-4 max-w-2xl text-base text-muted sm:text-lg; }
+
+  .card { @apply rounded-3xl border border-line bg-surface shadow-soft; }
+  .chip { @apply inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border border-line bg-surface px-4 py-2 text-sm font-medium text-ink transition hover:border-primary hover:text-primary; }
+  .chip[aria-pressed='true'] { @apply border-primary bg-primary text-primary-ink hover:text-primary-ink; }
+
+  .field { @apply w-full rounded-2xl border border-line bg-surface px-4 py-3 text-ink transition placeholder:text-muted focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/25; }
+
+  .menu { @apply absolute end-0 top-full z-50 mt-2 min-w-[13rem] rounded-2xl border border-line bg-surface p-1.5 shadow-lift; }
+  .menu-item { @apply flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-start text-sm text-ink transition hover:bg-surface-2 focus:bg-surface-2 focus:outline-none; }
+  .menu-item[aria-checked='true'] { @apply font-semibold text-primary; }
+
+  .nav-link { @apply relative inline-flex items-center gap-2 whitespace-nowrap rounded-full px-2.5 py-2 text-[0.92rem] font-medium text-muted transition hover:bg-surface-2 hover:text-ink xl:px-3.5; }
+  .nav-link[aria-current='page'] { @apply bg-primary-soft text-primary; }
+
+  .placeholder-note { @apply flex items-start gap-3 rounded-2xl border border-dashed border-accent/60 bg-primary-soft/60 p-4 text-sm text-muted; }
+}
+
+@layer utilities {
+  [dir='rtl'] .flip-rtl { transform: scaleX(-1); }
+  .scrollbar-none { scrollbar-width: none; }
+  .scrollbar-none::-webkit-scrollbar { display: none; }
+}

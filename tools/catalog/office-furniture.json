@@ -1,0 +1,784 @@
+[
+ {
+  "id": "1431540015161-0bf868a2d407",
+  "slug": "panoramic-boardroom-table",
+  "name": {
+   "en": "Panoramic Boardroom Table",
+   "ar": "طاولة اجتماعات بإطلالة بانورامية"
+  },
+  "short": {
+   "en": "A long boardroom table with executive chairs beside floor-to-ceiling windows.",
+   "ar": "طاولة اجتماعات طويلة بكراسي تنفيذية بجوار نوافذ من الأرض للسقف."
+  },
+  "description": {
+   "en": "A long boardroom table with executive chairs beside floor-to-ceiling windows. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "طاولة اجتماعات طويلة بكراسي تنفيذية بجوار نوافذ من الأرض للسقف. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1462826303086-329426d1aef5",
+  "slug": "green-wall-meeting-room",
+  "name": {
+   "en": "Meeting Room with Green Storage Wall",
+   "ar": "غرفة اجتماعات بحائط تخزين أخضر"
+  },
+  "short": {
+   "en": "A long meeting table facing a wall of green storage cabinets.",
+   "ar": "طاولة اجتماعات طويلة أمام حائط من وحدات التخزين الخضراء."
+  },
+  "description": {
+   "en": "A long meeting table facing a wall of green storage cabinets. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "طاولة اجتماعات طويلة أمام حائط من وحدات التخزين الخضراء. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1486946255434-2466348c2166",
+  "slug": "compact-console-desk",
+  "name": {
+   "en": "Compact Console Desk",
+   "ar": "مكتب كونسول صغير"
+  },
+  "short": {
+   "en": "A slim wooden console desk with a yellow chair and floor lamp.",
+   "ar": "مكتب كونسول خشبي نحيف مع كرسي أصفر وأباجورة أرضية."
+  },
+  "description": {
+   "en": "A slim wooden console desk with a yellow chair and floor lamp. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب كونسول خشبي نحيف مع كرسي أصفر وأباجورة أرضية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1497366811353-6870744d04b2",
+  "slug": "loft-office-meeting-table",
+  "name": {
+   "en": "Loft Office Meeting Table",
+   "ar": "طاولة اجتماعات بمكتب لوفت"
+  },
+  "short": {
+   "en": "A wooden meeting table in an industrial loft office with large windows.",
+   "ar": "طاولة اجتماعات خشبية في مكتب صناعي بنوافذ كبيرة."
+  },
+  "description": {
+   "en": "A wooden meeting table in an industrial loft office with large windows. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "طاولة اجتماعات خشبية في مكتب صناعي بنوافذ كبيرة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1502810190503-8303352d0dd1",
+  "slug": "creative-wooden-desk",
+  "name": {
+   "en": "Creative Wooden Desk",
+   "ar": "مكتب خشبي للمبدعين"
+  },
+  "short": {
+   "en": "A classic wooden desk with a mood board wall and plants.",
+   "ar": "مكتب خشبي كلاسيكي مع حائط أفكار ونباتات."
+  },
+  "description": {
+   "en": "A classic wooden desk with a mood board wall and plants. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب خشبي كلاسيكي مع حائط أفكار ونباتات. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1517502884422-41eaead166d4",
+  "slug": "live-edge-meeting-table",
+  "name": {
+   "en": "Live-Edge Meeting Table",
+   "ar": "طاولة اجتماعات بحافة طبيعية"
+  },
+  "short": {
+   "en": "A natural live-edge wooden meeting table with black office chairs.",
+   "ar": "طاولة اجتماعات خشبية بحافة طبيعية مع كراسي مكتب سوداء."
+  },
+  "description": {
+   "en": "A natural live-edge wooden meeting table with black office chairs. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "طاولة اجتماعات خشبية بحافة طبيعية مع كراسي مكتب سوداء. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1518455027359-f3f8164ba6bd",
+  "slug": "white-trestle-desk",
+  "name": {
+   "en": "White Trestle Desk",
+   "ar": "مكتب أبيض بحوامل"
+  },
+  "short": {
+   "en": "A white trestle desk with a leather mat and grey office chair.",
+   "ar": "مكتب أبيض بحوامل مع مفرش جلدي وكرسي رمادي."
+  },
+  "description": {
+   "en": "A white trestle desk with a leather mat and grey office chair. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب أبيض بحوامل مع مفرش جلدي وكرسي رمادي. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1531668720450-39cf1563fab9",
+  "slug": "white-desk-shelving-nook",
+  "name": {
+   "en": "White Desk and Shelving Nook",
+   "ar": "ركن مكتب أبيض مع رفوف"
+  },
+  "short": {
+   "en": "A white desk framed by open shelving units and a pinboard.",
+   "ar": "مكتب أبيض تحيطه رفوف مفتوحة ولوحة تثبيت."
+  },
+  "description": {
+   "en": "A white desk framed by open shelving units and a pinboard. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب أبيض تحيطه رفوف مفتوحة ولوحة تثبيت. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1540760029765-138c8f6d2eac",
+  "slug": "slatted-wall-round-table",
+  "name": {
+   "en": "Slatted Wall Meeting Nook",
+   "ar": "ركن اجتماعات بحائط شرائح"
+  },
+  "short": {
+   "en": "A round glass table with chairs against vertical wooden slats.",
+   "ar": "طاولة زجاجية دائرية مع كراسي أمام شرائح خشبية رأسية."
+  },
+  "description": {
+   "en": "A round glass table with chairs against vertical wooden slats. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "طاولة زجاجية دائرية مع كراسي أمام شرائح خشبية رأسية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1564540574859-0dfb63985953",
+  "slug": "dark-wall-l-desk",
+  "name": {
+   "en": "L-Shaped Desk with Dark Walls",
+   "ar": "مكتب على شكل L بحوائط داكنة"
+  },
+  "short": {
+   "en": "A light L-shaped desk in a dramatic dark-walled study.",
+   "ar": "مكتب فاتح على شكل L في غرفة مكتب بحوائط داكنة."
+  },
+  "description": {
+   "en": "A light L-shaped desk in a dramatic dark-walled study. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب فاتح على شكل L في غرفة مكتب بحوائط داكنة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1571624436279-b272aff752b5",
+  "slug": "oval-meeting-table-leather-chairs",
+  "name": {
+   "en": "Oval Meeting Table",
+   "ar": "طاولة اجتماعات بيضاوية"
+  },
+  "short": {
+   "en": "An oval table with tan leather chairs in a glass-walled room.",
+   "ar": "طاولة بيضاوية بكراسي جلدية بنية في غرفة بحوائط زجاجية."
+  },
+  "description": {
+   "en": "An oval table with tan leather chairs in a glass-walled room. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "طاولة بيضاوية بكراسي جلدية بنية في غرفة بحوائط زجاجية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1572025442348-511bdcae389b",
+  "slug": "oak-meeting-table-black-legs",
+  "name": {
+   "en": "Oak Meeting Table",
+   "ar": "طاولة اجتماعات خشبية"
+  },
+  "short": {
+   "en": "An oak-top table on black legs with moulded chairs.",
+   "ar": "طاولة بسطح خشبي على أرجل سوداء مع كراسي بلاستيكية."
+  },
+  "description": {
+   "en": "An oak-top table on black legs with moulded chairs. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "طاولة بسطح خشبي على أرجل سوداء مع كراسي بلاستيكية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1587522384446-64daf3e2689a",
+  "slug": "grey-desk-studio-setup",
+  "name": {
+   "en": "Grey Studio Desk",
+   "ar": "مكتب استوديو رمادي"
+  },
+  "short": {
+   "en": "A grey desk with a studio workstation beside tall windows.",
+   "ar": "مكتب رمادي بمحطة عمل بجوار نوافذ طويلة."
+  },
+  "description": {
+   "en": "A grey desk with a studio workstation beside tall windows. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب رمادي بمحطة عمل بجوار نوافذ طويلة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1594636797501-ef436e157819",
+  "slug": "oak-desk-dual-monitor",
+  "name": {
+   "en": "Oak Desk with Dual Screens",
+   "ar": "مكتب خشبي لشاشتين"
+  },
+  "short": {
+   "en": "A clean oak desk set up with a wide monitor and speakers.",
+   "ar": "مكتب خشبي نظيف مع شاشة عريضة وسماعات."
+  },
+  "description": {
+   "en": "A clean oak desk set up with a wide monitor and speakers. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب خشبي نظيف مع شاشة عريضة وسماعات. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1595846723416-99a641e1231a",
+  "slug": "executive-office-teal-chairs",
+  "name": {
+   "en": "Executive Office with Teal Chairs",
+   "ar": "مكتب تنفيذي بكراسي تركوازية"
+  },
+  "short": {
+   "en": "An executive desk with teal velvet guest chairs.",
+   "ar": "مكتب تنفيذي مع كراسي ضيوف مخملية تركوازية."
+  },
+  "description": {
+   "en": "An executive desk with teal velvet guest chairs. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب تنفيذي مع كراسي ضيوف مخملية تركوازية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1600494603989-9650cf6ddd3d",
+  "slug": "green-wall-home-office",
+  "name": {
+   "en": "Green Wall Home Office",
+   "ar": "مكتب منزلي بحائط أخضر"
+  },
+  "short": {
+   "en": "A small desk against a deep green wall with framed prints.",
+   "ar": "مكتب صغير أمام حائط أخضر داكن ولوحات."
+  },
+  "description": {
+   "en": "A small desk against a deep green wall with framed prints. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب صغير أمام حائط أخضر داكن ولوحات. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1608083176703-45dd07d07a7d",
+  "slug": "vintage-desk-ring-light",
+  "name": {
+   "en": "Vintage Desk Workspace",
+   "ar": "ركن مكتب عتيق"
+  },
+  "short": {
+   "en": "A vintage wooden desk with drawers beside a bright window.",
+   "ar": "مكتب خشبي عتيق بأدراج بجوار نافذة مضيئة."
+  },
+  "description": {
+   "en": "A vintage wooden desk with drawers beside a bright window. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب خشبي عتيق بأدراج بجوار نافذة مضيئة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1623177623442-979c1e42c255",
+  "slug": "standing-desk-wood-top",
+  "name": {
+   "en": "Wood-Top Standing Desk",
+   "ar": "مكتب وقوف بسطح خشبي"
+  },
+  "short": {
+   "en": "A height-adjustable desk with a thick wooden top.",
+   "ar": "مكتب قابل لتعديل الارتفاع بسطح خشبي سميك."
+  },
+  "description": {
+   "en": "A height-adjustable desk with a thick wooden top. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب قابل لتعديل الارتفاع بسطح خشبي سميك. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1625107399301-a78ae8d2a1fe",
+  "slug": "warm-wood-desk-window",
+  "name": {
+   "en": "Warm Wood Desk by the Window",
+   "ar": "مكتب خشبي دافئ بجوار النافذة"
+  },
+  "short": {
+   "en": "A warm wooden desk with a monitor under a large grid window.",
+   "ar": "مكتب خشبي دافئ مع شاشة أسفل نافذة كبيرة."
+  },
+  "description": {
+   "en": "A warm wooden desk with a monitor under a large grid window. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب خشبي دافئ مع شاشة أسفل نافذة كبيرة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1633789638578-eef0da1dc063",
+  "slug": "attic-workstation-desk",
+  "name": {
+   "en": "Attic Workstation",
+   "ar": "محطة عمل في غرفة علوية"
+  },
+  "short": {
+   "en": "A white desk with mesh chair under a sloped attic ceiling.",
+   "ar": "مكتب أبيض مع كرسي شبكي تحت سقف مائل."
+  },
+  "description": {
+   "en": "A white desk with mesh chair under a sloped attic ceiling. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب أبيض مع كرسي شبكي تحت سقف مائل. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1641998148499-cb6b55a3c0d3",
+  "slug": "minimal-home-office-lounge",
+  "name": {
+   "en": "Minimal Home Office",
+   "ar": "مكتب منزلي بسيط"
+  },
+  "short": {
+   "en": "A slim desk with hairpin legs and a lounge chair in grey tones.",
+   "ar": "مكتب نحيف بأرجل رفيعة مع كرسي استرخاء بدرجات رمادية."
+  },
+  "description": {
+   "en": "A slim desk with hairpin legs and a lounge chair in grey tones. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب نحيف بأرجل رفيعة مع كرسي استرخاء بدرجات رمادية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1681418659069-eef28d44aeab",
+  "slug": "forest-view-standing-desk",
+  "name": {
+   "en": "Standing Desk with Forest View",
+   "ar": "مكتب وقوف بإطلالة على الغابة"
+  },
+  "short": {
+   "en": "A wooden standing desk and ergonomic chair facing a forest view.",
+   "ar": "مكتب وقوف خشبي وكرسي مريح أمام إطلالة على الغابة."
+  },
+  "description": {
+   "en": "A wooden standing desk and ergonomic chair facing a forest view. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب وقوف خشبي وكرسي مريح أمام إطلالة على الغابة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1697807665472-908cfe732b8e",
+  "slug": "mid-century-study-bookcase",
+  "name": {
+   "en": "Mid-Century Study with Bookcase",
+   "ar": "غرفة مكتب بطراز منتصف القرن"
+  },
+  "short": {
+   "en": "A wooden desk and glass-front bookcase in a cosy study.",
+   "ar": "مكتب خشبي ومكتبة بواجهة زجاجية في غرفة مكتب دافئة."
+  },
+  "description": {
+   "en": "A wooden desk and glass-front bookcase in a cosy study. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب خشبي ومكتبة بواجهة زجاجية في غرفة مكتب دافئة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1704655295066-681e61ecca6b",
+  "slug": "walnut-executive-desk",
+  "name": {
+   "en": "Walnut Executive Desk",
+   "ar": "مكتب تنفيذي بلون الجوز"
+  },
+  "short": {
+   "en": "A walnut-tone executive desk with a cream leather chair.",
+   "ar": "مكتب تنفيذي بلون الجوز مع كرسي جلد كريمي."
+  },
+  "description": {
+   "en": "A walnut-tone executive desk with a cream leather chair. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب تنفيذي بلون الجوز مع كرسي جلد كريمي. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1705909770198-7e83c24e1616",
+  "slug": "white-executive-desk-lounge",
+  "name": {
+   "en": "White Executive Desk with Lounge",
+   "ar": "مكتب تنفيذي أبيض مع جلسة"
+  },
+  "short": {
+   "en": "A white executive desk with sculptural lounge chairs.",
+   "ar": "مكتب تنفيذي أبيض مع كراسي استرخاء بتصميم نحتي."
+  },
+  "description": {
+   "en": "A white executive desk with sculptural lounge chairs. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب تنفيذي أبيض مع كراسي استرخاء بتصميم نحتي. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1706689656095-168768dc20a5",
+  "slug": "open-plan-white-workstations",
+  "name": {
+   "en": "Open-Plan White Workstations",
+   "ar": "محطات عمل بيضاء مفتوحة"
+  },
+  "short": {
+   "en": "White shared workstations with hanging shelves and plants.",
+   "ar": "محطات عمل بيضاء مشتركة برفوف معلقة ونباتات."
+  },
+  "description": {
+   "en": "White shared workstations with hanging shelves and plants. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "محطات عمل بيضاء مشتركة برفوف معلقة ونباتات. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1708161885729-63faff807840",
+  "slug": "wooden-cube-bookshelf-office",
+  "name": {
+   "en": "Wooden Cube Bookshelf",
+   "ar": "مكتبة خشبية بمكعبات"
+  },
+  "short": {
+   "en": "A wooden cube bookshelf with a mesh chair by the window.",
+   "ar": "مكتبة خشبية بمكعبات مع كرسي شبكي بجوار النافذة."
+  },
+  "description": {
+   "en": "A wooden cube bookshelf with a mesh chair by the window. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتبة خشبية بمكعبات مع كرسي شبكي بجوار النافذة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "left"
+ },
+ {
+  "id": "1708200216322-9463ac285552",
+  "slug": "dark-wood-desk-monitor",
+  "name": {
+   "en": "Dark Wood Desk Setup",
+   "ar": "مكتب خشبي داكن"
+  },
+  "short": {
+   "en": "A dark wooden desk with a large monitor and plant.",
+   "ar": "مكتب خشبي داكن مع شاشة كبيرة ونبات."
+  },
+  "description": {
+   "en": "A dark wooden desk with a large monitor and plant. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب خشبي داكن مع شاشة كبيرة ونبات. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1713930517067-77e4d9c0f01f",
+  "slug": "curved-executive-conference-desk",
+  "name": {
+   "en": "Curved Conference Desk",
+   "ar": "مكتب اجتماعات منحني"
+  },
+  "short": {
+   "en": "A large curved wooden conference desk with glass top.",
+   "ar": "مكتب اجتماعات خشبي كبير منحني بسطح زجاجي."
+  },
+  "description": {
+   "en": "A large curved wooden conference desk with glass top. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب اجتماعات خشبي كبير منحني بسطح زجاجي. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1729551610680-c6ea05b08937",
+  "slug": "mahogany-boardroom-leather-chairs",
+  "name": {
+   "en": "Mahogany Boardroom",
+   "ar": "غرفة اجتماعات ماهوجني"
+  },
+  "short": {
+   "en": "A long mahogany-tone table with tan leather chairs.",
+   "ar": "طاولة طويلة بلون الماهوجني مع كراسي جلد بنية."
+  },
+  "description": {
+   "en": "A long mahogany-tone table with tan leather chairs. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "طاولة طويلة بلون الماهوجني مع كراسي جلد بنية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1741880893442-66f56ad8f3a4",
+  "slug": "white-adjustable-desk",
+  "name": {
+   "en": "White Adjustable Desk",
+   "ar": "مكتب أبيض قابل للتعديل"
+  },
+  "short": {
+   "en": "A white height-adjustable desk with storage shelves.",
+   "ar": "مكتب أبيض قابل لتعديل الارتفاع مع رفوف تخزين."
+  },
+  "description": {
+   "en": "A white height-adjustable desk with storage shelves. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب أبيض قابل لتعديل الارتفاع مع رفوف تخزين. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1762983870490-63e5ba07105b",
+  "slug": "oak-desk-music-setup",
+  "name": {
+   "en": "Oak Desk with Shelf Riser",
+   "ar": "مكتب خشبي مع رف علوي"
+  },
+  "short": {
+   "en": "An oak desk with a monitor riser and speakers.",
+   "ar": "مكتب خشبي مع رف للشاشة وسماعات."
+  },
+  "description": {
+   "en": "An oak desk with a monitor riser and speakers. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب خشبي مع رف للشاشة وسماعات. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1764410481612-7544525b2991",
+  "slug": "classic-dark-wood-office",
+  "name": {
+   "en": "Classic Dark Wood Office",
+   "ar": "مكتب كلاسيكي بخشب داكن"
+  },
+  "short": {
+   "en": "A classic office with dark wooden furniture and tall windows.",
+   "ar": "مكتب كلاسيكي بأثاث خشبي داكن ونوافذ طويلة."
+  },
+  "description": {
+   "en": "A classic office with dark wooden furniture and tall windows. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب كلاسيكي بأثاث خشبي داكن ونوافذ طويلة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1764810815228-b7f9432eec5c",
+  "slug": "wood-panelled-meeting-room",
+  "name": {
+   "en": "Wood-Panelled Meeting Room",
+   "ar": "غرفة اجتماعات بألواح خشبية"
+  },
+  "short": {
+   "en": "A meeting room with wood wall panels and an oval table.",
+   "ar": "غرفة اجتماعات بألواح خشبية وطاولة بيضاوية."
+  },
+  "description": {
+   "en": "A meeting room with wood wall panels and an oval table. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "غرفة اجتماعات بألواح خشبية وطاولة بيضاوية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1766330977451-de1b64b5e641",
+  "slug": "builtin-desk-library-wall",
+  "name": {
+   "en": "Built-in Desk with Library Wall",
+   "ar": "مكتب مدمج مع حائط مكتبة"
+  },
+  "short": {
+   "en": "A built-in desk and floor-to-ceiling bookshelves.",
+   "ar": "مكتب مدمج مع مكتبة من الأرض للسقف."
+  },
+  "description": {
+   "en": "A built-in desk and floor-to-ceiling bookshelves. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب مدمج مع مكتبة من الأرض للسقف. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1766431015004-315aa01141f9",
+  "slug": "vintage-desk-model-ship",
+  "name": {
+   "en": "Vintage Writing Desk",
+   "ar": "مكتب كتابة عتيق"
+  },
+  "short": {
+   "en": "A vintage writing desk with a lamp and model ship by the blinds.",
+   "ar": "مكتب كتابة عتيق مع أباجورة ومجسم سفينة."
+  },
+  "description": {
+   "en": "A vintage writing desk with a lamp and model ship by the blinds. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب كتابة عتيق مع أباجورة ومجسم سفينة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1767786330387-5cef0327b6c1",
+  "slug": "executive-desk-blue-bookcase",
+  "name": {
+   "en": "Executive Desk with Blue Bookcase",
+   "ar": "مكتب تنفيذي مع مكتبة زرقاء"
+  },
+  "short": {
+   "en": "An executive desk in front of a blue built-in bookcase.",
+   "ar": "مكتب تنفيذي أمام مكتبة مدمجة زرقاء."
+  },
+  "description": {
+   "en": "An executive desk in front of a blue built-in bookcase. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب تنفيذي أمام مكتبة مدمجة زرقاء. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1772475385509-93fd87a2d4ba",
+  "slug": "wall-to-wall-wooden-desk",
+  "name": {
+   "en": "Wall-to-Wall Wooden Desk",
+   "ar": "مكتب خشبي بعرض الحائط"
+  },
+  "short": {
+   "en": "A long wooden desk running wall to wall below shelving.",
+   "ar": "مكتب خشبي طويل بعرض الحائط أسفل رفوف."
+  },
+  "description": {
+   "en": "A long wooden desk running wall to wall below shelving. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب خشبي طويل بعرض الحائط أسفل رفوف. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1773606517379-098687ee08b2",
+  "slug": "antique-secretary-desk",
+  "name": {
+   "en": "Antique Secretary Desk",
+   "ar": "مكتب سكرتير عتيق"
+  },
+  "short": {
+   "en": "A dark antique secretary desk with a quill and pigeonholes.",
+   "ar": "مكتب سكرتير عتيق داكن بخانات صغيرة."
+  },
+  "description": {
+   "en": "A dark antique secretary desk with a quill and pigeonholes. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب سكرتير عتيق داكن بخانات صغيرة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1774186184398-1cc2da3d029e",
+  "slug": "skyline-office-lounge",
+  "name": {
+   "en": "Skyline Office Lounge",
+   "ar": "جلسة مكتب بإطلالة على المدينة"
+  },
+  "short": {
+   "en": "Lounge chairs and a round table in a glass-walled office.",
+   "ar": "كراسي استرخاء وطاولة دائرية في مكتب بحوائط زجاجية."
+  },
+  "description": {
+   "en": "Lounge chairs and a round table in a glass-walled office. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كراسي استرخاء وطاولة دائرية في مكتب بحوائط زجاجية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1777264935754-aa53096c2d68",
+  "slug": "slatted-ceiling-conference-room",
+  "name": {
+   "en": "Slatted Ceiling Conference Room",
+   "ar": "غرفة اجتماعات بسقف شرائح"
+  },
+  "short": {
+   "en": "A long conference table under a slatted wooden ceiling.",
+   "ar": "طاولة اجتماعات طويلة تحت سقف من الشرائح الخشبية."
+  },
+  "description": {
+   "en": "A long conference table under a slatted wooden ceiling. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "طاولة اجتماعات طويلة تحت سقف من الشرائح الخشبية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1777896193454-8b4863264f0b",
+  "slug": "white-drawer-desk-wall",
+  "name": {
+   "en": "White Desk with Drawer Units",
+   "ar": "مكتب أبيض بوحدات أدراج"
+  },
+  "short": {
+   "en": "A long white desk on drawer units under bright windows.",
+   "ar": "مكتب أبيض طويل على وحدات أدراج أسفل نوافذ مضيئة."
+  },
+  "description": {
+   "en": "A long white desk on drawer units under bright windows. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب أبيض طويل على وحدات أدراج أسفل نوافذ مضيئة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1779700210487-a01758a3c55a",
+  "slug": "city-view-boardroom",
+  "name": {
+   "en": "City-View Boardroom",
+   "ar": "غرفة اجتماعات بإطلالة على المدينة"
+  },
+  "short": {
+   "en": "A long boardroom table facing a panoramic city view.",
+   "ar": "طاولة اجتماعات طويلة أمام إطلالة بانورامية على المدينة."
+  },
+  "description": {
+   "en": "A long boardroom table facing a panoramic city view. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "طاولة اجتماعات طويلة أمام إطلالة بانورامية على المدينة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1780245992135-6d3b6ca77a49",
+  "slug": "classic-study-writing-bureau",
+  "name": {
+   "en": "Classic Study with Bureau",
+   "ar": "غرفة مكتب كلاسيكية"
+  },
+  "short": {
+   "en": "A classic writing bureau in a wood-panelled study.",
+   "ar": "مكتب كتابة كلاسيكي في غرفة بألواح خشبية."
+  },
+  "description": {
+   "en": "A classic writing bureau in a wood-panelled study. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب كتابة كلاسيكي في غرفة بألواح خشبية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1784012980517-005c26585344",
+  "slug": "fluted-reception-desk",
+  "name": {
+   "en": "Fluted Reception Desk",
+   "ar": "مكتب استقبال بواجهة مضلعة"
+  },
+  "short": {
+   "en": "A fluted wooden reception desk in a minimal white space.",
+   "ar": "مكتب استقبال خشبي بواجهة مضلعة في مساحة بيضاء."
+  },
+  "description": {
+   "en": "A fluted wooden reception desk in a minimal white space. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب استقبال خشبي بواجهة مضلعة في مساحة بيضاء. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1787931419487-858097072332",
+  "slug": "dual-monitor-city-desk",
+  "name": {
+   "en": "Dual-Monitor Desk with City View",
+   "ar": "مكتب لشاشتين بإطلالة على المدينة"
+  },
+  "short": {
+   "en": "A desk with dual monitors on arms overlooking the city.",
+   "ar": "مكتب بشاشتين على أذرع مع إطلالة على المدينة."
+  },
+  "description": {
+   "en": "A desk with dual monitors on arms overlooking the city. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب بشاشتين على أذرع مع إطلالة على المدينة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ }
+]

@@ -1,0 +1,784 @@
+[
+ {
+  "id": "1490717164730-d639c415a82a",
+  "slug": "rustic-panel-double-door",
+  "name": {
+   "en": "Rustic Panel Double Door",
+   "ar": "باب مزدوج ريفي بحشوات"
+  },
+  "short": {
+   "en": "A weathered wooden double door with raised panels in a stone frame.",
+   "ar": "باب خشبي مزدوج بحشوات بارزة داخل إطار حجري."
+  },
+  "description": {
+   "en": "A weathered wooden double door with raised panels in a stone frame. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب خشبي مزدوج بحشوات بارزة داخل إطار حجري. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1503898362-59e068e7f9d8",
+  "slug": "arched-wood-entrance-door",
+  "name": {
+   "en": "Arched Wooden Entrance Door",
+   "ar": "باب مدخل خشبي مقوس"
+  },
+  "short": {
+   "en": "A warm wooden panel door set in an arched pink wall.",
+   "ar": "باب خشبي دافئ بحشوات داخل حائط وردي مقوس."
+  },
+  "description": {
+   "en": "A warm wooden panel door set in an arched pink wall. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب خشبي دافئ بحشوات داخل حائط وردي مقوس. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1506636366880-b083d2cb2f34",
+  "slug": "twin-arched-townhouse-doors",
+  "name": {
+   "en": "Twin Arched Townhouse Doors",
+   "ar": "بابا مدخل مقوسان"
+  },
+  "short": {
+   "en": "A black door and a honey-wood door side by side under brick arches.",
+   "ar": "باب أسود وباب بلون العسل متجاوران تحت أقواس من الطوب."
+  },
+  "description": {
+   "en": "A black door and a honey-wood door side by side under brick arches. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب أسود وباب بلون العسل متجاوران تحت أقواس من الطوب. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1510266988780-b681a96dca2a",
+  "slug": "lavender-georgian-door",
+  "name": {
+   "en": "Classic Georgian Door",
+   "ar": "باب كلاسيكي بطراز جورجي"
+  },
+  "short": {
+   "en": "A pale painted six-panel door beneath a fanlight window.",
+   "ar": "باب مدهون بلون فاتح بست حشوات أسفل نافذة نصف دائرية."
+  },
+  "description": {
+   "en": "A pale painted six-panel door beneath a fanlight window. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب مدهون بلون فاتح بست حشوات أسفل نافذة نصف دائرية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1513492503952-08111373606b",
+  "slug": "flush-white-interior-door",
+  "name": {
+   "en": "Flush White Interior Door",
+   "ar": "باب داخلي أبيض مسطح"
+  },
+  "short": {
+   "en": "A minimal flush white door that blends into the wall.",
+   "ar": "باب أبيض مسطح بسيط يندمج مع الحائط."
+  },
+  "description": {
+   "en": "A minimal flush white door that blends into the wall. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب أبيض مسطح بسيط يندمج مع الحائط. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1530982937671-bc00141b5d79",
+  "slug": "carved-double-door-glass-panels",
+  "name": {
+   "en": "Carved Double Door with Glass",
+   "ar": "باب مزدوج منحوت بزجاج"
+  },
+  "short": {
+   "en": "A carved wooden double door with decorative glass and wrought iron.",
+   "ar": "باب خشبي مزدوج منحوت بزجاج مزخرف وحديد مشغول."
+  },
+  "description": {
+   "en": "A carved wooden double door with decorative glass and wrought iron. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب خشبي مزدوج منحوت بزجاج مزخرف وحديد مشغول. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1532365199385-0b4f6222fcfa",
+  "slug": "ornate-glazed-double-door",
+  "name": {
+   "en": "Ornate Glazed Double Door",
+   "ar": "باب مزدوج مزخرف بزجاج"
+  },
+  "short": {
+   "en": "A richly carved double door with glazed panels in a stone facade.",
+   "ar": "باب مزدوج غني بالنقوش بحشوات زجاجية في واجهة حجرية."
+  },
+  "description": {
+   "en": "A richly carved double door with glazed panels in a stone facade. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب مزدوج غني بالنقوش بحشوات زجاجية في واجهة حجرية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1533675586938-594c2986e0f6",
+  "slug": "white-panel-double-door",
+  "name": {
+   "en": "White Panelled Double Door",
+   "ar": "باب مزدوج أبيض بحشوات"
+  },
+  "short": {
+   "en": "A white double door with raised panels and a black handle.",
+   "ar": "باب مزدوج أبيض بحشوات بارزة ومقبض أسود."
+  },
+  "description": {
+   "en": "A white double door with raised panels and a black handle. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب مزدوج أبيض بحشوات بارزة ومقبض أسود. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1536160885591-301854e2ed04",
+  "slug": "plum-painted-panel-door",
+  "name": {
+   "en": "Plum Painted Panel Door",
+   "ar": "باب بحشوات بلون البرقوق"
+  },
+  "short": {
+   "en": "A deep plum six-panel door with brass handle in a wood-clad wall.",
+   "ar": "باب بست حشوات بلون البرقوق ومقبض نحاسي في حائط مكسو بالخشب."
+  },
+  "description": {
+   "en": "A deep plum six-panel door with brass handle in a wood-clad wall. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب بست حشوات بلون البرقوق ومقبض نحاسي في حائط مكسو بالخشب. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1537199322506-85bfd51c0601",
+  "slug": "black-frame-glass-door",
+  "name": {
+   "en": "Black-Frame Glass Door",
+   "ar": "باب زجاجي بإطار أسود"
+  },
+  "short": {
+   "en": "A modern interior door with a slim black frame and frosted glass.",
+   "ar": "باب داخلي عصري بإطار أسود رفيع وزجاج مصنفر."
+  },
+  "description": {
+   "en": "A modern interior door with a slim black frame and frosted glass. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب داخلي عصري بإطار أسود رفيع وزجاج مصنفر. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1542354642-233af003db87",
+  "slug": "curved-panel-white-door",
+  "name": {
+   "en": "Curved Panel White Door",
+   "ar": "باب أبيض بحشوة منحنية"
+  },
+  "short": {
+   "en": "A white interior door with elegant curved moulded panels.",
+   "ar": "باب داخلي أبيض بحشوات منحنية أنيقة."
+  },
+  "description": {
+   "en": "A white interior door with elegant curved moulded panels. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب داخلي أبيض بحشوات منحنية أنيقة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1542586895-fdc666ad559c",
+  "slug": "grand-arched-iron-wood-door",
+  "name": {
+   "en": "Grand Arched Entrance Door",
+   "ar": "باب مدخل مقوس فخم"
+  },
+  "short": {
+   "en": "A grand arched dark door with ornate ironwork and glass transom.",
+   "ar": "باب مقوس داكن فخم بحديد مشغول وشباك زجاجي علوي."
+  },
+  "description": {
+   "en": "A grand arched dark door with ornate ironwork and glass transom. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب مقوس داكن فخم بحديد مشغول وشباك زجاجي علوي. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1546728682-0b16cf85b8de",
+  "slug": "yellow-front-door",
+  "name": {
+   "en": "Yellow Painted Front Door",
+   "ar": "باب مدخل أصفر"
+  },
+  "short": {
+   "en": "A bright yellow panel door with brass letterbox in a brick wall.",
+   "ar": "باب أصفر زاهٍ بحشوات وفتحة بريد نحاسية في حائط طوب."
+  },
+  "description": {
+   "en": "A bright yellow panel door with brass letterbox in a brick wall. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب أصفر زاهٍ بحشوات وفتحة بريد نحاسية في حائط طوب. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1561111283-8eff0e921cf6",
+  "slug": "tall-white-double-door",
+  "name": {
+   "en": "Tall White Double Door",
+   "ar": "باب مزدوج أبيض طويل"
+  },
+  "short": {
+   "en": "A tall white double door with classic panels in a hallway.",
+   "ar": "باب مزدوج أبيض طويل بحشوات كلاسيكية في ممر."
+  },
+  "description": {
+   "en": "A tall white double door with classic panels in a hallway. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب مزدوج أبيض طويل بحشوات كلاسيكية في ممر. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1566018676010-5383a672649e",
+  "slug": "teal-weathered-double-door",
+  "name": {
+   "en": "Teal Weathered Double Door",
+   "ar": "باب مزدوج تركوازي"
+  },
+  "short": {
+   "en": "A teal-painted wooden double door with a rustic patina.",
+   "ar": "باب خشبي مزدوج مدهون بالتركوازي بلمسة عتيقة."
+  },
+  "description": {
+   "en": "A teal-painted wooden double door with a rustic patina. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب خشبي مزدوج مدهون بالتركوازي بلمسة عتيقة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1566653223195-e09604588c9f",
+  "slug": "arched-oak-double-door-stone",
+  "name": {
+   "en": "Arched Oak Double Door",
+   "ar": "باب مزدوج خشبي مقوس"
+  },
+  "short": {
+   "en": "An arched natural-wood double door in a rough stone wall.",
+   "ar": "باب مزدوج من الخشب الطبيعي مقوس في حائط حجري."
+  },
+  "description": {
+   "en": "An arched natural-wood double door in a rough stone wall. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب مزدوج من الخشب الطبيعي مقوس في حائط حجري. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1568030435780-83ffc4e18ed9",
+  "slug": "green-panel-entrance-door",
+  "name": {
+   "en": "Green Panel Entrance Door",
+   "ar": "باب مدخل أخضر بحشوات"
+  },
+  "short": {
+   "en": "A dark green panel door with an arched top panel.",
+   "ar": "باب أخضر داكن بحشوات وحشوة علوية مقوسة."
+  },
+  "description": {
+   "en": "A dark green panel door with an arched top panel. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب أخضر داكن بحشوات وحشوة علوية مقوسة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1574588822710-475a38fe3371",
+  "slug": "flush-oak-door-lever-handle",
+  "name": {
+   "en": "Flush Oak Door with Lever Handle",
+   "ar": "باب خشبي مسطح بمقبض"
+  },
+  "short": {
+   "en": "A smooth oak-tone flush door with a modern metal lever handle.",
+   "ar": "باب مسطح أملس بلون الخشب بمقبض معدني عصري."
+  },
+  "description": {
+   "en": "A smooth oak-tone flush door with a modern metal lever handle. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب مسطح أملس بلون الخشب بمقبض معدني عصري. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1585412727096-409979b24724",
+  "slug": "wood-veneer-bathroom-door",
+  "name": {
+   "en": "Wood Veneer Interior Door",
+   "ar": "باب داخلي قشرة خشب"
+  },
+  "short": {
+   "en": "A smooth wood-veneer door opening onto a white bathroom.",
+   "ar": "باب أملس بقشرة خشبية يفتح على حمام أبيض."
+  },
+  "description": {
+   "en": "A smooth wood-veneer door opening onto a white bathroom. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب أملس بقشرة خشبية يفتح على حمام أبيض. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "right"
+ },
+ {
+  "id": "1604030257097-28a4e530d773",
+  "slug": "barn-style-double-door",
+  "name": {
+   "en": "Barn-Style Double Door",
+   "ar": "باب مزدوج بطراز الحظائر"
+  },
+  "short": {
+   "en": "Rustic barn-style doors with diagonal wooden braces.",
+   "ar": "أبواب بطراز الحظائر بدعامات خشبية مائلة."
+  },
+  "description": {
+   "en": "Rustic barn-style doors with diagonal wooden braces. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "أبواب بطراز الحظائر بدعامات خشبية مائلة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1615130791247-22aaf73d9c68",
+  "slug": "white-door-brass-knocker",
+  "name": {
+   "en": "White Door with Brass Knocker",
+   "ar": "باب أبيض بمطرقة نحاسية"
+  },
+  "short": {
+   "en": "A white panel double door with a polished brass knocker.",
+   "ar": "باب مزدوج أبيض بحشوات ومطرقة نحاسية لامعة."
+  },
+  "description": {
+   "en": "A white panel double door with a polished brass knocker. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب مزدوج أبيض بحشوات ومطرقة نحاسية لامعة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1620564453957-6c6add1e9c19",
+  "slug": "fan-arch-carriage-door",
+  "name": {
+   "en": "Fan-Arch Carriage Door",
+   "ar": "باب عربات بقوس مروحي"
+  },
+  "short": {
+   "en": "A wide arched carriage door with a carved fan and small windows.",
+   "ar": "باب عريض مقوس بنقش مروحي ونوافذ صغيرة."
+  },
+  "description": {
+   "en": "A wide arched carriage door with a carved fan and small windows. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب عريض مقوس بنقش مروحي ونوافذ صغيرة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1620887147081-68a8eb3cc66c",
+  "slug": "honey-oak-double-door",
+  "name": {
+   "en": "Honey Oak Double Door",
+   "ar": "باب مزدوج بلون العسل"
+  },
+  "short": {
+   "en": "A honey-toned wooden double door with raised panels.",
+   "ar": "باب خشبي مزدوج بلون العسل بحشوات بارزة."
+  },
+  "description": {
+   "en": "A honey-toned wooden double door with raised panels. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب خشبي مزدوج بلون العسل بحشوات بارزة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1630579083524-e3ac854edb46",
+  "slug": "carved-arched-double-door",
+  "name": {
+   "en": "Carved Arched Double Door",
+   "ar": "باب مزدوج مقوس منحوت"
+  },
+  "short": {
+   "en": "An arched wooden double door with carved panels in a brick wall.",
+   "ar": "باب خشبي مزدوج مقوس بحشوات منحوتة في حائط طوب."
+  },
+  "description": {
+   "en": "An arched wooden double door with carved panels in a brick wall. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب خشبي مزدوج مقوس بحشوات منحوتة في حائط طوب. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1659283878936-7221f7b29303",
+  "slug": "golden-panel-double-door",
+  "name": {
+   "en": "Golden Panel Double Door",
+   "ar": "باب مزدوج بحشوات ذهبية"
+  },
+  "short": {
+   "en": "A pair of golden-wood panel doors opening inward.",
+   "ar": "زوج من الأبواب الخشبية الذهبية بحشوات تفتح للداخل."
+  },
+  "description": {
+   "en": "A pair of golden-wood panel doors opening inward. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "زوج من الأبواب الخشبية الذهبية بحشوات تفتح للداخل. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1672753566566-ee74b7d5bf8b",
+  "slug": "moorish-studded-door",
+  "name": {
+   "en": "Moorish Studded Door",
+   "ar": "باب مغربي بمسامير"
+  },
+  "short": {
+   "en": "A studded wooden door framed by a Moorish horseshoe arch.",
+   "ar": "باب خشبي بمسامير داخل قوس مغربي على شكل حدوة."
+  },
+  "description": {
+   "en": "A studded wooden door framed by a Moorish horseshoe arch. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب خشبي بمسامير داخل قوس مغربي على شكل حدوة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1677468678917-310526a5ab15",
+  "slug": "modern-oak-double-door",
+  "name": {
+   "en": "Modern Oak Double Door",
+   "ar": "باب مزدوج خشبي عصري"
+  },
+  "short": {
+   "en": "A modern oak double door with long vertical pull handles.",
+   "ar": "باب مزدوج عصري من الخشب بمقابض طولية."
+  },
+  "description": {
+   "en": "A modern oak double door with long vertical pull handles. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب مزدوج عصري من الخشب بمقابض طولية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1682450195449-32ab08ddf7e7",
+  "slug": "natural-wood-panel-door",
+  "name": {
+   "en": "Natural Wood Panel Door",
+   "ar": "باب خشب طبيعي بحشوات"
+  },
+  "short": {
+   "en": "A natural wood panel door beside a window in soft light.",
+   "ar": "باب من الخشب الطبيعي بحشوات بجوار نافذة."
+  },
+  "description": {
+   "en": "A natural wood panel door beside a window in soft light. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب من الخشب الطبيعي بحشوات بجوار نافذة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1759642796125-613c1d85333a",
+  "slug": "baroque-carved-door",
+  "name": {
+   "en": "Baroque Carved Door",
+   "ar": "باب منحوت بطراز باروكي"
+  },
+  "short": {
+   "en": "A golden baroque-style carved door opening onto a hallway.",
+   "ar": "باب منحوت بطراز باروكي ذهبي يفتح على ممر."
+  },
+  "description": {
+   "en": "A golden baroque-style carved door opening onto a hallway. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب منحوت بطراز باروكي ذهبي يفتح على ممر. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "left"
+ },
+ {
+  "id": "1759742268827-2bf1588d0282",
+  "slug": "ornate-carved-pivot-door",
+  "name": {
+   "en": "Ornate Carved Door",
+   "ar": "باب منحوت مزخرف"
+  },
+  "short": {
+   "en": "A richly carved wooden door with flowing ornamental patterns.",
+   "ar": "باب خشبي غني بالنقوش الزخرفية المنسابة."
+  },
+  "description": {
+   "en": "A richly carved wooden door with flowing ornamental patterns. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب خشبي غني بالنقوش الزخرفية المنسابة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1760891734583-f865cfb00af2",
+  "slug": "grey-double-door-brass",
+  "name": {
+   "en": "Grey Double Door with Brass Pulls",
+   "ar": "باب مزدوج رمادي بمقابض نحاسية"
+  },
+  "short": {
+   "en": "A pale grey panelled double door with vintage brass handles.",
+   "ar": "باب مزدوج رمادي فاتح بحشوات ومقابض نحاسية عتيقة."
+  },
+  "description": {
+   "en": "A pale grey panelled double door with vintage brass handles. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب مزدوج رمادي فاتح بحشوات ومقابض نحاسية عتيقة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1760954684307-77e2960b3465",
+  "slug": "hand-carved-antique-doors",
+  "name": {
+   "en": "Hand-Carved Antique Doors",
+   "ar": "أبواب عتيقة منحوتة يدويًا"
+  },
+  "short": {
+   "en": "Antique wooden doors covered in detailed hand carving.",
+   "ar": "أبواب خشبية عتيقة مغطاة بنقوش يدوية دقيقة."
+  },
+  "description": {
+   "en": "Antique wooden doors covered in detailed hand carving. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "أبواب خشبية عتيقة مغطاة بنقوش يدوية دقيقة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1764592119348-0aaeab50e2d0",
+  "slug": "dark-wood-pivot-door",
+  "name": {
+   "en": "Dark Wood Pivot Door",
+   "ar": "باب محوري خشبي داكن"
+  },
+  "short": {
+   "en": "A tall dark wooden pivot door opening into a modern interior.",
+   "ar": "باب محوري طويل من الخشب الداكن يفتح على مساحة عصرية."
+  },
+  "description": {
+   "en": "A tall dark wooden pivot door opening into a modern interior. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب محوري طويل من الخشب الداكن يفتح على مساحة عصرية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1766229492236-e5dc5f0eb4ed",
+  "slug": "mahogany-glazed-entrance-door",
+  "name": {
+   "en": "Mahogany Glazed Entrance Door",
+   "ar": "باب مدخل ماهوجني بزجاج"
+  },
+  "short": {
+   "en": "A mahogany-tone double door with glass panels and carved trim.",
+   "ar": "باب مزدوج بلون الماهوجني بحشوات زجاجية وإطار منحوت."
+  },
+  "description": {
+   "en": "A mahogany-tone double door with glass panels and carved trim. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب مزدوج بلون الماهوجني بحشوات زجاجية وإطار منحوت. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1767554261704-dbd33d222616",
+  "slug": "painted-rococo-double-door",
+  "name": {
+   "en": "Painted Rococo Double Door",
+   "ar": "باب مزدوج مرسوم بطراز روكوكو"
+  },
+  "short": {
+   "en": "A cream double door with painted gold-trimmed rococo panels.",
+   "ar": "باب مزدوج كريمي بحشوات روكوكو مرسومة بإطار ذهبي."
+  },
+  "description": {
+   "en": "A cream double door with painted gold-trimmed rococo panels. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب مزدوج كريمي بحشوات روكوكو مرسومة بإطار ذهبي. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1768307198334-d176402a3f3d",
+  "slug": "orange-door-corridor-view",
+  "name": {
+   "en": "Orange Wooden Doors",
+   "ar": "أبواب خشبية برتقالية"
+  },
+  "short": {
+   "en": "Orange wooden double doors at the end of a dark wooden passage.",
+   "ar": "باب خشبي مزدوج برتقالي في نهاية ممر خشبي داكن."
+  },
+  "description": {
+   "en": "Orange wooden double doors at the end of a dark wooden passage. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب خشبي مزدوج برتقالي في نهاية ممر خشبي داكن. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1770919720487-08121ba8c05d",
+  "slug": "weathered-plank-double-door",
+  "name": {
+   "en": "Weathered Plank Double Door",
+   "ar": "باب مزدوج بألواح عتيقة"
+  },
+  "short": {
+   "en": "A dark weathered double door with vertical planks and long pulls.",
+   "ar": "باب مزدوج داكن بألواح رأسية عتيقة ومقابض طويلة."
+  },
+  "description": {
+   "en": "A dark weathered double door with vertical planks and long pulls. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب مزدوج داكن بألواح رأسية عتيقة ومقابض طويلة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1771846866337-c758b1a9d428",
+  "slug": "geometric-inlay-double-door",
+  "name": {
+   "en": "Geometric Inlay Double Door",
+   "ar": "باب مزدوج بتطعيم هندسي"
+  },
+  "short": {
+   "en": "A double door decorated with geometric star-pattern woodwork.",
+   "ar": "باب مزدوج مزخرف بأشكال هندسية نجمية خشبية."
+  },
+  "description": {
+   "en": "A double door decorated with geometric star-pattern woodwork. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب مزدوج مزخرف بأشكال هندسية نجمية خشبية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1775328688323-30cdf0c2e316",
+  "slug": "glazed-panel-wooden-door",
+  "name": {
+   "en": "Glazed Panel Wooden Door",
+   "ar": "باب خشبي بحشوات زجاجية"
+  },
+  "short": {
+   "en": "A wooden door with square glass panes and carved frames.",
+   "ar": "باب خشبي بألواح زجاجية مربعة وإطارات منحوتة."
+  },
+  "description": {
+   "en": "A wooden door with square glass panes and carved frames. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب خشبي بألواح زجاجية مربعة وإطارات منحوتة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1775663472566-a97cc2f1d4f0",
+  "slug": "moroccan-arched-wood-door",
+  "name": {
+   "en": "Moroccan Arched Door",
+   "ar": "باب مغربي مقوس"
+  },
+  "short": {
+   "en": "A carved arched wooden door with a brass ring knocker.",
+   "ar": "باب خشبي مقوس منحوت بمطرقة حلقية نحاسية."
+  },
+  "description": {
+   "en": "A carved arched wooden door with a brass ring knocker. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب خشبي مقوس منحوت بمطرقة حلقية نحاسية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1776632001065-ad9efe3ee60e",
+  "slug": "modern-walnut-entrance-door",
+  "name": {
+   "en": "Modern Walnut Entrance Door",
+   "ar": "باب مدخل عصري بلون الجوز"
+  },
+  "short": {
+   "en": "A walnut-tone double door framed by a black decorative screen.",
+   "ar": "باب مزدوج بلون الجوز داخل إطار شبكي أسود."
+  },
+  "description": {
+   "en": "A walnut-tone double door framed by a black decorative screen. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب مزدوج بلون الجوز داخل إطار شبكي أسود. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1777210577551-f313ed651abf",
+  "slug": "cherry-panel-door",
+  "name": {
+   "en": "Cherry Panel Door",
+   "ar": "باب بحشوات بلون الكرز"
+  },
+  "short": {
+   "en": "A cherry-red wooden panel door in soft sunlight.",
+   "ar": "باب خشبي بحشوات بلون الكرز في ضوء الشمس."
+  },
+  "description": {
+   "en": "A cherry-red wooden panel door in soft sunlight. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب خشبي بحشوات بلون الكرز في ضوء الشمس. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1779107940287-3344f421a1a6",
+  "slug": "white-half-glass-door",
+  "name": {
+   "en": "White Half-Glass Door",
+   "ar": "باب أبيض بنصف زجاج"
+  },
+  "short": {
+   "en": "A white interior door with a small glazed top section.",
+   "ar": "باب داخلي أبيض بجزء علوي زجاجي صغير."
+  },
+  "description": {
+   "en": "A white interior door with a small glazed top section. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب داخلي أبيض بجزء علوي زجاجي صغير. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1792942977154-80c12ef311fa",
+  "slug": "antique-dark-double-door",
+  "name": {
+   "en": "Antique Dark Double Door",
+   "ar": "باب مزدوج عتيق داكن"
+  },
+  "short": {
+   "en": "A dark antique double door with deep raised panels.",
+   "ar": "باب مزدوج عتيق داكن بحشوات بارزة عميقة."
+  },
+  "description": {
+   "en": "A dark antique double door with deep raised panels. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب مزدوج عتيق داكن بحشوات بارزة عميقة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1794379695181-403c2a5f31c0",
+  "slug": "burgundy-carved-door",
+  "name": {
+   "en": "Burgundy Carved Door",
+   "ar": "باب منحوت عنابي"
+  },
+  "short": {
+   "en": "A burgundy wooden door with a carved top panel.",
+   "ar": "باب خشبي عنابي بحشوة علوية منحوتة."
+  },
+  "description": {
+   "en": "A burgundy wooden door with a carved top panel. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "باب خشبي عنابي بحشوة علوية منحوتة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1794856204324-cf3745d7ad32",
+  "slug": "studded-grey-wood-doors",
+  "name": {
+   "en": "Studded Grey Wooden Doors",
+   "ar": "أبواب خشبية رمادية بمسامير"
+  },
+  "short": {
+   "en": "Weathered grey wooden doors with iron studs and carved panels.",
+   "ar": "أبواب خشبية رمادية عتيقة بمسامير حديدية وحشوات منحوتة."
+  },
+  "description": {
+   "en": "Weathered grey wooden doors with iron studs and carved panels. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "أبواب خشبية رمادية عتيقة بمسامير حديدية وحشوات منحوتة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ }
+]

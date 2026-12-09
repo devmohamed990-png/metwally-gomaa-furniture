@@ -1,0 +1,818 @@
+[
+ {
+  "id": "1544691560-fc2053d97726",
+  "slug": "carved-antique-chest-drawers",
+  "name": {
+   "en": "Carved Antique Chest of Drawers",
+   "ar": "شوفونيرة عتيقة منحوتة"
+  },
+  "short": {
+   "en": "A dark carved wooden chest with ornate drawer pulls.",
+   "ar": "شوفونيرة خشبية داكنة منحوتة بمقابض مزخرفة."
+  },
+  "description": {
+   "en": "A dark carved wooden chest with ornate drawer pulls. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "شوفونيرة خشبية داكنة منحوتة بمقابض مزخرفة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "left"
+ },
+ {
+  "id": "1553098455-d1392a0428d0",
+  "slug": "cream-panelled-wardrobe",
+  "name": {
+   "en": "Cream Panelled Wardrobe",
+   "ar": "دولاب كريمي بألواح"
+  },
+  "short": {
+   "en": "A cream wardrobe with raised panel doors beside a blue wall.",
+   "ar": "دولاب كريمي بأبواب ذات ألواح بارزة بجوار حائط أزرق."
+  },
+  "description": {
+   "en": "A cream wardrobe with raised panel doors beside a blue wall. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "دولاب كريمي بأبواب ذات ألواح بارزة بجوار حائط أزرق. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "left"
+ },
+ {
+  "id": "1558997519-83ea9252edf8",
+  "slug": "walnut-two-door-wardrobe",
+  "name": {
+   "en": "Walnut Two-Door Wardrobe",
+   "ar": "دولاب ضلفتين بلون الجوز"
+  },
+  "short": {
+   "en": "A tall two-door wardrobe in warm walnut tone with slim handles.",
+   "ar": "دولاب طويل بضلفتين بلون الجوز الدافئ ومقابض رفيعة."
+  },
+  "description": {
+   "en": "A tall two-door wardrobe in warm walnut tone with slim handles. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "دولاب طويل بضلفتين بلون الجوز الدافئ ومقابض رفيعة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1573311392049-4186e3a47e9c",
+  "slug": "white-builtin-closet-drawers",
+  "name": {
+   "en": "White Built-in Closet with Drawers",
+   "ar": "دولاب أبيض مدمج بأدراج"
+  },
+  "short": {
+   "en": "An open white closet with hanging space and wire drawers.",
+   "ar": "دولاب أبيض مفتوح بمساحة تعليق وأدراج سلكية."
+  },
+  "description": {
+   "en": "An open white closet with hanging space and wire drawers. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "دولاب أبيض مفتوح بمساحة تعليق وأدراج سلكية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1579283111509-855c7eea1c49",
+  "slug": "walnut-eight-drawer-dresser",
+  "name": {
+   "en": "Walnut Eight-Drawer Dresser",
+   "ar": "تسريحة أدراج بلون الجوز"
+  },
+  "short": {
+   "en": "A wide walnut-tone dresser with eight drawers and brass pulls.",
+   "ar": "شوفونيرة عريضة بلون الجوز بثمانية أدراج ومقابض نحاسية."
+  },
+  "description": {
+   "en": "A wide walnut-tone dresser with eight drawers and brass pulls. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "شوفونيرة عريضة بلون الجوز بثمانية أدراج ومقابض نحاسية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1579656381254-1a60dc1ee3f4",
+  "slug": "natural-wood-drawer-chest",
+  "name": {
+   "en": "Natural Wood Drawer Chest",
+   "ar": "شوفونيرة خشب طبيعي"
+  },
+  "short": {
+   "en": "A close view of a natural wood chest with bow-tie handles.",
+   "ar": "منظر قريب لشوفونيرة من الخشب الطبيعي بمقابض مميزة."
+  },
+  "description": {
+   "en": "A close view of a natural wood chest with bow-tie handles. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "منظر قريب لشوفونيرة من الخشب الطبيعي بمقابض مميزة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1603112089080-3ef8f7bb9dcf",
+  "slug": "bow-front-mahogany-dresser",
+  "name": {
+   "en": "Bow-Front Classic Dresser",
+   "ar": "شوفونيرة كلاسيكية بواجهة مقوسة"
+  },
+  "short": {
+   "en": "A classic bow-front dresser with a mirror beside a rocking chair.",
+   "ar": "شوفونيرة كلاسيكية بواجهة مقوسة ومرآة بجوار كرسي هزاز."
+  },
+  "description": {
+   "en": "A classic bow-front dresser with a mirror beside a rocking chair. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "شوفونيرة كلاسيكية بواجهة مقوسة ومرآة بجوار كرسي هزاز. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1609799545166-347a5ba518cc",
+  "slug": "black-wide-dresser",
+  "name": {
+   "en": "Black Wide Dresser",
+   "ar": "شوفونيرة سوداء عريضة"
+  },
+  "short": {
+   "en": "A wide black dresser with multiple drawers used as a desk surface.",
+   "ar": "شوفونيرة سوداء عريضة بأدراج متعددة."
+  },
+  "description": {
+   "en": "A wide black dresser with multiple drawers used as a desk surface. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "شوفونيرة سوداء عريضة بأدراج متعددة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1612908317776-a3afde8232fa",
+  "slug": "teak-mid-century-dresser",
+  "name": {
+   "en": "Mid-Century Teak-Look Dresser",
+   "ar": "شوفونيرة بطراز منتصف القرن"
+  },
+  "short": {
+   "en": "A low teak-tone dresser with long drawers against a peach wall.",
+   "ar": "شوفونيرة منخفضة بلون خشب الساج بأدراج طويلة."
+  },
+  "description": {
+   "en": "A low teak-tone dresser with long drawers against a peach wall. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "شوفونيرة منخفضة بلون خشب الساج بأدراج طويلة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1615492271163-520ad402e96d",
+  "slug": "white-gloss-drawer-unit",
+  "name": {
+   "en": "White Gloss Drawer Unit",
+   "ar": "وحدة أدراج بيضاء لامعة"
+  },
+  "short": {
+   "en": "A white gloss chest with gold handles in a bright room.",
+   "ar": "وحدة أدراج بيضاء لامعة بمقابض ذهبية في غرفة مضيئة."
+  },
+  "description": {
+   "en": "A white gloss chest with gold handles in a bright room. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدة أدراج بيضاء لامعة بمقابض ذهبية في غرفة مضيئة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1630904989936-da6328c2f92d",
+  "slug": "open-white-clothing-rail",
+  "name": {
+   "en": "Open White Clothing System",
+   "ar": "نظام ملابس مفتوح أبيض"
+  },
+  "short": {
+   "en": "An open white wardrobe system with rails, shelves and drawers.",
+   "ar": "نظام دولاب مفتوح أبيض بعلاقات ورفوف وأدراج."
+  },
+  "description": {
+   "en": "An open white wardrobe system with rails, shelves and drawers. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "نظام دولاب مفتوح أبيض بعلاقات ورفوف وأدراج. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1631067128698-2f4f8ce87e28",
+  "slug": "lit-dressing-room-vanity",
+  "name": {
+   "en": "Lit Dressing Room with Vanity",
+   "ar": "غرفة ملابس مضاءة بتسريحة"
+  },
+  "short": {
+   "en": "A dressing room with lit shelves, hanging rails and a vanity mirror.",
+   "ar": "غرفة ملابس برفوف مضاءة وعلاقات وتسريحة بمرآة."
+  },
+  "description": {
+   "en": "A dressing room with lit shelves, hanging rails and a vanity mirror. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "غرفة ملابس برفوف مضاءة وعلاقات وتسريحة بمرآة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1631889993877-71e193bf79b8",
+  "slug": "glass-door-wardrobe-bedroom",
+  "name": {
+   "en": "Glass-Door Wardrobe Wall",
+   "ar": "حائط دولاب بأبواب زجاجية"
+  },
+  "short": {
+   "en": "A full wall of glass-door wardrobes beside a modern bed.",
+   "ar": "حائط كامل من الدواليب بأبواب زجاجية بجوار سرير عصري."
+  },
+  "description": {
+   "en": "A full wall of glass-door wardrobes beside a modern bed. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "حائط كامل من الدواليب بأبواب زجاجية بجوار سرير عصري. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "left"
+ },
+ {
+  "id": "1643949914877-b20f30792c1e",
+  "slug": "white-handleless-wardrobe-bench",
+  "name": {
+   "en": "White Wardrobe with Window Bench",
+   "ar": "دولاب أبيض مع مقعد نافذة"
+  },
+  "short": {
+   "en": "White wardrobe doors with a built-in window seat and slat detail.",
+   "ar": "ضلف دولاب بيضاء مع مقعد نافذة مدمج وتفاصيل شرائح."
+  },
+  "description": {
+   "en": "White wardrobe doors with a built-in window seat and slat detail. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "ضلف دولاب بيضاء مع مقعد نافذة مدمج وتفاصيل شرائح. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "right"
+ },
+ {
+  "id": "1649361811423-a55616f7ab11",
+  "slug": "grey-walk-in-closet-island",
+  "name": {
+   "en": "Grey Walk-in Closet",
+   "ar": "غرفة ملابس رمادية"
+  },
+  "short": {
+   "en": "A grey walk-in closet with shelves, drawers and hanging rails.",
+   "ar": "غرفة ملابس رمادية برفوف وأدراج وعلاقات."
+  },
+  "description": {
+   "en": "A grey walk-in closet with shelves, drawers and hanging rails. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "غرفة ملابس رمادية برفوف وأدراج وعلاقات. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1683181181300-44c0c991a2cf",
+  "slug": "white-wardrobe-shoe-niche",
+  "name": {
+   "en": "White Wardrobe with Shoe Niche",
+   "ar": "دولاب أبيض بتجويف للأحذية"
+  },
+  "short": {
+   "en": "White wardrobes framing an open oak niche with shoe shelves.",
+   "ar": "دواليب بيضاء حول تجويف خشبي مفتوح برفوف أحذية."
+  },
+  "description": {
+   "en": "White wardrobes framing an open oak niche with shoe shelves. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "دواليب بيضاء حول تجويف خشبي مفتوح برفوف أحذية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1683731332610-23d833f5871f",
+  "slug": "blue-painted-dresser",
+  "name": {
+   "en": "Blue Painted Dresser",
+   "ar": "شوفونيرة زرقاء مدهونة"
+  },
+  "short": {
+   "en": "A blue painted dresser with turned legs and a wooden top.",
+   "ar": "شوفونيرة مدهونة بالأزرق بأرجل مخروطة وسطح خشبي."
+  },
+  "description": {
+   "en": "A blue painted dresser with turned legs and a wooden top. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "شوفونيرة مدهونة بالأزرق بأرجل مخروطة وسطح خشبي. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1687953413905-731f620177ae",
+  "slug": "white-closet-shoe-shelves",
+  "name": {
+   "en": "White Closet with Shoe Shelves",
+   "ar": "دولاب أبيض برفوف أحذية"
+  },
+  "short": {
+   "en": "A white closet with hanging space and tall shoe shelving.",
+   "ar": "دولاب أبيض بمساحة تعليق ورفوف أحذية طويلة."
+  },
+  "description": {
+   "en": "A white closet with hanging space and tall shoe shelving. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "دولاب أبيض بمساحة تعليق ورفوف أحذية طويلة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1690310588492-fc8f92bff323",
+  "slug": "grey-low-drawer-chest",
+  "name": {
+   "en": "Grey Low Drawer Chest",
+   "ar": "شوفونيرة رمادية منخفضة"
+  },
+  "short": {
+   "en": "A sleek low grey chest with wide handle-less drawers.",
+   "ar": "شوفونيرة رمادية منخفضة أنيقة بأدراج عريضة."
+  },
+  "description": {
+   "en": "A sleek low grey chest with wide handle-less drawers. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "شوفونيرة رمادية منخفضة أنيقة بأدراج عريضة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1706363175973-4c1b2c2382d0",
+  "slug": "painted-folk-armoire",
+  "name": {
+   "en": "Hand-Painted Folk Armoire",
+   "ar": "دولاب مرسوم يدويًا"
+  },
+  "short": {
+   "en": "A green armoire hand-painted with floral folk patterns.",
+   "ar": "دولاب أخضر مرسوم يدويًا بزخارف نباتية."
+  },
+  "description": {
+   "en": "A green armoire hand-painted with floral folk patterns. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "دولاب أخضر مرسوم يدويًا بزخارف نباتية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1719035271030-c4f941639aaf",
+  "slug": "white-walnut-sideboard-dresser",
+  "name": {
+   "en": "White and Walnut Dresser",
+   "ar": "شوفونيرة بيضاء وجوز"
+  },
+  "short": {
+   "en": "A dresser combining white frames with walnut-tone drawer fronts.",
+   "ar": "شوفونيرة تجمع الإطار الأبيض وواجهات أدراج بلون الجوز."
+  },
+  "description": {
+   "en": "A dresser combining white frames with walnut-tone drawer fronts. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "شوفونيرة تجمع الإطار الأبيض وواجهات أدراج بلون الجوز. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1721044168675-b577e899413d",
+  "slug": "white-closet-pull-out-drawers",
+  "name": {
+   "en": "White Closet with Pull-out Drawers",
+   "ar": "دولاب أبيض بأدراج منزلقة"
+  },
+  "short": {
+   "en": "Open white wardrobe with pull-out drawers and hanging rails.",
+   "ar": "دولاب أبيض مفتوح بأدراج منزلقة وعلاقات."
+  },
+  "description": {
+   "en": "Open white wardrobe with pull-out drawers and hanging rails. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "دولاب أبيض مفتوح بأدراج منزلقة وعلاقات. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1721044168710-d1686a588a51",
+  "slug": "white-closet-oval-mirror",
+  "name": {
+   "en": "White Closet with Oval Mirror",
+   "ar": "دولاب أبيض بمرآة بيضاوية"
+  },
+  "short": {
+   "en": "White wardrobe units with wire baskets and an oval mirror cut-out.",
+   "ar": "وحدات دولاب بيضاء بسلال سلكية ومرآة بيضاوية."
+  },
+  "description": {
+   "en": "White wardrobe units with wire baskets and an oval mirror cut-out. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات دولاب بيضاء بسلال سلكية ومرآة بيضاوية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1631048834949-85e003d913c9",
+  "slug": "beige-wardrobe-safe-shelves",
+  "name": {
+   "en": "Beige Wardrobe with Safe",
+   "ar": "دولاب بيج بخزنة"
+  },
+  "short": {
+   "en": "Beige wardrobe units with a built-in safe and hanging rail.",
+   "ar": "وحدات دولاب بيج بخزنة مدمجة وعلاقة."
+  },
+  "description": {
+   "en": "Beige wardrobe units with a built-in safe and hanging rail. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات دولاب بيج بخزنة مدمجة وعلاقة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1721742604452-87a1daf6f5c4",
+  "slug": "black-frame-open-wardrobe",
+  "name": {
+   "en": "Black Frame Open Wardrobe",
+   "ar": "دولاب مفتوح بإطار أسود"
+  },
+  "short": {
+   "en": "A black open wardrobe system with drawers in a bedroom.",
+   "ar": "نظام دولاب مفتوح أسود بأدراج في غرفة نوم."
+  },
+  "description": {
+   "en": "A black open wardrobe system with drawers in a bedroom. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "نظام دولاب مفتوح أسود بأدراج في غرفة نوم. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "left"
+ },
+ {
+  "id": "1721901944646-8b7da57bea7e",
+  "slug": "white-sliding-door-wardrobe",
+  "name": {
+   "en": "White Sliding Door Wardrobe",
+   "ar": "دولاب أبيض بأبواب جرارة"
+  },
+  "short": {
+   "en": "White sliding wardrobe doors partly open to show shelves.",
+   "ar": "أبواب دولاب بيضاء جرارة مفتوحة جزئيًا لتظهر الرفوف."
+  },
+  "description": {
+   "en": "White sliding wardrobe doors partly open to show shelves. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "أبواب دولاب بيضاء جرارة مفتوحة جزئيًا لتظهر الرفوف. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1722606486160-982bc90fafac",
+  "slug": "white-closet-glass-drawers",
+  "name": {
+   "en": "White Closet with Glass Drawers",
+   "ar": "دولاب أبيض بأدراج زجاجية"
+  },
+  "short": {
+   "en": "A white closet with glass-front drawers and folded shelves.",
+   "ar": "دولاب أبيض بأدراج بواجهة زجاجية ورفوف للملابس المطوية."
+  },
+  "description": {
+   "en": "A white closet with glass-front drawers and folded shelves. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "دولاب أبيض بأدراج بواجهة زجاجية ورفوف للملابس المطوية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1722859183750-fdf609e56b99",
+  "slug": "wood-walk-in-wardrobe-drawers",
+  "name": {
+   "en": "Wooden Walk-in Wardrobe",
+   "ar": "غرفة ملابس خشبية"
+  },
+  "short": {
+   "en": "A walk-in wardrobe with wood-tone drawers and open hanging.",
+   "ar": "غرفة ملابس بأدراج خشبية ومساحات تعليق مفتوحة."
+  },
+  "description": {
+   "en": "A walk-in wardrobe with wood-tone drawers and open hanging. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "غرفة ملابس بأدراج خشبية ومساحات تعليق مفتوحة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1723810740457-5cc956c46f01",
+  "slug": "shaker-closet-bag-shelves",
+  "name": {
+   "en": "Shaker Closet with Bag Shelves",
+   "ar": "دولاب كلاسيكي برفوف للحقائب"
+  },
+  "short": {
+   "en": "White shaker drawers with shelves for bags and shoes.",
+   "ar": "أدراج بيضاء كلاسيكية مع رفوف للحقائب والأحذية."
+  },
+  "description": {
+   "en": "White shaker drawers with shelves for bags and shoes. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "أدراج بيضاء كلاسيكية مع رفوف للحقائب والأحذية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1736842320241-fdb787c5d261",
+  "slug": "orange-tall-drawer-cabinet",
+  "name": {
+   "en": "Orange Tall Drawer Cabinet",
+   "ar": "وحدة أدراج برتقالية طويلة"
+  },
+  "short": {
+   "en": "A tall orange drawer cabinet in a brass frame.",
+   "ar": "وحدة أدراج برتقالية طويلة داخل إطار نحاسي."
+  },
+  "description": {
+   "en": "A tall orange drawer cabinet in a brass frame. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدة أدراج برتقالية طويلة داخل إطار نحاسي. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1737898422812-54c83e3811ff",
+  "slug": "dark-walnut-wardrobe-wall",
+  "name": {
+   "en": "Dark Walnut Wardrobe Wall",
+   "ar": "حائط دولاب جوز داكن"
+  },
+  "short": {
+   "en": "A floor-to-ceiling wardrobe wall in dark walnut tone.",
+   "ar": "حائط دولاب من الأرض للسقف بلون الجوز الداكن."
+  },
+  "description": {
+   "en": "A floor-to-ceiling wardrobe wall in dark walnut tone. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "حائط دولاب من الأرض للسقف بلون الجوز الداكن. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1757524625335-0b7f62089dd2",
+  "slug": "walk-in-closet-island-view",
+  "name": {
+   "en": "Walk-in Closet with Island",
+   "ar": "غرفة ملابس بجزيرة"
+  },
+  "short": {
+   "en": "A long walk-in closet with lit hanging rails and a central island.",
+   "ar": "غرفة ملابس طويلة بعلاقات مضاءة وجزيرة وسطية."
+  },
+  "description": {
+   "en": "A long walk-in closet with lit hanging rails and a central island. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "غرفة ملابس طويلة بعلاقات مضاءة وجزيرة وسطية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "right"
+ },
+ {
+  "id": "1758975715211-3f56eb1056ab",
+  "slug": "white-wardrobe-round-knobs",
+  "name": {
+   "en": "White Wardrobe with Round Knobs",
+   "ar": "دولاب أبيض بمقابض دائرية"
+  },
+  "short": {
+   "en": "A plain white wardrobe with small black round knobs.",
+   "ar": "دولاب أبيض بسيط بمقابض دائرية سوداء صغيرة."
+  },
+  "description": {
+   "en": "A plain white wardrobe with small black round knobs. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "دولاب أبيض بسيط بمقابض دائرية سوداء صغيرة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1766245456954-4822cabf63ff",
+  "slug": "grey-white-tall-wardrobes",
+  "name": {
+   "en": "Tall White Wardrobes",
+   "ar": "دواليب بيضاء طويلة"
+  },
+  "short": {
+   "en": "A row of tall white wardrobes with half-moon handles.",
+   "ar": "صف من الدواليب البيضاء الطويلة بمقابض نصف دائرية."
+  },
+  "description": {
+   "en": "A row of tall white wardrobes with half-moon handles. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "صف من الدواليب البيضاء الطويلة بمقابض نصف دائرية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1772567732956-08e173d62f49",
+  "slug": "black-dresser-round-mirror",
+  "name": {
+   "en": "Black Dresser with Round Mirror",
+   "ar": "شوفونيرة سوداء بمرآة دائرية"
+  },
+  "short": {
+   "en": "A black dresser with brass pulls under a round black mirror.",
+   "ar": "شوفونيرة سوداء بمقابض نحاسية أسفل مرآة دائرية."
+  },
+  "description": {
+   "en": "A black dresser with brass pulls under a round black mirror. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "شوفونيرة سوداء بمقابض نحاسية أسفل مرآة دائرية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "left"
+ },
+ {
+  "id": "1774271694598-4619fb174764",
+  "slug": "open-wood-clothes-rack",
+  "name": {
+   "en": "Open Wooden Clothes Rack",
+   "ar": "علاقة ملابس خشبية مفتوحة"
+  },
+  "short": {
+   "en": "An open wooden clothes rack with a drawer unit and slatted wall.",
+   "ar": "علاقة ملابس خشبية مفتوحة مع وحدة أدراج وحائط شرائح."
+  },
+  "description": {
+   "en": "An open wooden clothes rack with a drawer unit and slatted wall. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "علاقة ملابس خشبية مفتوحة مع وحدة أدراج وحائط شرائح. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1774301211236-dab64d553241",
+  "slug": "black-frame-dressing-vanity",
+  "name": {
+   "en": "Black Frame Dressing Vanity",
+   "ar": "تسريحة بإطار أسود"
+  },
+  "short": {
+   "en": "A dressing area with a black-framed glass wardrobe and vanity.",
+   "ar": "ركن تسريحة بدولاب زجاجي بإطار أسود."
+  },
+  "description": {
+   "en": "A dressing area with a black-framed glass wardrobe and vanity. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "ركن تسريحة بدولاب زجاجي بإطار أسود. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1646592491352-b1c02c48e72a",
+  "slug": "white-wardrobe-hanging-rail",
+  "name": {
+   "en": "White Wardrobe with Open Rail",
+   "ar": "دولاب أبيض بعلاقة مفتوحة"
+  },
+  "short": {
+   "en": "White wardrobe cabinets beside an open hanging rail area.",
+   "ar": "وحدات دولاب بيضاء بجوار مساحة تعليق مفتوحة."
+  },
+  "description": {
+   "en": "White wardrobe cabinets beside an open hanging rail area. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات دولاب بيضاء بجوار مساحة تعليق مفتوحة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1780662835101-efe145c028cc",
+  "slug": "classic-wood-vanity-dresser",
+  "name": {
+   "en": "Classic Wooden Vanity Dresser",
+   "ar": "تسريحة خشبية كلاسيكية"
+  },
+  "short": {
+   "en": "An antique carved vanity with a tall mirror in a wood-panelled room.",
+   "ar": "تسريحة عتيقة منحوتة بمرآة طويلة في غرفة بألواح خشبية."
+  },
+  "description": {
+   "en": "An antique carved vanity with a tall mirror in a wood-panelled room. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "تسريحة عتيقة منحوتة بمرآة طويلة في غرفة بألواح خشبية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "right"
+ },
+ {
+  "id": "1781473377372-8690a514c152",
+  "slug": "dark-dressing-room-mirror",
+  "name": {
+   "en": "Dark Dressing Room",
+   "ar": "غرفة ملابس داكنة"
+  },
+  "short": {
+   "en": "A dark dressing room with lit open wardrobes and an arched mirror.",
+   "ar": "غرفة ملابس داكنة بدواليب مفتوحة مضاءة ومرآة مقوسة."
+  },
+  "description": {
+   "en": "A dark dressing room with lit open wardrobes and an arched mirror. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "غرفة ملابس داكنة بدواليب مفتوحة مضاءة ومرآة مقوسة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1782730951536-d81badeca960",
+  "slug": "white-gold-handle-wardrobe",
+  "name": {
+   "en": "White Wardrobe with Gold Handles",
+   "ar": "دولاب أبيض بمقابض ذهبية"
+  },
+  "short": {
+   "en": "A white wardrobe wall with slim gold handles.",
+   "ar": "حائط دولاب أبيض بمقابض ذهبية رفيعة."
+  },
+  "description": {
+   "en": "A white wardrobe wall with slim gold handles. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "حائط دولاب أبيض بمقابض ذهبية رفيعة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1784651858840-0f077fad4e1e",
+  "slug": "light-oak-wardrobe-wall",
+  "name": {
+   "en": "Light Oak Wardrobe Wall",
+   "ar": "حائط دولاب خشب فاتح"
+  },
+  "short": {
+   "en": "A wall of light oak-look wardrobes with long black handles.",
+   "ar": "حائط دواليب بلون الخشب الفاتح بمقابض سوداء طويلة."
+  },
+  "description": {
+   "en": "A wall of light oak-look wardrobes with long black handles. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "حائط دواليب بلون الخشب الفاتح بمقابض سوداء طويلة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1784653549472-d04445c406c3",
+  "slug": "bedroom-oak-wardrobe-tv",
+  "name": {
+   "en": "Bedroom with Oak Wardrobes",
+   "ar": "غرفة نوم بدواليب خشبية"
+  },
+  "short": {
+   "en": "Light wood wardrobes beside a TV unit in a bright bedroom.",
+   "ar": "دواليب خشبية فاتحة بجوار وحدة تلفزيون في غرفة مضيئة."
+  },
+  "description": {
+   "en": "Light wood wardrobes beside a TV unit in a bright bedroom. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "دواليب خشبية فاتحة بجوار وحدة تلفزيون في غرفة مضيئة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1785245647514-f106e2d058f9",
+  "slug": "vintage-pine-chest",
+  "name": {
+   "en": "Vintage Pine Chest",
+   "ar": "شوفونيرة صنوبر عتيقة"
+  },
+  "short": {
+   "en": "A small vintage pine chest of drawers on turned legs.",
+   "ar": "شوفونيرة صغيرة عتيقة من الصنوبر بأرجل مخروطة."
+  },
+  "description": {
+   "en": "A small vintage pine chest of drawers on turned legs. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "شوفونيرة صغيرة عتيقة من الصنوبر بأرجل مخروطة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1785395407788-71b829c98bb4",
+  "slug": "minimal-hanging-wardrobe",
+  "name": {
+   "en": "Minimal Hanging Wardrobe",
+   "ar": "دولاب تعليق بسيط"
+  },
+  "short": {
+   "en": "A minimal hanging rail and floating drawer in a white room.",
+   "ar": "علاقة بسيطة ودرج معلق في غرفة بيضاء."
+  },
+  "description": {
+   "en": "A minimal hanging rail and floating drawer in a white room. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "علاقة بسيطة ودرج معلق في غرفة بيضاء. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1786953835509-950e265ed7c8",
+  "slug": "tall-walnut-chest",
+  "name": {
+   "en": "Tall Walnut Chest",
+   "ar": "شوفونيرة طويلة بلون الجوز"
+  },
+  "short": {
+   "en": "A tall walnut-tone chest of drawers against a blue background.",
+   "ar": "شوفونيرة طويلة بلون الجوز على خلفية زرقاء."
+  },
+  "description": {
+   "en": "A tall walnut-tone chest of drawers against a blue background. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "شوفونيرة طويلة بلون الجوز على خلفية زرقاء. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1791140842017-ff731195de5c",
+  "slug": "lit-wood-walk-in-closet",
+  "name": {
+   "en": "Lit Wooden Walk-in Closet",
+   "ar": "غرفة ملابس خشبية مضاءة"
+  },
+  "short": {
+   "en": "A warm wooden walk-in closet with built-in lighting.",
+   "ar": "غرفة ملابس خشبية دافئة بإضاءة مدمجة."
+  },
+  "description": {
+   "en": "A warm wooden walk-in closet with built-in lighting. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "غرفة ملابس خشبية دافئة بإضاءة مدمجة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1792270219156-9327e8175161",
+  "slug": "glass-wardrobe-corridor",
+  "name": {
+   "en": "Glass Wardrobe Corridor",
+   "ar": "ممر دواليب زجاجية"
+  },
+  "short": {
+   "en": "A corridor lined with glass-front wardrobes and herringbone floor.",
+   "ar": "ممر محاط بدواليب بواجهات زجاجية وأرضية متعرجة."
+  },
+  "description": {
+   "en": "A corridor lined with glass-front wardrobes and herringbone floor. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "ممر محاط بدواليب بواجهات زجاجية وأرضية متعرجة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ }
+]

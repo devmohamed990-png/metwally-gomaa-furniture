@@ -1,0 +1,818 @@
+[
+ {
+  "id": "1505409628601-edc9af17fda6",
+  "slug": "classic-chandelier-dining-room",
+  "name": {
+   "en": "Classic Chandelier Dining Room",
+   "ar": "غرفة طعام كلاسيكية بثريا معلقة"
+  },
+  "short": {
+   "en": "A dark rectangular table with black chairs in a bright room with panelled walls and herringbone parquet.",
+   "ar": "طاولة مستطيلة داكنة مع كراسٍ سوداء في غرفة مضيئة بجدران مزخرفة وأرضية باركيه متعرجة."
+  },
+  "description": {
+   "en": "A long dark-toned table is surrounded by black upholstered chairs beneath a sculptural chandelier. White panelled walls, tall windows and herringbone parquet give the room a classic feel.",
+   "ar": "طاولة طويلة بلون داكن تحيط بها كراسٍ سوداء منجدة أسفل ثريا ذات تصميم فني. تمنح الجدران البيضاء المزخرفة والنوافذ الطويلة وأرضية الباركيه المتعرجة الغرفة طابعًا كلاسيكيًا."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1572297259518-0974576b6738",
+  "slug": "long-marble-banquet-table",
+  "name": {
+   "en": "Long Marble Banquet Table",
+   "ar": "طاولة مأدبة طويلة بسطح رخامي"
+  },
+  "short": {
+   "en": "A long white marble-look table lined with cream upholstered chairs in a sunlit hall.",
+   "ar": "طاولة طويلة بسطح أبيض يشبه الرخام تصطف حولها كراسٍ منجدة بلون كريمي في قاعة مشمسة."
+  },
+  "description": {
+   "en": "A long table with a glossy white marble-look top seats a full row of cream upholstered chairs. Tall windows and a glossy floor keep the space bright and formal.",
+   "ar": "طاولة طويلة بسطح أبيض لامع يشبه الرخام تتسع لصف كامل من الكراسي المنجدة بلون كريمي. تحافظ النوافذ الطويلة والأرضية اللامعة على إشراق المكان وطابعه الرسمي."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1581970696275-253e75ecf269",
+  "slug": "rustic-plank-wicker-dining-set",
+  "name": {
+   "en": "Rustic Plank Table with Wicker Chairs",
+   "ar": "طاولة ألواح ريفية مع كراسي خوص"
+  },
+  "short": {
+   "en": "A weathered light-wood plank table paired with woven wicker chairs against a white wall.",
+   "ar": "طاولة من ألواح خشب فاتح بمظهر معتّق مع كراسٍ من الخوص المجدول أمام جدار أبيض."
+  },
+  "description": {
+   "en": "The table top is made of wide light-wood planks with a natural, weathered finish. Woven wicker chairs add warm texture against the plain white backdrop.",
+   "ar": "يتكوّن سطح الطاولة من ألواح خشبية فاتحة عريضة بلمسة طبيعية معتّقة. تضيف كراسي الخوص المجدول ملمسًا دافئًا أمام الخلفية البيضاء البسيطة."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1589863089941-51eddece5107",
+  "slug": "live-edge-walnut-banquet-table",
+  "name": {
+   "en": "Live-Edge Walnut Banquet Table",
+   "ar": "طاولة مأدبة من الجوز بحافة طبيعية"
+  },
+  "short": {
+   "en": "A dark live-edge wooden table set for dinner with black spindle-back chairs on a patterned rug.",
+   "ar": "طاولة خشبية داكنة بحافة طبيعية معدّة للعشاء مع كراسٍ سوداء بظهر من القضبان فوق سجادة منقوشة."
+  },
+  "description": {
+   "en": "A thick dark-wood table keeps its natural live edge and is laid with plates and candles. Black spindle-back chairs and a patterned rug complete the warm, rustic setting.",
+   "ar": "طاولة سميكة من الخشب الداكن تحتفظ بحافتها الطبيعية ومجهزة بالأطباق والشموع. تكمل الكراسي السوداء ذات الظهر المقضّب والسجادة المنقوشة هذا الجو الريفي الدافئ."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1593136596203-7212b076f4d2",
+  "slug": "dark-wood-table-brick-feature",
+  "name": {
+   "en": "Dark Wood Table with Brick Feature Wall",
+   "ar": "طاولة خشب داكن بجوار جدار من الطوب"
+  },
+  "short": {
+   "en": "A dark wooden table set with white tableware, grey chairs and a sideboard beneath a mirror.",
+   "ar": "طاولة خشبية داكنة مجهزة بأدوات مائدة بيضاء مع كراسٍ رمادية وبوفيه أسفل مرآة."
+  },
+  "description": {
+   "en": "A rich dark-wood table is set with white dinnerware and surrounded by grey upholstered chairs. Behind it, a wooden sideboard sits under a mirror on an exposed brick wall.",
+   "ar": "طاولة من الخشب الداكن مجهزة بأطباق بيضاء وتحيط بها كراسٍ رمادية منجدة. وخلفها بوفيه خشبي أسفل مرآة على جدار من الطوب الظاهر."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1600488999806-8efb986d87b1",
+  "slug": "walnut-table-vaulted-ceiling",
+  "name": {
+   "en": "Walnut Table under Vaulted Ceiling",
+   "ar": "طاولة من الجوز أسفل سقف مقبّب"
+  },
+  "short": {
+   "en": "A walnut-tone table with brown chairs beneath cone pendants and a vaulted white ceiling.",
+   "ar": "طاولة بلون الجوز مع كراسٍ بنية أسفل مصابيح مخروطية وسقف أبيض مقبّب."
+  },
+  "description": {
+   "en": "A walnut-tone rectangular table is paired with slim brown chairs on a geometric rug. Two cone pendants hang from the vaulted ceiling above the set.",
+   "ar": "طاولة مستطيلة بلون خشب الجوز مع كراسٍ بنية نحيفة فوق سجادة بنقوش هندسية. ويتدلى مصباحان مخروطيان من السقف المقبّب فوق الطقم."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1602872030490-4a484a7b3ba6",
+  "slug": "sculpted-pedestal-cream-table",
+  "name": {
+   "en": "Sculpted Pedestal Cream Dining Table",
+   "ar": "طاولة طعام كريمية بقاعدة منحوتة"
+  },
+  "short": {
+   "en": "A cream-top table on a curved sculpted base with matching cream chairs on wooden legs.",
+   "ar": "طاولة بسطح كريمي على قاعدة منحنية منحوتة مع كراسٍ كريمية بأرجل خشبية."
+  },
+  "description": {
+   "en": "The rectangular cream top rests on a flowing, sculpted pedestal base. Rounded cream chairs with wooden legs sit on a soft rug in a bright double-height room.",
+   "ar": "يرتكز السطح المستطيل الكريمي على قاعدة منحوتة ذات انحناءات انسيابية. وتجلس كراسٍ كريمية دائرية بأرجل خشبية فوق سجادة ناعمة في غرفة مضيئة مرتفعة السقف."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1604578762246-41134e37f9cc",
+  "slug": "mid-century-wooden-dining-set",
+  "name": {
+   "en": "Mid-Century Wooden Dining Set",
+   "ar": "طقم طعام خشبي بطراز منتصف القرن"
+  },
+  "short": {
+   "en": "A mid-century style wooden table and angled-leg chairs under an orange pendant lamp.",
+   "ar": "طاولة خشبية بطراز منتصف القرن مع كراسٍ بأرجل مائلة أسفل مصباح معلق برتقالي."
+  },
+  "description": {
+   "en": "A warm wooden table with splayed legs is matched with chairs in the same mid-century style. An orange layered pendant and a glossy white floor frame the set against a garden view.",
+   "ar": "طاولة خشبية دافئة بأرجل مائلة تقابلها كراسٍ بنفس طراز منتصف القرن. ويحيط بالطقم مصباح معلق برتقالي متعدد الطبقات وأرضية بيضاء لامعة مع إطلالة على الحديقة."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1613082294483-fec382d8367e",
+  "slug": "blue-velvet-white-dining-set",
+  "name": {
+   "en": "White Table with Blue Velvet Chairs",
+   "ar": "طاولة بيضاء مع كراسٍ مخملية زرقاء"
+  },
+  "short": {
+   "en": "A white rectangular table with navy velvet chairs in an open hall beside a glass staircase.",
+   "ar": "طاولة مستطيلة بيضاء مع كراسٍ مخملية كحلية في صالة مفتوحة بجوار درج زجاجي."
+  },
+  "description": {
+   "en": "A clean white rectangular table is surrounded by rounded navy velvet chairs. The set sits in a bright open hall next to a staircase with glass railings.",
+   "ar": "طاولة مستطيلة بيضاء بسيطة تحيط بها كراسٍ مخملية كحلية دائرية الشكل. ويقع الطقم في صالة مفتوحة مضيئة بجوار درج بدرابزين زجاجي."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1615066390971-03e4e1c36ddf",
+  "slug": "solid-wood-teal-wall-dining",
+  "name": {
+   "en": "Solid Wood Table with Teal Wall",
+   "ar": "طاولة خشب صلب أمام جدار بلون التيل"
+  },
+  "short": {
+   "en": "A chunky solid-wood table with grey shell chairs under a crystal chandelier and dark teal wall.",
+   "ar": "طاولة سميكة من الخشب الصلب مع كراسٍ رمادية أسفل ثريا كريستال وأمام جدار بلون تيل داكن."
+  },
+  "description": {
+   "en": "A thick wooden table top sits on sturdy sled-style legs, surrounded by grey shell chairs with wooden legs. A crystal chandelier and a dark teal accent wall give the room depth.",
+   "ar": "يرتكز سطح خشبي سميك على أرجل متينة على شكل زلاجة، وتحيط به كراسٍ رمادية بأرجل خشبية. وتمنح ثريا الكريستال والجدار بلون التيل الداكن الغرفة عمقًا."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1615968679312-9b7ed9f04e79",
+  "slug": "cane-back-oval-dining-set",
+  "name": {
+   "en": "Oval Table with Cane-Back Chairs",
+   "ar": "طاولة بيضاوية مع كراسٍ بظهر من الخيزران"
+  },
+  "short": {
+   "en": "A white oval pedestal table with black-frame cane-back chairs under a rattan pendant.",
+   "ar": "طاولة بيضاوية بيضاء بقاعدة وسطية مع كراسٍ بإطار أسود وظهر من الخيزران أسفل مصباح من الراتان."
+  },
+  "description": {
+   "en": "A white oval table on a central pedestal is surrounded by black-framed chairs with woven cane backs. A rattan pendant and a low wooden sideboard add natural texture.",
+   "ar": "طاولة بيضاوية بيضاء على قاعدة وسطية تحيط بها كراسٍ بإطار أسود وظهر من الخيزران المجدول. ويضيف مصباح الراتان المعلق وبوفيه خشبي منخفض ملمسًا طبيعيًا."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1616048056617-93b94a339009",
+  "slug": "emerald-grey-brass-dining-set",
+  "name": {
+   "en": "Emerald and Grey Brass Dining Set",
+   "ar": "طقم طعام زمردي ورمادي بلمسات نحاسية"
+  },
+  "short": {
+   "en": "A long table on a brass base with grey and emerald velvet chairs and a linear chandelier.",
+   "ar": "طاولة طويلة على قاعدة نحاسية مع كراسٍ مخملية رمادية وزمردية وثريا خطية."
+  },
+  "description": {
+   "en": "The long table rests on a brass-finish base, with grey side chairs and emerald velvet host chairs. A linear chandelier and a grey sideboard face large garden windows.",
+   "ar": "ترتكز الطاولة الطويلة على قاعدة بلمسة نحاسية، مع كراسٍ جانبية رمادية وكرسيين مخمليين زمرديين على الطرفين. وتقابل الثريا الخطية والبوفيه الرمادي نوافذ واسعة تطل على الحديقة."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1616486886892-ff366aa67ba4",
+  "slug": "farmhouse-table-geometric-pendants",
+  "name": {
+   "en": "Farmhouse Table with Geometric Pendants",
+   "ar": "طاولة ريفية مع مصابيح هندسية"
+  },
+  "short": {
+   "en": "A rustic wooden table with leather chairs and armchairs beneath black geometric pendants.",
+   "ar": "طاولة خشبية ريفية مع كراسٍ جلدية وكراسٍ بذراعين أسفل مصابيح هندسية سوداء."
+  },
+  "description": {
+   "en": "A long rustic wooden table is lined with brown leather chairs and finished with upholstered armchairs at each end. Two black geometric pendants hang above a dark rug.",
+   "ar": "طاولة خشبية ريفية طويلة تصطف حولها كراسٍ جلدية بنية مع كرسيين منجدين بذراعين على الطرفين. ويتدلى مصباحان هندسيان أسودان فوق سجادة داكنة."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1617098591651-dd95032bc8bb",
+  "slug": "round-table-wishbone-chairs",
+  "name": {
+   "en": "Round Table with Wishbone Chairs",
+   "ar": "طاولة مستديرة مع كراسٍ بظهر منحني"
+  },
+  "short": {
+   "en": "A round white-top table with black wishbone-style chairs, a round mirror and sideboard.",
+   "ar": "طاولة مستديرة بسطح أبيض مع كراسٍ سوداء بظهر منحني ومرآة دائرية وبوفيه."
+  },
+  "description": {
+   "en": "A round white-top table is circled by black wood chairs with curved wishbone backs. A low sideboard, round mirror and leafy plants complete the airy corner.",
+   "ar": "طاولة مستديرة بسطح أبيض تحيط بها كراسٍ خشبية سوداء بظهر منحني. ويكمل البوفيه المنخفض والمرآة الدائرية والنباتات الخضراء هذا الركن المريح."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1617098709804-705581f844eb",
+  "slug": "dark-table-linen-chairs",
+  "name": {
+   "en": "Dark Table with Linen Chairs",
+   "ar": "طاولة داكنة مع كراسٍ بقماش الكتان"
+  },
+  "short": {
+   "en": "A dark wooden table with beige upholstered chairs on a Persian-style rug under ceiling beams.",
+   "ar": "طاولة خشبية داكنة مع كراسٍ منجدة بلون البيج فوق سجادة بطراز فارسي أسفل عوارض السقف."
+  },
+  "description": {
+   "en": "A dark rectangular table is paired with beige upholstered chairs on wooden legs. Exposed ceiling beams, a patterned rug and wide windows give the room a warm, homely look.",
+   "ar": "طاولة مستطيلة داكنة مع كراسٍ منجدة بلون البيج بأرجل خشبية. وتمنح عوارض السقف الظاهرة والسجادة المنقوشة والنوافذ الواسعة الغرفة مظهرًا دافئًا ومألوفًا."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1617806118233-18e1de247200",
+  "slug": "green-velvet-dining-set",
+  "name": {
+   "en": "Green Velvet Dining Set",
+   "ar": "طقم طعام بكراسٍ مخملية خضراء"
+  },
+  "short": {
+   "en": "A white-top table with green velvet chairs on brass legs beside a large leafy plant.",
+   "ar": "طاولة بسطح أبيض مع كراسٍ مخملية خضراء بأرجل نحاسية بجوار نبتة كبيرة."
+  },
+  "description": {
+   "en": "A white-top rectangular table is surrounded by deep green velvet chairs with slim brass legs. A round mirror, globe chandelier and large plant add a fresh, elegant touch.",
+   "ar": "طاولة مستطيلة بسطح أبيض تحيط بها كراسٍ مخملية خضراء داكنة بأرجل نحاسية رفيعة. وتضيف المرآة الدائرية والثريا الكروية والنبتة الكبيرة لمسة أنيقة ومنعشة."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1628152371231-936cf45eb8f3",
+  "slug": "cream-painted-sideboard",
+  "name": {
+   "en": "Cream Painted Sideboard",
+   "ar": "بوفيه مطلي باللون الكريمي"
+  },
+  "short": {
+   "en": "A cream painted sideboard with drawers and cupboard doors, styled with vases and wicker baskets.",
+   "ar": "بوفيه مطلي باللون الكريمي بأدراج وأبواب، مزيّن بمزهريات وسلال من الخوص."
+  },
+  "description": {
+   "en": "This painted sideboard combines top drawers with cupboard doors below and a natural wood top. Framed prints, vases and woven baskets give it a soft, country-style look.",
+   "ar": "يجمع هذا البوفيه المطلي بين أدراج علوية وأبواب خزائن سفلية مع سطح من الخشب الطبيعي. وتمنحه اللوحات المؤطرة والمزهريات والسلال المجدولة مظهرًا ريفيًا ناعمًا."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1629236714868-9e43db5bd7c3",
+  "slug": "round-marble-breakfast-table",
+  "name": {
+   "en": "Round Marble Breakfast Table",
+   "ar": "طاولة إفطار مستديرة بسطح رخامي"
+  },
+  "short": {
+   "en": "A round marble-look table with grey upholstered chairs beside a window with a city view.",
+   "ar": "طاولة مستديرة بسطح يشبه الرخام مع كراسٍ رمادية منجدة بجوار نافذة تطل على المدينة."
+  },
+  "description": {
+   "en": "A round table with a pale marble-look top is surrounded by curved grey upholstered chairs. A globe pendant and abstract artwork complete the bright corner by the window.",
+   "ar": "طاولة مستديرة بسطح فاتح يشبه الرخام تحيط بها كراسٍ رمادية منجدة منحنية. ويكمل المصباح الكروي واللوحة التجريدية هذا الركن المضيء بجوار النافذة."
+  },
+  "focus": "right"
+ },
+ {
+  "id": "1631048499453-b1342a519efc",
+  "slug": "oak-trestle-staircase-dining",
+  "name": {
+   "en": "Oak Table beneath the Staircase",
+   "ar": "طاولة من خشب البلوط أسفل الدرج"
+  },
+  "short": {
+   "en": "A long light oak table on black legs with black chairs and a brass sputnik chandelier.",
+   "ar": "طاولة طويلة من خشب البلوط الفاتح على أرجل سوداء مع كراسٍ سوداء وثريا نحاسية."
+  },
+  "description": {
+   "en": "A long light-oak top sits on black frame legs, flanked by black chairs and a bench. A brass sputnik chandelier, built-in shelving and an open staircase frame the set.",
+   "ar": "يرتكز سطح طويل من البلوط الفاتح على أرجل بإطار أسود، وتحيط به كراسٍ سوداء ومقعد طويل. وتحيط بالطقم ثريا نحاسية متشعبة ورفوف مدمجة ودرج مفتوح."
+  },
+  "focus": "left"
+ },
+ {
+  "id": "1633505412556-82c0921e8f4a",
+  "slug": "black-dining-rattan-sideboard",
+  "name": {
+   "en": "Black Dining Set with Rattan Sideboard",
+   "ar": "طقم طعام أسود مع بوفيه من الراتان"
+  },
+  "short": {
+   "en": "A wood-top table with black shell chairs facing a rattan-front sideboard and a round mirror.",
+   "ar": "طاولة بسطح خشبي مع كراسٍ سوداء مقابل بوفيه بواجهة من الراتان ومرآة دائرية."
+  },
+  "description": {
+   "en": "A wood-top table on black legs is lined with matte black chairs. A low sideboard with woven rattan fronts, a round mirror and a tripod floor lamp complete the room.",
+   "ar": "طاولة بسطح خشبي على أرجل سوداء تصطف حولها كراسٍ سوداء مطفية. ويكمل الغرفة بوفيه منخفض بواجهات من الراتان المجدول ومرآة دائرية ومصباح أرضي ثلاثي الأرجل."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1635108197695-05184e426907",
+  "slug": "classic-oval-medallion-dining",
+  "name": {
+   "en": "Classic Oval Table with Medallion Chairs",
+   "ar": "طاولة بيضاوية كلاسيكية مع كراسٍ بظهر بيضاوي"
+  },
+  "short": {
+   "en": "A dark oval table with upholstered medallion-back chairs beneath a crystal chandelier.",
+   "ar": "طاولة بيضاوية داكنة مع كراسٍ منجدة بظهر بيضاوي أسفل ثريا كريستال."
+  },
+  "description": {
+   "en": "A polished dark oval table is surrounded by classic chairs with upholstered oval backs. A crystal chandelier and white mouldings give the room a traditional, elegant look.",
+   "ar": "طاولة بيضاوية داكنة لامعة تحيط بها كراسٍ كلاسيكية بظهر بيضاوي منجد. وتمنح ثريا الكريستال والزخارف البيضاء الغرفة مظهرًا تقليديًا أنيقًا."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1639405091806-01e8ab3cd13a",
+  "slug": "gallery-wall-dining-room",
+  "name": {
+   "en": "Gallery Wall Dining Room",
+   "ar": "غرفة طعام بجدار من اللوحات"
+  },
+  "short": {
+   "en": "A warm wood table with white leather parsons chairs in front of a framed gallery wall.",
+   "ar": "طاولة خشبية دافئة مع كراسٍ بيضاء جلدية أمام جدار من اللوحات المؤطرة."
+  },
+  "description": {
+   "en": "A warm-toned wooden table is paired with white upholstered parsons chairs on wooden legs. A full gallery wall of framed art makes the table the centre of the room.",
+   "ar": "طاولة خشبية بلون دافئ مع كراسٍ بيضاء منجدة بأرجل خشبية. ويجعل جدار كامل من اللوحات المؤطرة الطاولة محور الغرفة."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1643036078703-61c3a61fecb5",
+  "slug": "live-edge-olive-dining-set",
+  "name": {
+   "en": "Live-Edge Table with Olive Chairs",
+   "ar": "طاولة بحافة طبيعية مع كراسٍ زيتونية"
+  },
+  "short": {
+   "en": "A natural live-edge wooden table on black legs with dark olive chairs and a bench.",
+   "ar": "طاولة خشبية بحافة طبيعية على أرجل سوداء مع كراسٍ زيتونية داكنة ومقعد طويل."
+  },
+  "description": {
+   "en": "The table top keeps the natural edge of the wood and rests on slim black legs. Dark olive shell chairs and a bench sit beside it under a playful branch-style light.",
+   "ar": "يحتفظ سطح الطاولة بالحافة الطبيعية للخشب ويرتكز على أرجل سوداء نحيفة. وتجاورها كراسٍ زيتونية داكنة ومقعد طويل أسفل مصباح على شكل غصن."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1645217709128-3ca7191704a0",
+  "slug": "marble-hall-luxury-dining",
+  "name": {
+   "en": "Marble Hall Luxury Dining Room",
+   "ar": "غرفة طعام فاخرة بأرضية رخامية"
+  },
+  "short": {
+   "en": "A dining table with grey chairs on a glossy marble floor framed by lit display niches.",
+   "ar": "طاولة طعام مع كراسٍ رمادية على أرضية رخامية لامعة تحيط بها كوات عرض مضاءة."
+  },
+  "description": {
+   "en": "A dining table with grey upholstered chairs stands on a polished marble floor. Illuminated shelving niches and a ring chandelier create a luxurious, symmetrical backdrop.",
+   "ar": "تقف طاولة طعام مع كراسٍ رمادية منجدة على أرضية رخامية مصقولة. وتشكّل كوات الرفوف المضاءة والثريا الدائرية خلفية فاخرة متناظرة."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1657524398377-567034729507",
+  "slug": "simple-oak-black-chair-set",
+  "name": {
+   "en": "Simple Oak Table with Black Chairs",
+   "ar": "طاولة بلوط بسيطة مع كراسٍ سوداء"
+  },
+  "short": {
+   "en": "A plain light-oak table with black chairs on a soft rug under a slim cone pendant.",
+   "ar": "طاولة بسيطة من البلوط الفاتح مع كراسٍ سوداء فوق سجادة ناعمة أسفل مصباح مخروطي رفيع."
+  },
+  "description": {
+   "en": "A light-oak rectangular table with square legs is paired with curved black chairs. A soft rug, sheer curtains and a slim pendant keep the look calm and minimal.",
+   "ar": "طاولة مستطيلة من البلوط الفاتح بأرجل مربعة مع كراسٍ سوداء منحنية. وتحافظ السجادة الناعمة والستائر الشفافة والمصباح الرفيع على مظهر هادئ وبسيط."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1658280024253-34cafdfbb002",
+  "slug": "long-table-grey-chairs",
+  "name": {
+   "en": "Long Wooden Table with Grey Chairs",
+   "ar": "طاولة خشبية طويلة مع كراسٍ رمادية"
+  },
+  "short": {
+   "en": "A long wooden table lined with grey upholstered chairs in a bright room facing a pool.",
+   "ar": "طاولة خشبية طويلة تصطف حولها كراسٍ رمادية منجدة في غرفة مضيئة مطلة على مسبح."
+  },
+  "description": {
+   "en": "A long wooden table seats a row of rounded grey upholstered chairs on a dark rug. Large framed prints and floor-to-ceiling glass open the room to the outdoors.",
+   "ar": "طاولة خشبية طويلة يصطف حولها صف من الكراسي الرمادية المنجدة فوق سجادة داكنة. وتفتح اللوحات الكبيرة والواجهات الزجاجية الممتدة الغرفة على الخارج."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1673300881006-3bd384aa1949",
+  "slug": "black-marble-dining-table",
+  "name": {
+   "en": "Black Marble Dining Table",
+   "ar": "طاولة طعام بسطح رخامي أسود"
+  },
+  "short": {
+   "en": "A black marble-look table with black shell chairs beneath a brass sputnik chandelier.",
+   "ar": "طاولة بسطح أسود يشبه الرخام مع كراسٍ سوداء أسفل ثريا نحاسية متشعبة."
+  },
+  "description": {
+   "en": "A square black marble-look table is circled by black shell chairs with wooden legs. A brass sputnik chandelier and colourful artwork add contrast to the white room.",
+   "ar": "طاولة مربعة بسطح أسود يشبه الرخام تحيط بها كراسٍ سوداء بأرجل خشبية. وتضيف الثريا النحاسية المتشعبة واللوحة الملونة تباينًا جميلًا مع الغرفة البيضاء."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1684928365257-13121f2742ef",
+  "slug": "round-table-city-view-dining",
+  "name": {
+   "en": "Round Table with City View",
+   "ar": "طاولة مستديرة بإطلالة على المدينة"
+  },
+  "short": {
+   "en": "A round table with beige upholstered chairs beside lit display shelving and a city window.",
+   "ar": "طاولة مستديرة مع كراسٍ منجدة بلون البيج بجوار رفوف عرض مضاءة ونافذة تطل على المدينة."
+  },
+  "description": {
+   "en": "A round dining table is surrounded by beige upholstered chairs under a brass chandelier. Illuminated wall shelving and a wide window with a city view frame the setting.",
+   "ar": "طاولة طعام مستديرة تحيط بها كراسٍ منجدة بلون البيج أسفل ثريا نحاسية. وتحيط بالمكان رفوف جدارية مضاءة ونافذة واسعة تطل على المدينة."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1685644201646-9e836c398c92",
+  "slug": "walnut-table-blue-panelling",
+  "name": {
+   "en": "Walnut Table with Blue Panelling",
+   "ar": "طاولة من الجوز مع ألواح جدارية زرقاء"
+  },
+  "short": {
+   "en": "A warm wood table with candles in front of navy blue wall panelling and a globe light.",
+   "ar": "طاولة خشبية دافئة عليها شموع أمام ألواح جدارية كحلية ومصباح كروي."
+  },
+  "description": {
+   "en": "A warm walnut-tone table is set with candles and a fruit bowl. Deep blue wall panelling, a sideboard and a brass globe fixture give the room a rich, tailored look.",
+   "ar": "طاولة بلون خشب الجوز الدافئ عليها شموع ووعاء فاكهة. وتمنح الألواح الجدارية الزرقاء الداكنة والبوفيه والمصباح النحاسي الكروي الغرفة مظهرًا غنيًا ومتقنًا."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1687949289431-7dbbef0f872f",
+  "slug": "round-pedestal-dining-table",
+  "name": {
+   "en": "Round Pedestal Dining Table",
+   "ar": "طاولة طعام مستديرة بقاعدة وسطية"
+  },
+  "short": {
+   "en": "A round dark-wood table on a white drum base with curved wooden chairs, set for a meal.",
+   "ar": "طاولة مستديرة من الخشب الداكن على قاعدة بيضاء أسطوانية مع كراسٍ خشبية منحنية، معدّة لوجبة."
+  },
+  "description": {
+   "en": "A dark wooden round top sits on a solid white drum-shaped pedestal. Curved wooden chairs with upholstered seats surround the table, which is laid with plates and glasses.",
+   "ar": "يرتكز سطح مستدير من الخشب الداكن على قاعدة بيضاء أسطوانية متينة. وتحيط بالطاولة كراسٍ خشبية منحنية بمقاعد منجدة، وهي مجهزة بالأطباق والكؤوس."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1696814292947-8b6f06af3df2",
+  "slug": "farmhouse-table-with-benches",
+  "name": {
+   "en": "Farmhouse Table with Benches",
+   "ar": "طاولة ريفية مع مقاعد طويلة"
+  },
+  "short": {
+   "en": "A reclaimed-look wooden table with a matching bench under a linear pendant and tall windows.",
+   "ar": "طاولة خشبية بمظهر معاد التدوير مع مقعد طويل مطابق أسفل مصباح خطي ونوافذ طويلة."
+  },
+  "description": {
+   "en": "A sturdy wooden table with a weathered finish is paired with a matching bench and a modern shell chair. A linear wooden pendant and tall windows bring light to the set.",
+   "ar": "طاولة خشبية متينة بلمسة معتّقة مع مقعد طويل مطابق وكرسي حديث. ويضيء الطقم مصباح خشبي خطي ونوافذ طويلة."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1696986296905-e631802befb0",
+  "slug": "forest-view-plank-table",
+  "name": {
+   "en": "Forest View Plank Table",
+   "ar": "طاولة ألواح خشبية بإطلالة على الغابة"
+  },
+  "short": {
+   "en": "A rustic plank table with bentwood chairs and a bench before tall windows facing trees.",
+   "ar": "طاولة من ألواح خشبية ريفية مع كراسٍ من الخشب المنحني ومقعد أمام نوافذ طويلة تطل على الأشجار."
+  },
+  "description": {
+   "en": "A rustic wooden table with a textured plank top is surrounded by honey-toned bentwood chairs. A cushioned bench sits under tall windows that look onto the trees.",
+   "ar": "طاولة خشبية ريفية بسطح من الألواح المحببة تحيط بها كراسٍ من الخشب المنحني بلون العسل. ويجلس مقعد بوسائد أسفل نوافذ طويلة تطل على الأشجار."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1704040686487-a39bb894fc93",
+  "slug": "navy-velvet-long-dining-table",
+  "name": {
+   "en": "Long Table with Navy Velvet Chairs",
+   "ar": "طاولة طويلة مع كراسٍ مخملية كحلية"
+  },
+  "short": {
+   "en": "A long pale-wood table with navy velvet chairs on brass legs under a cascading chandelier.",
+   "ar": "طاولة طويلة من الخشب الفاتح مع كراسٍ مخملية كحلية بأرجل نحاسية أسفل ثريا متدلية."
+  },
+  "description": {
+   "en": "A long pale-wood table is lined with navy velvet chairs on slim brass legs. A cascading chandelier and a large rug anchor the set in a bright open-plan space.",
+   "ar": "طاولة طويلة من الخشب الفاتح تصطف حولها كراسٍ مخملية كحلية بأرجل نحاسية رفيعة. وتثبّت الثريا المتدلية والسجادة الكبيرة الطقم في مساحة مفتوحة مضيئة."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1713184355726-d3a31d822fcc",
+  "slug": "pine-staircase-dining-table",
+  "name": {
+   "en": "Wooden Table beside a Pine Staircase",
+   "ar": "طاولة خشبية بجوار درج من خشب الصنوبر"
+  },
+  "short": {
+   "en": "A natural wood dining table with matching chairs beneath a black dome pendant and pine stairs.",
+   "ar": "طاولة طعام من الخشب الطبيعي مع كراسٍ مطابقة أسفل مصباح أسود قبّبي ودرج من الصنوبر."
+  },
+  "description": {
+   "en": "A natural wood table with matching chairs sits on a round rug under a black dome pendant. A pine staircase and wood ceiling give the space a warm cabin feel.",
+   "ar": "طاولة من الخشب الطبيعي مع كراسٍ مطابقة فوق سجادة مستديرة أسفل مصباح أسود قبّبي. ويمنح درج الصنوبر والسقف الخشبي المكان دفء الأكواخ الريفية."
+  },
+  "focus": "right"
+ },
+ {
+  "id": "1713810958247-01dbd76b4a61",
+  "slug": "slatted-walnut-sideboard",
+  "name": {
+   "en": "Slatted Walnut Sideboard",
+   "ar": "بوفيه من الجوز بواجهة شرائح"
+  },
+  "short": {
+   "en": "A dark walnut-tone sideboard with a slatted front on slim black legs in soft sunlight.",
+   "ar": "بوفيه بلون الجوز الداكن بواجهة من الشرائح على أرجل سوداء رفيعة في ضوء الشمس الهادئ."
+  },
+  "description": {
+   "en": "This low sideboard features a vertical slatted front in a dark walnut tone. It stands on slim black legs, giving a light, contemporary profile.",
+   "ar": "يتميز هذا البوفيه المنخفض بواجهة من شرائح عمودية بلون الجوز الداكن. ويرتكز على أرجل سوداء رفيعة تمنحه مظهرًا خفيفًا وعصريًا."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1718049719548-723e863fbccf",
+  "slug": "black-lacquer-sideboard",
+  "name": {
+   "en": "Black Lacquer Sideboard",
+   "ar": "بوفيه أسود لامع"
+  },
+  "short": {
+   "en": "A black sideboard with two doors, two drawers, ring handles and a chrome-edged side.",
+   "ar": "بوفيه أسود ببابين ودرجين ومقابض دائرية وجانب بحافة معدنية لامعة."
+  },
+  "description": {
+   "en": "A compact black sideboard combines two cupboard doors and two drawers with circular ring handles. A polished metal edge along the side adds a retro-modern detail.",
+   "ar": "بوفيه أسود صغير يجمع بين بابين ودرجين بمقابض دائرية. وتضيف الحافة المعدنية المصقولة على الجانب لمسة عصرية بطابع كلاسيكي."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1721385675060-9982ec72385e",
+  "slug": "mid-century-teak-sideboard",
+  "name": {
+   "en": "Mid-Century Teak-Tone Sideboard",
+   "ar": "بوفيه بلون خشب التيك بطراز منتصف القرن"
+  },
+  "short": {
+   "en": "A low teak-tone sideboard with drawers and tapered legs in a bright white room.",
+   "ar": "بوفيه منخفض بلون خشب التيك بأدراج وأرجل مستدقة في غرفة بيضاء مضيئة."
+  },
+  "description": {
+   "en": "A long, low sideboard in a warm teak tone combines drawers and cupboards on tapered legs. A framed print and potted palm complete the simple mid-century look.",
+   "ar": "بوفيه طويل ومنخفض بلون التيك الدافئ يجمع بين الأدراج والخزائن على أرجل مستدقة. وتكمل لوحة مؤطرة ونبتة نخيل في أصيص المظهر البسيط بطراز منتصف القرن."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1727706981185-6fb205173958",
+  "slug": "black-table-pine-panelled-room",
+  "name": {
+   "en": "Black Table in a Pine-Panelled Room",
+   "ar": "طاولة سوداء في غرفة بجدران من الصنوبر"
+  },
+  "short": {
+   "en": "A black dining table set with stoneware and wishbone chairs beside knotty pine panelling.",
+   "ar": "طاولة طعام سوداء مجهزة بأوانٍ فخارية مع كراسٍ بظهر منحني بجوار ألواح من خشب الصنوبر."
+  },
+  "description": {
+   "en": "A long black table is laid with stoneware and surrounded by black wishbone-style chairs. A ring chandelier and knotty pine wall panelling give the room a cosy, rustic character.",
+   "ar": "طاولة سوداء طويلة مجهزة بأوانٍ فخارية تحيط بها كراسٍ سوداء بظهر منحني. وتمنح الثريا الدائرية وألواح الصنوبر الجدارية الغرفة طابعًا ريفيًا دافئًا."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1730104231026-46e3cf7c3141",
+  "slug": "marble-table-linear-chandelier",
+  "name": {
+   "en": "Marble Table with Linear Chandelier",
+   "ar": "طاولة رخامية مع ثريا خطية"
+  },
+  "short": {
+   "en": "A white marble-look table with sage and taupe chairs under a geometric linear chandelier.",
+   "ar": "طاولة بسطح أبيض يشبه الرخام مع كراسٍ بلون المريمية والرمادي البني أسفل ثريا هندسية خطية."
+  },
+  "description": {
+   "en": "A white marble-look table is surrounded by upholstered chairs in soft sage and taupe. A geometric linear chandelier and grey panelled wall create a refined modern setting.",
+   "ar": "طاولة بسطح أبيض يشبه الرخام تحيط بها كراسٍ منجدة بلون المريمية الهادئ والرمادي البني. وتخلق الثريا الهندسية الخطية والجدار الرمادي المكسو بالألواح أجواءً عصرية راقية."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1749704648469-b1e8e465a4ef",
+  "slug": "cane-front-oak-sideboard",
+  "name": {
+   "en": "Cane-Front Oak Sideboard",
+   "ar": "بوفيه من البلوط بواجهة من الخيزران"
+  },
+  "short": {
+   "en": "A light oak-tone sideboard with woven cane door panels beneath a wall of woven baskets.",
+   "ar": "بوفيه بلون البلوط الفاتح بأبواب من الخيزران المجدول أسفل جدار من السلال المجدولة."
+  },
+  "description": {
+   "en": "This light wooden sideboard features doors with woven cane panels for a natural texture. A wall of decorative woven baskets above echoes its handcrafted feel.",
+   "ar": "يتميز هذا البوفيه الخشبي الفاتح بأبواب بألواح من الخيزران المجدول تمنحه ملمسًا طبيعيًا. ويعكس جدار السلال المجدولة أعلاه طابعه اليدوي."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1752004028694-72610be3604e",
+  "slug": "long-dining-room-wall-mirror",
+  "name": {
+   "en": "Long Dining Room with Wall Mirror",
+   "ar": "غرفة طعام طويلة مع مرآة جدارية"
+  },
+  "short": {
+   "en": "A long dining room with a table, sideboard, chandelier and a large black-framed mirror.",
+   "ar": "غرفة طعام طويلة بها طاولة وبوفيه وثريا ومرآة كبيرة بإطار أسود."
+  },
+  "description": {
+   "en": "A long, bright room holds a dining table with slim chairs under a tiered chandelier. A wooden sideboard and a large black-framed window-style mirror line the walls.",
+   "ar": "غرفة طويلة مضيئة تضم طاولة طعام مع كراسٍ نحيفة أسفل ثريا متدرجة. ويصطف على الجدران بوفيه خشبي ومرآة كبيرة بإطار أسود على شكل نافذة."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1756470843828-617611d35cf6",
+  "slug": "round-wooden-breakfast-table",
+  "name": {
+   "en": "Round Wooden Breakfast Table",
+   "ar": "طاولة إفطار خشبية مستديرة"
+  },
+  "short": {
+   "en": "A round dark-wood table with ladder-back wooden chairs beside sliding patio doors.",
+   "ar": "طاولة مستديرة من الخشب الداكن مع كراسٍ خشبية بظهر سلّمي بجوار أبواب زجاجية منزلقة."
+  },
+  "description": {
+   "en": "A round dark-wood table on a pedestal base is paired with ladder-back chairs with upholstered seats. Sliding glass doors to the patio flood the corner with daylight.",
+   "ar": "طاولة مستديرة من الخشب الداكن على قاعدة وسطية مع كراسٍ بظهر سلّمي ومقاعد منجدة. وتغمر الأبواب الزجاجية المنزلقة المؤدية إلى الفناء الركن بضوء النهار."
+  },
+  "focus": "right"
+ },
+ {
+  "id": "1758448500631-644bb3c1c942",
+  "slug": "contemporary-luxury-dining-room",
+  "name": {
+   "en": "Contemporary Luxury Dining Room",
+   "ar": "غرفة طعام فاخرة معاصرة"
+  },
+  "short": {
+   "en": "A long table on an angled base with dark grey chairs under a sculptural ring chandelier.",
+   "ar": "طاولة طويلة على قاعدة مائلة مع كراسٍ رمادية داكنة أسفل ثريا حلقية منحوتة."
+  },
+  "description": {
+   "en": "A long table with a pale top rests on an angled dark base, surrounded by dark grey upholstered chairs. A sculptural ring chandelier and marble-look panels complete the luxurious room.",
+   "ar": "طاولة طويلة بسطح فاتح ترتكز على قاعدة داكنة مائلة، وتحيط بها كراسٍ رمادية داكنة منجدة. وتكمل الثريا الحلقية المنحوتة والألواح الشبيهة بالرخام هذه الغرفة الفاخرة."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1758974782657-e5ada4b01c3c",
+  "slug": "light-wood-cubby-sideboard",
+  "name": {
+   "en": "Light Wood Sideboard with Open Cubbies",
+   "ar": "بوفيه من الخشب الفاتح بخانات مفتوحة"
+  },
+  "short": {
+   "en": "A light wood sideboard with sliding doors and open storage cubbies on black legs.",
+   "ar": "بوفيه من الخشب الفاتح بأبواب منزلقة وخانات تخزين مفتوحة على أرجل سوداء."
+  },
+  "description": {
+   "en": "This pale wood sideboard pairs a sliding-door cupboard with a set of open cubbies. Slim black legs and a simple shelf above give it a light, modern look.",
+   "ar": "يجمع هذا البوفيه الخشبي الفاتح بين خزانة بأبواب منزلقة ومجموعة من الخانات المفتوحة. وتمنحه الأرجل السوداء الرفيعة والرف البسيط أعلاه مظهرًا خفيفًا وعصريًا."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1758977245854-b0ea036e0ce2",
+  "slug": "cherry-wood-dining-set",
+  "name": {
+   "en": "Cherry-Tone Wooden Dining Set",
+   "ar": "طقم طعام خشبي بلون الكرز"
+  },
+  "short": {
+   "en": "A warm cherry-tone table with six chairs featuring beige upholstered backs and seats.",
+   "ar": "طاولة بلون الكرز الدافئ مع ستة كراسٍ بظهر ومقعد منجدين بلون البيج."
+  },
+  "description": {
+   "en": "A rectangular wooden table in a warm cherry tone is matched with six chairs. Each chair has a beige upholstered back and seat set within a solid wood frame.",
+   "ar": "طاولة خشبية مستطيلة بلون الكرز الدافئ مع ستة كراسٍ مطابقة. ولكل كرسي ظهر ومقعد منجدان بلون البيج داخل إطار من الخشب."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1761658652336-95d31ce1d806",
+  "slug": "oak-table-autumn-view",
+  "name": {
+   "en": "Oak Table with Autumn View",
+   "ar": "طاولة بلوط بإطلالة خريفية"
+  },
+  "short": {
+   "en": "A light oak table with matching curved chairs facing large windows onto autumn trees.",
+   "ar": "طاولة من البلوط الفاتح مع كراسٍ منحنية مطابقة أمام نوافذ واسعة تطل على أشجار الخريف."
+  },
+  "description": {
+   "en": "A light oak table is surrounded by matching chairs with curved backrests. A long pendant, a woven wall hanging and wide windows create a calm, natural room.",
+   "ar": "طاولة من البلوط الفاتح تحيط بها كراسٍ مطابقة بظهر منحني. ويخلق المصباح الطويل والمعلقة الجدارية المنسوجة والنوافذ الواسعة غرفة هادئة وطبيعية."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1762280237740-5a9292e527ab",
+  "slug": "warm-wood-brick-wall-sideboard",
+  "name": {
+   "en": "Warm Wood Sideboard on White Brick",
+   "ar": "بوفيه خشبي دافئ أمام جدار من الطوب الأبيض"
+  },
+  "short": {
+   "en": "A warm wood-tone sideboard with drawers and doors against a white-painted brick wall.",
+   "ar": "بوفيه بلون خشبي دافئ بأدراج وأبواب أمام جدار من الطوب المطلي بالأبيض."
+  },
+  "description": {
+   "en": "A warm wood-tone sideboard combines a central bank of drawers with side cupboards and an open top niche. The white-painted brick wall and framed photo keep the look simple.",
+   "ar": "بوفيه بلون خشبي دافئ يجمع بين مجموعة أدراج في الوسط وخزائن جانبية وكوة مفتوحة في الأعلى. ويحافظ جدار الطوب الأبيض والصورة المؤطرة على بساطة المظهر."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1764076327046-fe35f955cba1",
+  "slug": "rustic-table-bentwood-chairs",
+  "name": {
+   "en": "Rustic Table with Bentwood Chairs",
+   "ar": "طاولة ريفية مع كراسٍ من الخشب المنحني"
+  },
+  "short": {
+   "en": "A dark rustic wooden table with bentwood chairs beside French doors and a bright window.",
+   "ar": "طاولة خشبية ريفية داكنة مع كراسٍ من الخشب المنحني بجوار أبواب فرنسية ونافذة مضيئة."
+  },
+  "description": {
+   "en": "A long dark wooden table with a rustic finish is surrounded by classic bentwood chairs. Glazed French doors, a bright window and a simple pendant complete the room.",
+   "ar": "طاولة خشبية طويلة داكنة بلمسة ريفية تحيط بها كراسٍ كلاسيكية من الخشب المنحني. وتكمل الأبواب الفرنسية الزجاجية والنافذة المضيئة والمصباح البسيط الغرفة."
+  },
+  "focus": "center"
+ }
+]

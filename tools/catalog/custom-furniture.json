@@ -1,0 +1,784 @@
+[
+ {
+  "id": "1536965764833-5971e0abed7c",
+  "slug": "library-wall-rolling-ladder",
+  "name": {
+   "en": "Library Wall with Rolling Ladder",
+   "ar": "حائط مكتبة بسلم متحرك"
+  },
+  "short": {
+   "en": "A floor-to-ceiling dark bookcase wall with a wooden rolling ladder.",
+   "ar": "حائط مكتبة داكن من الأرض للسقف بسلم خشبي متحرك."
+  },
+  "description": {
+   "en": "A floor-to-ceiling dark bookcase wall with a wooden rolling ladder. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "حائط مكتبة داكن من الأرض للسقف بسلم خشبي متحرك. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1573219093925-cea25da23f54",
+  "slug": "honey-oak-bookcase-ladder",
+  "name": {
+   "en": "Honey Oak Bookcase with Ladder",
+   "ar": "مكتبة خشبية بلون العسل وسلم"
+  },
+  "short": {
+   "en": "Honey-toned wooden bookshelves with a leaning library ladder.",
+   "ar": "رفوف كتب خشبية بلون العسل مع سلم مكتبة."
+  },
+  "description": {
+   "en": "Honey-toned wooden bookshelves with a leaning library ladder. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "رفوف كتب خشبية بلون العسل مع سلم مكتبة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1580628881159-4eae247a6bf5",
+  "slug": "mahogany-grid-shelving",
+  "name": {
+   "en": "Mahogany Grid Shelving",
+   "ar": "رفوف شبكية بلون الماهوجني"
+  },
+  "short": {
+   "en": "Deep mahogany-tone grid shelving with fine vertical slats.",
+   "ar": "رفوف شبكية عميقة بلون الماهوجني بشرائح رأسية دقيقة."
+  },
+  "description": {
+   "en": "Deep mahogany-tone grid shelving with fine vertical slats. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "رفوف شبكية عميقة بلون الماهوجني بشرائح رأسية دقيقة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1593670755950-603e1d6184b9",
+  "slug": "white-builtin-library-wall",
+  "name": {
+   "en": "White Built-in Library Wall",
+   "ar": "حائط مكتبة أبيض مدمج"
+  },
+  "short": {
+   "en": "A full white built-in bookcase wall in a bright reading room.",
+   "ar": "حائط مكتبة أبيض مدمج بالكامل في غرفة قراءة مضيئة."
+  },
+  "description": {
+   "en": "A full white built-in bookcase wall in a bright reading room. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "حائط مكتبة أبيض مدمج بالكامل في غرفة قراءة مضيئة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1594620302200-9a762244a156",
+  "slug": "oak-cube-bookcase-wall",
+  "name": {
+   "en": "Oak Cube Bookcase Wall",
+   "ar": "حائط مكتبة خشبية مكعبة"
+  },
+  "short": {
+   "en": "A wall of oak-look cube shelving filled with books.",
+   "ar": "حائط من الرفوف المكعبة بلون الخشب مليء بالكتب."
+  },
+  "description": {
+   "en": "A wall of oak-look cube shelving filled with books. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "حائط من الرفوف المكعبة بلون الخشب مليء بالكتب. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1641910531704-c64ea00273c2",
+  "slug": "library-wall-piano-room",
+  "name": {
+   "en": "Library Wall Around a Doorway",
+   "ar": "حائط مكتبة حول مدخل"
+  },
+  "short": {
+   "en": "White bookshelves wrapping around a doorway beside a piano.",
+   "ar": "رفوف كتب بيضاء تحيط بمدخل بجوار بيانو."
+  },
+  "description": {
+   "en": "White bookshelves wrapping around a doorway beside a piano. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "رفوف كتب بيضاء تحيط بمدخل بجوار بيانو. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1684146571479-818a8ce8996f",
+  "slug": "white-bookcase-tv-niche",
+  "name": {
+   "en": "White Bookcase with TV Niche",
+   "ar": "مكتبة بيضاء بتجويف تلفزيون"
+  },
+  "short": {
+   "en": "White built-in shelving with a recessed TV niche and door.",
+   "ar": "رفوف بيضاء مدمجة بتجويف للتلفزيون وباب."
+  },
+  "description": {
+   "en": "White built-in shelving with a recessed TV niche and door. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "رفوف بيضاء مدمجة بتجويف للتلفزيون وباب. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1776482128068-ba954badc879",
+  "slug": "white-display-cabinetry",
+  "name": {
+   "en": "White Display Cabinetry",
+   "ar": "وحدات عرض بيضاء"
+  },
+  "short": {
+   "en": "Classic white cabinets with open display shelves above.",
+   "ar": "وحدات بيضاء كلاسيكية برفوف عرض مفتوحة في الأعلى."
+  },
+  "description": {
+   "en": "Classic white cabinets with open display shelves above. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدات بيضاء كلاسيكية برفوف عرض مفتوحة في الأعلى. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1777896067223-9990008a07d7",
+  "slug": "cabin-library-reading-room",
+  "name": {
+   "en": "Wood-Panelled Library Room",
+   "ar": "غرفة مكتبة بألواح خشبية"
+  },
+  "short": {
+   "en": "A cosy reading room with wooden bookcases and panelled walls.",
+   "ar": "غرفة قراءة دافئة بمكتبات خشبية وحوائط بألواح."
+  },
+  "description": {
+   "en": "A cosy reading room with wooden bookcases and panelled walls. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "غرفة قراءة دافئة بمكتبات خشبية وحوائط بألواح. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1781031928578-c7110ee40617",
+  "slug": "floating-shelves-tv-unit",
+  "name": {
+   "en": "Floating Shelves TV Unit",
+   "ar": "وحدة تلفزيون برفوف معلقة"
+  },
+  "short": {
+   "en": "A light wood TV unit with floating bookshelves above.",
+   "ar": "وحدة تلفزيون خشبية فاتحة مع رفوف كتب معلقة."
+  },
+  "description": {
+   "en": "A light wood TV unit with floating bookshelves above. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدة تلفزيون خشبية فاتحة مع رفوف كتب معلقة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1781032392300-ed3bdf78ef4c",
+  "slug": "light-wood-wall-unit-shelves",
+  "name": {
+   "en": "Light Wood Wall Unit",
+   "ar": "وحدة حائط خشبية فاتحة"
+  },
+  "short": {
+   "en": "A long low cabinet with adjustable wooden wall shelves.",
+   "ar": "وحدة منخفضة طويلة مع رفوف حائط خشبية."
+  },
+  "description": {
+   "en": "A long low cabinet with adjustable wooden wall shelves. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدة منخفضة طويلة مع رفوف حائط خشبية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1564540579594-0930edb6de43",
+  "slug": "white-double-vanity-marble",
+  "name": {
+   "en": "White Double Vanity",
+   "ar": "وحدة حمام بيضاء مزدوجة"
+  },
+  "short": {
+   "en": "A white double vanity with round mirrors and marble walls.",
+   "ar": "وحدة حمام بيضاء مزدوجة بمرايا دائرية وحوائط رخامية."
+  },
+  "description": {
+   "en": "A white double vanity with round mirrors and marble walls. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدة حمام بيضاء مزدوجة بمرايا دائرية وحوائط رخامية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1604769319166-010643ace337",
+  "slug": "reclaimed-wood-bath-vanity",
+  "name": {
+   "en": "Rustic Wooden Bath Vanity",
+   "ar": "وحدة حمام خشبية ريفية"
+  },
+  "short": {
+   "en": "A rustic wooden vanity with open shelf and black mirrors.",
+   "ar": "وحدة حمام خشبية ريفية برف مفتوح ومرايا سوداء."
+  },
+  "description": {
+   "en": "A rustic wooden vanity with open shelf and black mirrors. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدة حمام خشبية ريفية برف مفتوح ومرايا سوداء. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1613849925580-8ef3bc1cf219",
+  "slug": "teak-vanity-black-handles",
+  "name": {
+   "en": "Teak-Look Vanity Cabinet",
+   "ar": "وحدة حمام بلون الساج"
+  },
+  "short": {
+   "en": "A teak-tone vanity with long black bar handles.",
+   "ar": "وحدة حمام بلون الساج بمقابض سوداء طويلة."
+  },
+  "description": {
+   "en": "A teak-tone vanity with long black bar handles. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدة حمام بلون الساج بمقابض سوداء طويلة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1682888818696-906287d759f5",
+  "slug": "green-vanity-arched-mirrors",
+  "name": {
+   "en": "Green Vanity with Arched Mirrors",
+   "ar": "وحدة حمام خضراء بمرايا مقوسة"
+  },
+  "short": {
+   "en": "A green double vanity under brass arched mirrors.",
+   "ar": "وحدة حمام خضراء مزدوجة أسفل مرايا نحاسية مقوسة."
+  },
+  "description": {
+   "en": "A green double vanity under brass arched mirrors. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدة حمام خضراء مزدوجة أسفل مرايا نحاسية مقوسة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1712878696612-cca889b13e1d",
+  "slug": "oak-shaker-double-vanity",
+  "name": {
+   "en": "Oak Shaker Double Vanity",
+   "ar": "وحدة حمام خشبية مزدوجة"
+  },
+  "short": {
+   "en": "An oak shaker-style double vanity with brushed taps.",
+   "ar": "وحدة حمام مزدوجة كلاسيكية بلون الخشب."
+  },
+  "description": {
+   "en": "An oak shaker-style double vanity with brushed taps. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدة حمام مزدوجة كلاسيكية بلون الخشب. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1759691337823-5b348f5fd98d",
+  "slug": "wood-vanity-bright-bathroom",
+  "name": {
+   "en": "Wooden Vanity in a Bright Bathroom",
+   "ar": "وحدة حمام خشبية في حمام مضيء"
+  },
+  "short": {
+   "en": "A wooden vanity with black handles in a bright bathroom.",
+   "ar": "وحدة حمام خشبية بمقابض سوداء في حمام مضيء."
+  },
+  "description": {
+   "en": "A wooden vanity with black handles in a bright bathroom. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدة حمام خشبية بمقابض سوداء في حمام مضيء. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "right"
+ },
+ {
+  "id": "1763485956235-0f9a1217f58c",
+  "slug": "stone-top-floating-vanity",
+  "name": {
+   "en": "Stone-Top Floating Vanity",
+   "ar": "وحدة حمام معلقة بسطح حجري"
+  },
+  "short": {
+   "en": "A floating vanity with a stone-look top and arched mirror.",
+   "ar": "وحدة حمام معلقة بسطح بمظهر حجري ومرآة مقوسة."
+  },
+  "description": {
+   "en": "A floating vanity with a stone-look top and arched mirror. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدة حمام معلقة بسطح بمظهر حجري ومرآة مقوسة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1765745518739-bd8225374713",
+  "slug": "walnut-vanity-round-mirror",
+  "name": {
+   "en": "Walnut Vanity with Round Mirror",
+   "ar": "وحدة حمام جوز بمرآة دائرية"
+  },
+  "short": {
+   "en": "A walnut-tone vanity and lit round mirror against dark marble.",
+   "ar": "وحدة حمام بلون الجوز ومرآة دائرية مضاءة أمام رخام داكن."
+  },
+  "description": {
+   "en": "A walnut-tone vanity and lit round mirror against dark marble. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدة حمام بلون الجوز ومرآة دائرية مضاءة أمام رخام داكن. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1770987685744-630d3c2494bd",
+  "slug": "sage-double-vanity-brass",
+  "name": {
+   "en": "Sage Double Vanity",
+   "ar": "وحدة حمام مزدوجة خضراء"
+  },
+  "short": {
+   "en": "A sage green double vanity with brass taps and mirrors.",
+   "ar": "وحدة حمام مزدوجة خضراء بخلاطات ومرايا نحاسية."
+  },
+  "description": {
+   "en": "A sage green double vanity with brass taps and mirrors. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدة حمام مزدوجة خضراء بخلاطات ومرايا نحاسية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1771681278446-6f8eb0c7323f",
+  "slug": "twin-wood-vanities-oval-mirrors",
+  "name": {
+   "en": "Twin Wooden Vanities",
+   "ar": "وحدتا حمام خشبيتان"
+  },
+  "short": {
+   "en": "Two wooden vanities with marble tops and oval mirrors.",
+   "ar": "وحدتا حمام خشبيتان بسطح رخامي ومرايا بيضاوية."
+  },
+  "description": {
+   "en": "Two wooden vanities with marble tops and oval mirrors. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدتا حمام خشبيتان بسطح رخامي ومرايا بيضاوية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1792270219825-f6a8761472e5",
+  "slug": "floating-wood-vanity-led-mirrors",
+  "name": {
+   "en": "Floating Vanity with LED Mirrors",
+   "ar": "وحدة حمام معلقة بمرايا مضاءة"
+  },
+  "short": {
+   "en": "A long floating wood vanity under backlit oval mirrors.",
+   "ar": "وحدة حمام خشبية معلقة طويلة أسفل مرايا بيضاوية مضاءة."
+  },
+  "description": {
+   "en": "A long floating wood vanity under backlit oval mirrors. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدة حمام خشبية معلقة طويلة أسفل مرايا بيضاوية مضاءة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1584950967742-2d5ddfa3c840",
+  "slug": "sculptural-wooden-staircase",
+  "name": {
+   "en": "Sculptural Wooden Staircase",
+   "ar": "درج خشبي بتصميم نحتي"
+  },
+  "short": {
+   "en": "A flowing wooden staircase with solid timber balustrades.",
+   "ar": "درج خشبي منساب بدرابزين من الخشب المصمت."
+  },
+  "description": {
+   "en": "A flowing wooden staircase with solid timber balustrades. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "درج خشبي منساب بدرابزين من الخشب المصمت. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1589772424745-2c50f74e113b",
+  "slug": "spiral-wooden-staircase",
+  "name": {
+   "en": "Spiral Wooden Staircase",
+   "ar": "درج خشبي حلزوني"
+  },
+  "short": {
+   "en": "A spiral staircase with wooden treads seen from above.",
+   "ar": "درج حلزوني بدرجات خشبية من الأعلى."
+  },
+  "description": {
+   "en": "A spiral staircase with wooden treads seen from above. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "درج حلزوني بدرجات خشبية من الأعلى. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1591638212063-c2f69701a931",
+  "slug": "minimal-wooden-stair-treads",
+  "name": {
+   "en": "Minimal Wooden Stair Treads",
+   "ar": "درجات سلم خشبية بسيطة"
+  },
+  "short": {
+   "en": "Warm wooden stair treads against a clean white wall.",
+   "ar": "درجات سلم خشبية دافئة أمام حائط أبيض."
+  },
+  "description": {
+   "en": "Warm wooden stair treads against a clean white wall. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "درجات سلم خشبية دافئة أمام حائط أبيض. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1617126481205-cdf29da03b41",
+  "slug": "ornate-spiral-staircase",
+  "name": {
+   "en": "Ornate Spiral Staircase",
+   "ar": "درج حلزوني مزخرف"
+  },
+  "short": {
+   "en": "A grand spiral staircase with ornate railings and wood details.",
+   "ar": "درج حلزوني فخم بدرابزين مزخرف وتفاصيل خشبية."
+  },
+  "description": {
+   "en": "A grand spiral staircase with ornate railings and wood details. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "درج حلزوني فخم بدرابزين مزخرف وتفاصيل خشبية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1712506243496-39dded877074",
+  "slug": "carved-spiral-handrail",
+  "name": {
+   "en": "Carved Spiral Handrail",
+   "ar": "درابزين حلزوني منحوت"
+  },
+  "short": {
+   "en": "A carved wooden spiral handrail seen from above.",
+   "ar": "درابزين خشبي حلزوني منحوت من الأعلى."
+  },
+  "description": {
+   "en": "A carved wooden spiral handrail seen from above. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "درابزين خشبي حلزوني منحوت من الأعلى. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1713184359231-832519897def",
+  "slug": "classic-oak-staircase",
+  "name": {
+   "en": "Classic Oak Staircase",
+   "ar": "درج خشبي كلاسيكي"
+  },
+  "short": {
+   "en": "An oak staircase with turned balusters and a newel post.",
+   "ar": "درج خشبي بقوائم مخروطة وعمود بداية."
+  },
+  "description": {
+   "en": "An oak staircase with turned balusters and a newel post. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "درج خشبي بقوائم مخروطة وعمود بداية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1758801305205-3974771d2a0c",
+  "slug": "curved-wood-clad-staircase",
+  "name": {
+   "en": "Curved Wood-Clad Staircase",
+   "ar": "درج منحني مكسو بالخشب"
+  },
+  "short": {
+   "en": "A dramatic curved staircase clad in warm wood.",
+   "ar": "درج منحني مميز مكسو بالخشب الدافئ."
+  },
+  "description": {
+   "en": "A dramatic curved staircase clad in warm wood. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "درج منحني مميز مكسو بالخشب الدافئ. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1771354959667-96360bf59eab",
+  "slug": "entry-hall-stair-console",
+  "name": {
+   "en": "Entry Hall with Stair and Console",
+   "ar": "مدخل بدرج وكونسول"
+  },
+  "short": {
+   "en": "A bright entry hall with wooden stair, slim console and mirror.",
+   "ar": "مدخل مضيء بدرج خشبي وكونسول رفيع ومرآة."
+  },
+  "description": {
+   "en": "A bright entry hall with wooden stair, slim console and mirror. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مدخل مضيء بدرج خشبي وكونسول رفيع ومرآة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1609879938030-31acdeded104",
+  "slug": "wood-console-open-shelf",
+  "name": {
+   "en": "Wooden Console with Open Shelf",
+   "ar": "كونسول خشبي برف مفتوح"
+  },
+  "short": {
+   "en": "A light wood console table with a drawer and lower shelf.",
+   "ar": "كونسول خشبي فاتح بدرج ورف سفلي."
+  },
+  "description": {
+   "en": "A light wood console table with a drawer and lower shelf. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كونسول خشبي فاتح بدرج ورف سفلي. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1624304314520-8acb626f91f9",
+  "slug": "scandi-console-table",
+  "name": {
+   "en": "Scandinavian Console Table",
+   "ar": "كونسول إسكندنافي"
+  },
+  "short": {
+   "en": "A slim natural wood console with splayed legs.",
+   "ar": "كونسول خشبي طبيعي نحيف بأرجل مائلة."
+  },
+  "description": {
+   "en": "A slim natural wood console with splayed legs. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كونسول خشبي طبيعي نحيف بأرجل مائلة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1778731525521-d0e6477b1bda",
+  "slug": "sculptural-entry-console",
+  "name": {
+   "en": "Sculptural Entry Console",
+   "ar": "كونسول مدخل نحتي"
+  },
+  "short": {
+   "en": "A white sculptural console with a decorative mirror in an entry.",
+   "ar": "كونسول أبيض بتصميم نحتي مع مرآة زخرفية في المدخل."
+  },
+  "description": {
+   "en": "A white sculptural console with a decorative mirror in an entry. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كونسول أبيض بتصميم نحتي مع مرآة زخرفية في المدخل. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1787784492282-807886e950f6",
+  "slug": "red-wood-hall-console",
+  "name": {
+   "en": "Red Wood Hall Console",
+   "ar": "كونسول مدخل خشبي أحمر"
+  },
+  "short": {
+   "en": "A narrow red-toned wooden console with a plant stand.",
+   "ar": "كونسول خشبي ضيق بلون أحمر مع حامل نباتات."
+  },
+  "description": {
+   "en": "A narrow red-toned wooden console with a plant stand. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كونسول خشبي ضيق بلون أحمر مع حامل نباتات. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1788223900715-641af24db423",
+  "slug": "white-drawer-console",
+  "name": {
+   "en": "White Drawer Console",
+   "ar": "كونسول أبيض بدرج"
+  },
+  "short": {
+   "en": "A white console with a drawer on tapered wooden legs.",
+   "ar": "كونسول أبيض بدرج على أرجل خشبية مدببة."
+  },
+  "description": {
+   "en": "A white console with a drawer on tapered wooden legs. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كونسول أبيض بدرج على أرجل خشبية مدببة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1784653549130-67586c49f016",
+  "slug": "black-arched-console",
+  "name": {
+   "en": "Black Arched Console",
+   "ar": "كونسول أسود مقوس"
+  },
+  "short": {
+   "en": "A black console with an arched base and decorative vases.",
+   "ar": "كونسول أسود بقاعدة مقوسة ومزهريات."
+  },
+  "description": {
+   "en": "A black console with an arched base and decorative vases. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "كونسول أسود بقاعدة مقوسة ومزهريات. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1667510436110-79d3dabc2008",
+  "slug": "slatted-tv-wall-shelves",
+  "name": {
+   "en": "Slatted TV Wall with Shelves",
+   "ar": "حائط تلفزيون بشرائح ورفوف"
+  },
+  "short": {
+   "en": "A slatted TV panel with floating console and lit shelves.",
+   "ar": "لوح تلفزيون بشرائح مع كونسول معلق ورفوف مضاءة."
+  },
+  "description": {
+   "en": "A slatted TV panel with floating console and lit shelves. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "لوح تلفزيون بشرائح مع كونسول معلق ورفوف مضاءة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1757344454271-bad02eff9fda",
+  "slug": "tv-wall-desk-lit-shelves",
+  "name": {
+   "en": "TV Wall with Desk and Shelves",
+   "ar": "حائط تلفزيون مع مكتب ورفوف"
+  },
+  "short": {
+   "en": "A TV wall combining a floating desk and lit wooden shelves.",
+   "ar": "حائط تلفزيون يجمع مكتبًا معلقًا ورفوفًا خشبية مضاءة."
+  },
+  "description": {
+   "en": "A TV wall combining a floating desk and lit wooden shelves. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "حائط تلفزيون يجمع مكتبًا معلقًا ورفوفًا خشبية مضاءة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1760155089939-1c9d2a45c0e8",
+  "slug": "geometric-panel-tv-unit",
+  "name": {
+   "en": "Geometric Panel TV Unit",
+   "ar": "وحدة تلفزيون بألواح هندسية"
+  },
+  "short": {
+   "en": "A TV unit with geometric wood panels and lit cabinets.",
+   "ar": "وحدة تلفزيون بألواح خشبية هندسية ووحدات مضاءة."
+  },
+  "description": {
+   "en": "A TV unit with geometric wood panels and lit cabinets. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدة تلفزيون بألواح خشبية هندسية ووحدات مضاءة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1701422052139-e72ee5e67249",
+  "slug": "slatted-wall-living-room",
+  "name": {
+   "en": "Slatted Feature Wall",
+   "ar": "حائط مميز بشرائح"
+  },
+  "short": {
+   "en": "Dark vertical slats behind a green sofa in a bright room.",
+   "ar": "شرائح رأسية داكنة خلف كنبة خضراء في غرفة مضيئة."
+  },
+  "description": {
+   "en": "Dark vertical slats behind a green sofa in a bright room. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "شرائح رأسية داكنة خلف كنبة خضراء في غرفة مضيئة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1736281512973-d17ef05f9709",
+  "slug": "wood-panelled-study-corner",
+  "name": {
+   "en": "Wood-Panelled Study Corner",
+   "ar": "ركن مكتب بتكسية خشبية"
+  },
+  "short": {
+   "en": "A small wooden desk against full wood wall panelling.",
+   "ar": "مكتب خشبي صغير أمام تكسية خشبية كاملة للحائط."
+  },
+  "description": {
+   "en": "A small wooden desk against full wood wall panelling. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مكتب خشبي صغير أمام تكسية خشبية كاملة للحائط. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1696774276977-131fc18de2a0",
+  "slug": "rattan-door-sideboard",
+  "name": {
+   "en": "Rattan-Door Sideboard",
+   "ar": "بوفيه بأبواب خيزران"
+  },
+  "short": {
+   "en": "A wooden sideboard with woven rattan doors and gold handles.",
+   "ar": "بوفيه خشبي بأبواب من الخيزران المنسوج ومقابض ذهبية."
+  },
+  "description": {
+   "en": "A wooden sideboard with woven rattan doors and gold handles. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "بوفيه خشبي بأبواب من الخيزران المنسوج ومقابض ذهبية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1697998907021-196c2ebc0370",
+  "slug": "louvered-shoe-cabinet",
+  "name": {
+   "en": "Louvered Shoe Cabinet",
+   "ar": "جزامة بأبواب شيش"
+  },
+  "short": {
+   "en": "A wooden shoe cabinet with louvered doors in an entry.",
+   "ar": "جزامة خشبية بأبواب شيش في المدخل."
+  },
+  "description": {
+   "en": "A wooden shoe cabinet with louvered doors in an entry. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "جزامة خشبية بأبواب شيش في المدخل. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "right"
+ },
+ {
+  "id": "1779239358464-c56d867a4763",
+  "slug": "builtin-shoe-niche",
+  "name": {
+   "en": "Built-in Shoe Niche",
+   "ar": "تجويف أحذية مدمج"
+  },
+  "short": {
+   "en": "A slim built-in niche with shelves for shoes.",
+   "ar": "تجويف مدمج نحيف برفوف للأحذية."
+  },
+  "description": {
+   "en": "A slim built-in niche with shelves for shoes. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "تجويف مدمج نحيف برفوف للأحذية. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1776482128060-dc64101dbb65",
+  "slug": "glazed-builtin-hall-cabinet",
+  "name": {
+   "en": "Glazed Built-in Hall Cabinet",
+   "ar": "وحدة مدمجة بزجاج في الممر"
+  },
+  "short": {
+   "en": "A white built-in cabinet with glass doors at the end of a hall.",
+   "ar": "وحدة مدمجة بيضاء بأبواب زجاجية في نهاية الممر."
+  },
+  "description": {
+   "en": "A white built-in cabinet with glass doors at the end of a hall. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "وحدة مدمجة بيضاء بأبواب زجاجية في نهاية الممر. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ },
+ {
+  "id": "1776482128072-898fb8a242bd",
+  "slug": "window-seat-reading-nook",
+  "name": {
+   "en": "Window Seat Reading Nook",
+   "ar": "ركن قراءة بمقعد نافذة"
+  },
+  "short": {
+   "en": "A built-in window seat with cushions under large windows.",
+   "ar": "مقعد نافذة مدمج بوسائد أسفل نوافذ كبيرة."
+  },
+  "description": {
+   "en": "A built-in window seat with cushions under large windows. Sample design — the size, colours and finish can be adapted to your space.",
+   "ar": "مقعد نافذة مدمج بوسائد أسفل نوافذ كبيرة. تصميم نموذجي — يمكن تعديل المقاس والألوان والتشطيب ليناسب مساحتك."
+  },
+  "focus": "center"
+ }
+]

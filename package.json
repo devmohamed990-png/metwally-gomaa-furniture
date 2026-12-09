@@ -1,0 +1,29 @@
+{
+  "name": "carpenter-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static bilingual (Arabic/English) furniture & carpentry showcase website with WhatsApp inquiries.",
+  "scripts": {
+    "build:icons": "node tools/build-icons.mjs",
+    "build:css": "tailwindcss -i ./css/tailwind.css -o ./dist/styles.css --minify",
+    "build:js": "esbuild js/main.js --bundle --minify --format=iife --target=es2018 --charset=utf8 --outfile=dist/app.min.js && esbuild js/boot.js --minify --target=es2015 --outfile=dist/boot.min.js",
+    "build": "npm run build:icons && npm run build:css && npm run build:js && npm run build:seo && npm run build:share",
+    "watch:css": "tailwindcss -i ./css/tailwind.css -o ./dist/styles.css --watch",
+    "watch:js": "esbuild js/main.js --bundle --format=iife --target=es2018 --charset=utf8 --outfile=dist/app.min.js --sourcemap --watch",
+    "start": "npx --yes serve -l 5173 .",
+    "test": "node tools/test-site.mjs",
+    "build:photos": "node tools/fetch-photos.mjs",
+    "build:seo": "node --no-warnings tools/build-seo.mjs",
+    "build:og": "node --no-warnings tools/build-og.mjs",
+    "build:share": "node --no-warnings tools/build-share.mjs",
+    "build:catalog": "node --no-warnings tools/build-catalog.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "lucide": "^1.89.0",
+    "puppeteer-core": "^26.0.0",
+    "sharp": "^0.35.6",
+    "simple-icons": "^16.40.0",
+    "tailwindcss": "^3.4.19"
+  }
+}
